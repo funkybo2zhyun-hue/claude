@@ -1,0 +1,128 @@
+{
+ "segment": "03_tokyo_station_hold",
+ "video": "oEZfW7SRn6A",
+ "fps": 30.0,
+ "frame_range": [
+  3862,
+  3962
+ ],
+ "n_frames": 101,
+ "resolution": [
+  1280,
+  720
+ ],
+ "px_to_720p": 1.0,
+ "roles": {
+  "base_tile": "base: platform tile corner on lower page",
+  "back_redhat": "back layer: tall person head (red hat), crowd row",
+  "back_child": "back layer: small child figure head, row end",
+  "mid_train_L": "middle layer: train roof left top corner",
+  "mid_train_R": "middle layer: train roof right top corner",
+  "mid_door_man": "small figure inside train door (head)",
+  "front_police": "front layer: police figure (low, flat)"
+ },
+ "book_motion": {
+  "point": "base_tile",
+  "ptp_x_px_720p": 33.73,
+  "ptp_y_px_720p": 6.74,
+  "dom_freq_x_hz": 0.3,
+  "dom_freq_y_hz": 0.3
+ },
+ "pieces": {
+  "back_redhat": {
+   "role": "back layer: tall person head (red hat), crowd row",
+   "dist_to_base_px_720p": 642.2,
+   "rel_ptp_x_px_720p": 65.51,
+   "rel_ptp_y_px_720p": 20.36,
+   "rel_ptp_pct_of_dist": 10.2,
+   "rel_detrended_ptp_y_px_720p": 2.79,
+   "rel_dom_freq_y_hz": 0.3,
+   "vel_y_corr_with_book": -0.53,
+   "lag_frames_vs_book": 0,
+   "lum_min": 79.5,
+   "lum_max": 101.2
+  },
+  "back_child": {
+   "role": "back layer: small child figure head, row end",
+   "dist_to_base_px_720p": 488.8,
+   "rel_ptp_x_px_720p": 54.85,
+   "rel_ptp_y_px_720p": 8.07,
+   "rel_ptp_pct_of_dist": 11.22,
+   "rel_detrended_ptp_y_px_720p": 3.28,
+   "rel_dom_freq_y_hz": 0.3,
+   "vel_y_corr_with_book": -0.59,
+   "lag_frames_vs_book": 5,
+   "lum_min": 53.0,
+   "lum_max": 117.9
+  },
+  "mid_train_L": {
+   "role": "middle layer: train roof left top corner",
+   "dist_to_base_px_720p": 425.5,
+   "rel_ptp_x_px_720p": 60.08,
+   "rel_ptp_y_px_720p": 13.11,
+   "rel_ptp_pct_of_dist": 14.12,
+   "rel_detrended_ptp_y_px_720p": 2.48,
+   "rel_dom_freq_y_hz": 0.3,
+   "vel_y_corr_with_book": -0.46,
+   "lag_frames_vs_book": 2,
+   "lum_min": 53.7,
+   "lum_max": 76.8
+  },
+  "mid_train_R": {
+   "role": "middle layer: train roof right top corner",
+   "dist_to_base_px_720p": 695.8,
+   "rel_ptp_x_px_720p": 76.63,
+   "rel_ptp_y_px_720p": 49.08,
+   "rel_ptp_pct_of_dist": 11.01,
+   "rel_detrended_ptp_y_px_720p": 3.49,
+   "rel_dom_freq_y_hz": 0.59,
+   "vel_y_corr_with_book": -0.24,
+   "lag_frames_vs_book": 0,
+   "lum_min": 160.9,
+   "lum_max": 173.2
+  },
+  "mid_door_man": {
+   "role": "small figure inside train door (head)",
+   "dist_to_base_px_720p": 338.0,
+   "rel_ptp_x_px_720p": 36.03,
+   "rel_ptp_y_px_720p": 29.56,
+   "rel_ptp_pct_of_dist": 10.66,
+   "rel_detrended_ptp_y_px_720p": 1.93,
+   "rel_dom_freq_y_hz": 0.59,
+   "vel_y_corr_with_book": -0.24,
+   "lag_frames_vs_book": 0,
+   "lum_min": 91.4,
+   "lum_max": 104.3
+  },
+  "front_police": {
+   "role": "front layer: police figure (low, flat)",
+   "dist_to_base_px_720p": 257.2,
+   "rel_ptp_x_px_720p": 12.31,
+   "rel_ptp_y_px_720p": 39.86,
+   "rel_ptp_pct_of_dist": 15.5,
+   "rel_detrended_ptp_y_px_720p": 3.12,
+   "rel_dom_freq_y_hz": 0.3,
+   "vel_y_corr_with_book": 0.33,
+   "lag_frames_vs_book": 2,
+   "lum_min": 126.6,
+   "lum_max": 169.9
+  }
+ },
+ "pairwise_rel_y_corr": {
+  "back_redhat|back_child": -0.88,
+  "back_redhat|mid_train_L": -0.97,
+  "back_redhat|mid_train_R": 1.0,
+  "back_redhat|mid_door_man": 1.0,
+  "back_redhat|front_police": 0.99,
+  "back_child|mid_train_L": 0.97,
+  "back_child|mid_train_R": -0.92,
+  "back_child|mid_door_man": -0.92,
+  "back_child|front_police": -0.94,
+  "mid_train_L|mid_train_R": -0.99,
+  "mid_train_L|mid_door_man": -0.99,
+  "mid_train_L|front_police": -0.99,
+  "mid_train_R|mid_door_man": 1.0,
+  "mid_train_R|front_police": 1.0,
+  "mid_door_man|front_police": 1.0
+ }
+}

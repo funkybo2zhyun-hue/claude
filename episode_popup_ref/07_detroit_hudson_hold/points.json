@@ -1,0 +1,7 @@
+{"page_R":{"role":"base: held right page top-outer corner","anchors":[[378,1307,500]]},
+ "page_L":{"role":"left page top-outer corner","anchors":[[378,435,425]]},
+ "back_tower":{"role":"tallest: central tower top (flag)","anchors":[[378,826,48]]},
+ "mid_wingL":{"role":"middle: left wing roof corner","anchors":[[378,645,205]]},
+ "mid_wingR":{"role":"middle: right wing roof corner","anchors":[[378,1020,240]]},
+ "front_base":{"role":"front: building base corner","anchors":[[378,880,557]]},
+ "_cfg":{"base":"page_R","pieces":["page_L","back_tower","mid_wingL","mid_wingR","front_base"]}}

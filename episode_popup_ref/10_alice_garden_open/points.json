@@ -1,0 +1,8 @@
+{"page_L":{"role":"page edge: left page bottom-outer corner","anchors":[[12933,214,606]]},
+ "page_R":{"role":"page edge: right page top-outer corner","anchors":[[12933,1060,152]]},
+ "back_rabbit":{"role":"back row: white rabbit ear tip","anchors":[[12933,735,128]]},
+ "back_soldier":{"role":"left: card soldier head (extends past page)","anchors":[[12933,206,108]]},
+ "mid_balust":{"role":"middle: balustrade right end","anchors":[[12933,772,290]]},
+ "front_alice":{"role":"front: Alice head top","anchors":[[12933,985,255]]},
+ "fig_hedgehog":{"role":"small front cut-out: hedgehog","anchors":[[12933,1003,470]]},
+ "_cfg":{"base":null,"page":["page_L","page_R"],"final_angle":170,"pieces":["back_rabbit","back_soldier","mid_balust","front_alice","fig_hedgehog"]}}

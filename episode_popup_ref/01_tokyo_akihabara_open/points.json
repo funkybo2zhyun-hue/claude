@@ -1,0 +1,97 @@
+{
+ "page_L": {
+  "role": "page edge (left outer top corner)",
+  "anchors": [
+   [
+    1715,
+    268,
+    135
+   ]
+  ]
+ },
+ "page_R": {
+  "role": "page edge (right outer top corner)",
+  "anchors": [
+   [
+    1715,
+    1076,
+    113
+   ]
+  ]
+ },
+ "spine": {
+  "role": "gutter bottom (book base)",
+  "anchors": [
+   [
+    1715,
+    652,
+    614
+   ]
+  ]
+ },
+ "back_tower": {
+  "role": "back layer: tall tower top near gutter",
+  "anchors": [
+   [
+    1715,
+    688,
+    140
+   ]
+  ]
+ },
+ "mid_left": {
+  "role": "middle layer: white building fold apex",
+  "anchors": [
+   [
+    1715,
+    364,
+    128
+   ]
+  ]
+ },
+ "mid_laox": {
+  "role": "middle layer: Laox block top",
+  "anchors": [
+   [
+    1715,
+    626,
+    152
+   ]
+  ]
+ },
+ "front_tree": {
+  "role": "front layer: tree top",
+  "anchors": [
+   [
+    1715,
+    853,
+    388
+   ]
+  ]
+ },
+ "fig": {
+  "role": "small cut-out figure (front row person head)",
+  "anchors": [
+   [
+    1715,
+    563,
+    552
+   ]
+  ]
+ },
+ "_cfg": {
+  "base": "spine",
+  "page": [
+   "page_L",
+   "page_R"
+  ],
+  "pieces": [
+   "back_tower",
+   "mid_left",
+   "mid_laox",
+   "front_tree",
+   "fig"
+  ],
+  "final_angle": 170
+ }
+}

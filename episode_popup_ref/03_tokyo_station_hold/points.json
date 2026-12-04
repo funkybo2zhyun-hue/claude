@@ -1,0 +1,8 @@
+{"base_tile":{"role":"base: platform tile corner on lower page","anchors":[[3862,452,598]]},
+ "back_redhat":{"role":"back layer: tall person head (red hat), crowd row","anchors":[[3862,722,26]]},
+ "back_child":{"role":"back layer: small child figure head, row end","anchors":[[3862,270,140]]},
+ "mid_train_L":{"role":"middle layer: train roof left top corner","anchors":[[3862,262,212]]},
+ "mid_train_R":{"role":"middle layer: train roof right top corner","anchors":[[3862,978,177]]},
+ "mid_door_man":{"role":"small figure inside train door (head)","anchors":[[3862,686,362]]},
+ "front_police":{"role":"front layer: police figure (low, flat)","anchors":[[3862,712,600]]},
+ "_cfg":{"base":"base_tile","pieces":["back_redhat","back_child","mid_train_L","mid_train_R","mid_door_man","front_police"]}}

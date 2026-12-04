@@ -1,0 +1,86 @@
+{
+ "page_L": {
+  "role": "page edge: left page bottom-outer corner",
+  "anchors": [
+   [
+    5287,
+    214,
+    636
+   ]
+  ]
+ },
+ "page_R": {
+  "role": "page edge: right page bottom-outer corner",
+  "anchors": [
+   [
+    5287,
+    1083,
+    640
+   ]
+  ]
+ },
+ "spine": {
+  "role": "gutter bottom",
+  "anchors": [
+   [
+    5287,
+    645,
+    640
+   ]
+  ]
+ },
+ "lattice_TL": {
+  "role": "centre lattice (storyboard grid) top-left",
+  "anchors": [
+   [
+    5287,
+    540,
+    340
+   ]
+  ]
+ },
+ "lattice_mid": {
+  "role": "centre lattice middle frame",
+  "anchors": [
+   [
+    5287,
+    642,
+    412
+   ]
+  ]
+ },
+ "poster_rat": {
+  "role": "Ratatouille poster flap top-left",
+  "anchors": [
+   [
+    5287,
+    395,
+    116
+   ]
+  ]
+ },
+ "poster_toy": {
+  "role": "Toy Story 3 poster flap top-left",
+  "anchors": [
+   [
+    5287,
+    853,
+    350
+   ]
+  ]
+ },
+ "_cfg": {
+  "base": "spine",
+  "page": [
+   "page_L",
+   "page_R"
+  ],
+  "final_angle": 175,
+  "pieces": [
+   "lattice_TL",
+   "lattice_mid",
+   "poster_rat",
+   "poster_toy"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{"base_page":{"role":"base: card bottom-left corner","anchors":[[215,233,988]]},
+ "tab_tip":{"role":"pull tab: top outer corner","anchors":[[215,1722,248]]},
+ "slider_fig":{"role":"slider strip with man figure: hat top","anchors":[[215,1190,305]]},
+ "flap1_label":{"role":"flap 1: printed '1' (visible only after flip)","anchors":[[215,552,488]]},
+ "flap1_corner":{"role":"flap 1: outer top-left corner","anchors":[[215,498,422]]},
+ "flap2_label":{"role":"flap 2: printed '2' (visible only after flip)","anchors":[[215,788,476]]},
+ "flap2_corner":{"role":"flap 2: outer top-left corner","anchors":[[215,747,396]]},
+ "_cfg":{"base":"base_page","pieces":["tab_tip","slider_fig","flap1_label","flap1_corner","flap2_label","flap2_corner"],
+   "rois":{"flap1_zone":[440,380,700,620],"flap2_zone":[700,370,980,620],"tab_zone":[1480,200,1800,720]}}}

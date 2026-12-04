@@ -1,0 +1,7 @@
+{"page_L":{"role":"page edge: left page top-outer corner","anchors":[[5005,272,178]]},
+ "page_R":{"role":"page edge: right page top-outer corner","anchors":[[5005,1088,170]]},
+ "deck":{"role":"tall piece: tower observation deck left edge","anchors":[[5005,583,262]]},
+ "tower_mid":{"role":"tall piece: lattice mid-height","anchors":[[5005,700,430]]},
+ "tower_low":{"role":"tall piece: lower right lattice edge","anchors":[[5005,792,560]]},
+ "fig_climber":{"role":"small cut-out figure on tower","anchors":[[5005,762,515]]},
+ "_cfg":{"base":null,"page":["page_L","page_R"],"final_angle":170,"pieces":["deck","tower_mid","tower_low","fig_climber"],"bend":[["tower_low","tower_mid","deck"]]}}

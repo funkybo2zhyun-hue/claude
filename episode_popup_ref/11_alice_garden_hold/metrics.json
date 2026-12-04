@@ -1,0 +1,128 @@
+{
+ "segment": "11_alice_garden_hold",
+ "video": "L_DkuirvQ5E",
+ "fps": 59.94,
+ "frame_range": [
+  13330,
+  13470
+ ],
+ "n_frames": 141,
+ "resolution": [
+  1280,
+  720
+ ],
+ "px_to_720p": 1.0,
+ "roles": {
+  "base_text": "base: text box corner on page",
+  "flamingo_neck": "long thin piece: back flamingo head (neck tip)",
+  "soldier_L": "card soldier head (overhanging left edge)",
+  "back_R_flamingo": "back row right-end flamingo tail tip",
+  "mid_balust": "middle: balustrade right end",
+  "front_alice": "front: Alice head",
+  "fig_hedgehog": "small cut-out: hedgehog (upper)"
+ },
+ "book_motion": {
+  "point": "base_text",
+  "ptp_x_px_720p": 2.36,
+  "ptp_y_px_720p": 2.73,
+  "dom_freq_x_hz": 0.43,
+  "dom_freq_y_hz": 0.43
+ },
+ "pieces": {
+  "flamingo_neck": {
+   "role": "long thin piece: back flamingo head (neck tip)",
+   "dist_to_base_px_720p": 622.0,
+   "rel_ptp_x_px_720p": 2.54,
+   "rel_ptp_y_px_720p": 2.96,
+   "rel_ptp_pct_of_dist": 0.48,
+   "rel_detrended_ptp_y_px_720p": 3.52,
+   "rel_dom_freq_y_hz": 0.43,
+   "vel_y_corr_with_book": -0.88,
+   "lag_frames_vs_book": 0,
+   "lum_min": 146.8,
+   "lum_max": 159.2
+  },
+  "soldier_L": {
+   "role": "card soldier head (overhanging left edge)",
+   "dist_to_base_px_720p": 270.2,
+   "rel_ptp_x_px_720p": 3.4,
+   "rel_ptp_y_px_720p": 3.96,
+   "rel_ptp_pct_of_dist": 1.47,
+   "rel_detrended_ptp_y_px_720p": 3.41,
+   "rel_dom_freq_y_hz": 0.43,
+   "vel_y_corr_with_book": -0.21,
+   "lag_frames_vs_book": 0,
+   "lum_min": 109.8,
+   "lum_max": 131.2
+  },
+  "back_R_flamingo": {
+   "role": "back row right-end flamingo tail tip",
+   "dist_to_base_px_720p": 863.6,
+   "rel_ptp_x_px_720p": 1.92,
+   "rel_ptp_y_px_720p": 3.84,
+   "rel_ptp_pct_of_dist": 0.44,
+   "rel_detrended_ptp_y_px_720p": 5.4,
+   "rel_dom_freq_y_hz": 0.43,
+   "vel_y_corr_with_book": -0.6,
+   "lag_frames_vs_book": 0,
+   "lum_min": 123.6,
+   "lum_max": 135.9
+  },
+  "mid_balust": {
+   "role": "middle: balustrade right end",
+   "dist_to_base_px_720p": 494.0,
+   "rel_ptp_x_px_720p": 1.92,
+   "rel_ptp_y_px_720p": 2.74,
+   "rel_ptp_pct_of_dist": 0.56,
+   "rel_detrended_ptp_y_px_720p": 3.24,
+   "rel_dom_freq_y_hz": 0.43,
+   "vel_y_corr_with_book": -0.96,
+   "lag_frames_vs_book": 0,
+   "lum_min": 136.2,
+   "lum_max": 139.3
+  },
+  "front_alice": {
+   "role": "front: Alice head",
+   "dist_to_base_px_720p": 686.3,
+   "rel_ptp_x_px_720p": 2.34,
+   "rel_ptp_y_px_720p": 7.67,
+   "rel_ptp_pct_of_dist": 1.12,
+   "rel_detrended_ptp_y_px_720p": 4.86,
+   "rel_dom_freq_y_hz": 0.43,
+   "vel_y_corr_with_book": -0.46,
+   "lag_frames_vs_book": 0,
+   "lum_min": 186.2,
+   "lum_max": 202.8
+  },
+  "fig_hedgehog": {
+   "role": "small cut-out: hedgehog (upper)",
+   "dist_to_base_px_720p": 669.1,
+   "rel_ptp_x_px_720p": 2.12,
+   "rel_ptp_y_px_720p": 2.69,
+   "rel_ptp_pct_of_dist": 0.4,
+   "rel_detrended_ptp_y_px_720p": 3.53,
+   "rel_dom_freq_y_hz": 0.43,
+   "vel_y_corr_with_book": -0.81,
+   "lag_frames_vs_book": 0,
+   "lum_min": 112.6,
+   "lum_max": 120.0
+  }
+ },
+ "pairwise_rel_y_corr": {
+  "flamingo_neck|soldier_L": -0.35,
+  "flamingo_neck|back_R_flamingo": 0.67,
+  "flamingo_neck|mid_balust": 0.98,
+  "flamingo_neck|front_alice": -0.37,
+  "flamingo_neck|fig_hedgehog": 0.94,
+  "soldier_L|back_R_flamingo": -0.09,
+  "soldier_L|mid_balust": -0.37,
+  "soldier_L|front_alice": 0.51,
+  "soldier_L|fig_hedgehog": -0.24,
+  "back_R_flamingo|mid_balust": 0.55,
+  "back_R_flamingo|front_alice": -0.15,
+  "back_R_flamingo|fig_hedgehog": 0.88,
+  "mid_balust|front_alice": -0.45,
+  "mid_balust|fig_hedgehog": 0.87,
+  "front_alice|fig_hedgehog": -0.25
+ }
+}

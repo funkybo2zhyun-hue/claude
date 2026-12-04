@@ -1,0 +1,128 @@
+{
+ "segment": "05_tokyo_kaminarimon_hold",
+ "video": "oEZfW7SRn6A",
+ "fps": 30.0,
+ "frame_range": [
+  1502,
+  1548
+ ],
+ "n_frames": 47,
+ "resolution": [
+  1280,
+  720
+ ],
+ "px_to_720p": 1.0,
+ "roles": {
+  "base_panel": "base: comic panel corner on lower page",
+  "back_page": "back page (held by hand): sky panel top-left",
+  "roof_ridge": "back layer: gate roof ridge corner",
+  "eave_L": "middle: roof eave left tip (long thin overhang)",
+  "eave_R": "middle: roof eave right tip",
+  "front_row": "front layer: people row head",
+  "fig_small": "small cut-out figure group, front right"
+ },
+ "book_motion": {
+  "point": "base_panel",
+  "ptp_x_px_720p": 4.88,
+  "ptp_y_px_720p": 23.63,
+  "dom_freq_x_hz": 0.64,
+  "dom_freq_y_hz": 0.64
+ },
+ "pieces": {
+  "back_page": {
+   "role": "back page (held by hand): sky panel top-left",
+   "dist_to_base_px_720p": 480.9,
+   "rel_ptp_x_px_720p": 7.43,
+   "rel_ptp_y_px_720p": 68.77,
+   "rel_ptp_pct_of_dist": 14.3,
+   "rel_detrended_ptp_y_px_720p": 40.73,
+   "rel_dom_freq_y_hz": 0.64,
+   "vel_y_corr_with_book": -0.98,
+   "lag_frames_vs_book": -3,
+   "lum_min": 145.8,
+   "lum_max": 161.0
+  },
+  "roof_ridge": {
+   "role": "back layer: gate roof ridge corner",
+   "dist_to_base_px_720p": 399.9,
+   "rel_ptp_x_px_720p": 2.89,
+   "rel_ptp_y_px_720p": 67.35,
+   "rel_ptp_pct_of_dist": 16.84,
+   "rel_detrended_ptp_y_px_720p": 41.29,
+   "rel_dom_freq_y_hz": 0.64,
+   "vel_y_corr_with_book": -0.98,
+   "lag_frames_vs_book": -3,
+   "lum_min": 107.4,
+   "lum_max": 124.4
+  },
+  "eave_L": {
+   "role": "middle: roof eave left tip (long thin overhang)",
+   "dist_to_base_px_720p": 323.6,
+   "rel_ptp_x_px_720p": 11.3,
+   "rel_ptp_y_px_720p": 44.81,
+   "rel_ptp_pct_of_dist": 13.85,
+   "rel_detrended_ptp_y_px_720p": 22.66,
+   "rel_dom_freq_y_hz": 0.64,
+   "vel_y_corr_with_book": -0.96,
+   "lag_frames_vs_book": -4,
+   "lum_min": 112.8,
+   "lum_max": 124.2
+  },
+  "eave_R": {
+   "role": "middle: roof eave right tip",
+   "dist_to_base_px_720p": 442.1,
+   "rel_ptp_x_px_720p": 19.99,
+   "rel_ptp_y_px_720p": 46.62,
+   "rel_ptp_pct_of_dist": 10.54,
+   "rel_detrended_ptp_y_px_720p": 24.98,
+   "rel_dom_freq_y_hz": 0.64,
+   "vel_y_corr_with_book": -0.95,
+   "lag_frames_vs_book": -4,
+   "lum_min": 105.7,
+   "lum_max": 115.5
+  },
+  "front_row": {
+   "role": "front layer: people row head",
+   "dist_to_base_px_720p": 127.1,
+   "rel_ptp_x_px_720p": 2.44,
+   "rel_ptp_y_px_720p": 13.97,
+   "rel_ptp_pct_of_dist": 10.99,
+   "rel_detrended_ptp_y_px_720p": 8.67,
+   "rel_dom_freq_y_hz": 0.64,
+   "vel_y_corr_with_book": -0.97,
+   "lag_frames_vs_book": -3,
+   "lum_min": 63.7,
+   "lum_max": 95.1
+  },
+  "fig_small": {
+   "role": "small cut-out figure group, front right",
+   "dist_to_base_px_720p": 202.8,
+   "rel_ptp_x_px_720p": 6.46,
+   "rel_ptp_y_px_720p": 8.94,
+   "rel_ptp_pct_of_dist": 4.41,
+   "rel_detrended_ptp_y_px_720p": 5.59,
+   "rel_dom_freq_y_hz": 0.64,
+   "vel_y_corr_with_book": -0.94,
+   "lag_frames_vs_book": -4,
+   "lum_min": 58.9,
+   "lum_max": 84.2
+  }
+ },
+ "pairwise_rel_y_corr": {
+  "back_page|roof_ridge": 1.0,
+  "back_page|eave_L": 1.0,
+  "back_page|eave_R": 1.0,
+  "back_page|front_row": 1.0,
+  "back_page|fig_small": 1.0,
+  "roof_ridge|eave_L": 0.99,
+  "roof_ridge|eave_R": 0.99,
+  "roof_ridge|front_row": 1.0,
+  "roof_ridge|fig_small": 1.0,
+  "eave_L|eave_R": 1.0,
+  "eave_L|front_row": 0.99,
+  "eave_L|fig_small": 0.99,
+  "eave_R|front_row": 0.99,
+  "eave_R|fig_small": 1.0,
+  "front_row|fig_small": 1.0
+ }
+}

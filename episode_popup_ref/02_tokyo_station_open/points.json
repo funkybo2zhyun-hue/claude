@@ -1,0 +1,87 @@
+{
+ "page_top": {
+  "role": "page edge: back (upper) page, printed window corner",
+  "anchors": [
+   [
+    3500,
+    470,
+    72
+   ]
+  ]
+ },
+ "page_bot": {
+  "role": "page edge: front (lower) page, comic panel corner",
+  "anchors": [
+   [
+    3500,
+    705,
+    575
+   ]
+  ]
+ },
+ "back_people": {
+  "role": "back layer: standing crowd row, head top",
+  "anchors": [
+   [
+    3500,
+    632,
+    178
+   ]
+  ]
+ },
+ "mid_train_L": {
+  "role": "middle layer: train roof left corner",
+  "anchors": [
+   [
+    3500,
+    408,
+    332
+   ]
+  ]
+ },
+ "mid_train_R": {
+  "role": "middle layer: train roof right corner",
+  "anchors": [
+   [
+    3500,
+    858,
+    343
+   ]
+  ]
+ },
+ "fig_door": {
+  "role": "small cut-out figure: man in train door (head)",
+  "anchors": [
+   [
+    3500,
+    668,
+    362
+   ]
+  ]
+ },
+ "front_police": {
+  "role": "front layer: police figure hat",
+  "anchors": [
+   [
+    3500,
+    590,
+    478
+   ]
+  ]
+ },
+ "_cfg": {
+  "base": "page_bot",
+  "page": [
+   "page_top",
+   "page_bot"
+  ],
+  "pieces": [
+   "back_people",
+   "mid_train_L",
+   "mid_train_R",
+   "fig_door",
+   "front_police"
+  ],
+  "final_angle": 95
+ }
+}

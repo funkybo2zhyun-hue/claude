@@ -1,0 +1,92 @@
+{
+ "01_tokyo_akihabara_open": {
+  "vid": "oEZfW7SRn6A",
+  "f0": 1625,
+  "f1": 1715,
+  "kind": "a"
+ },
+ "02_tokyo_station_open": {
+  "vid": "oEZfW7SRn6A",
+  "f0": 3400,
+  "f1": 3500,
+  "kind": "a"
+ },
+ "03_tokyo_station_hold": {
+  "vid": "oEZfW7SRn6A",
+  "f0": 3862,
+  "f1": 3962,
+  "kind": "b"
+ },
+ "04_tokyo_skytree_open": {
+  "vid": "oEZfW7SRn6A",
+  "f0": 4935,
+  "f1": 5005,
+  "kind": "a"
+ },
+ "05_tokyo_kaminarimon_hold": {
+  "vid": "oEZfW7SRn6A",
+  "f0": 1502,
+  "f1": 1548,
+  "kind": "b"
+ },
+ "06_detroit_hudson_open": {
+  "vid": "bFYjSeOjH9M",
+  "f0": 318,
+  "f1": 378,
+  "kind": "a"
+ },
+ "07_detroit_hudson_hold": {
+  "vid": "bFYjSeOjH9M",
+  "f0": 378,
+  "f1": 419,
+  "kind": "b"
+ },
+ "08_detroit_station_open": {
+  "vid": "bFYjSeOjH9M",
+  "f0": 1210,
+  "f1": 1257,
+  "kind": "a"
+ },
+ "09_alice_cards_open": {
+  "vid": "L_DkuirvQ5E",
+  "f0": 15400,
+  "f1": 15476,
+  "kind": "a"
+ },
+ "10_alice_garden_open": {
+  "vid": "L_DkuirvQ5E",
+  "f0": 12855,
+  "f1": 12933,
+  "kind": "a"
+ },
+ "11_alice_garden_hold": {
+  "vid": "L_DkuirvQ5E",
+  "f0": 13330,
+  "f1": 13470,
+  "kind": "b"
+ },
+ "12_oz_emerald_open": {
+  "vid": "Gg48A0FmcIA",
+  "f0": 4335,
+  "f1": 4393,
+  "kind": "a"
+ },
+ "13_oz_poppy_hold": {
+  "vid": "Gg48A0FmcIA",
+  "f0": 4244,
+  "f1": 4300,
+  "kind": "b"
+ },
+ "14_pulltab_sequential": {
+  "vid": "VF9N0OYz9Xs",
+  "f0": 85,
+  "f1": 215,
+  "kind": "c"
+ },
+ "16_pixar_lattice_open": {
+  "vid": "dC_jlQRUXcA",
+  "f0": 5236,
+  "f1": 5287,
+  "kind": "a"
+ }
+}

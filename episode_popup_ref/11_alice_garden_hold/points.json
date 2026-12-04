@@ -1,0 +1,8 @@
+{"base_text":{"role":"base: text box corner on page","anchors":[[13330,290,405]]},
+ "flamingo_neck":{"role":"long thin piece: back flamingo head (neck tip)","anchors":[[13330,806,60]]},
+ "soldier_L":{"role":"card soldier head (overhanging left edge)","anchors":[[13330,186,157]]},
+ "back_R_flamingo":{"role":"back row right-end flamingo tail tip","anchors":[[13330,1140,250]]},
+ "mid_balust":{"role":"middle: balustrade right end","anchors":[[13330,770,290]]},
+ "front_alice":{"role":"front: Alice head","anchors":[[13330,975,345]]},
+ "fig_hedgehog":{"role":"small cut-out: hedgehog (upper)","anchors":[[13330,950,292]]},
+ "_cfg":{"base":"base_text","pieces":["flamingo_neck","soldier_L","back_R_flamingo","mid_balust","front_alice","fig_hedgehog"]}}

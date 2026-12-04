@@ -1,0 +1,109 @@
+{
+ "segment": "07_detroit_hudson_hold",
+ "video": "bFYjSeOjH9M",
+ "fps": 24.0,
+ "frame_range": [
+  378,
+  419
+ ],
+ "n_frames": 42,
+ "resolution": [
+  1920,
+  1080
+ ],
+ "px_to_720p": 0.6667,
+ "roles": {
+  "page_R": "base: held right page top-outer corner",
+  "page_L": "left page top-outer corner",
+  "back_tower": "tallest: central tower top (flag)",
+  "mid_wingL": "middle: left wing roof corner",
+  "mid_wingR": "middle: right wing roof corner",
+  "front_base": "front: building base corner"
+ },
+ "book_motion": {
+  "point": "page_R",
+  "ptp_x_px_720p": 6.23,
+  "ptp_y_px_720p": 12.07,
+  "dom_freq_x_hz": 0.57,
+  "dom_freq_y_hz": 0.57
+ },
+ "pieces": {
+  "page_L": {
+   "role": "left page top-outer corner",
+   "dist_to_base_px_720p": 584.2,
+   "rel_ptp_x_px_720p": 1.99,
+   "rel_ptp_y_px_720p": 8.38,
+   "rel_ptp_pct_of_dist": 1.43,
+   "rel_detrended_ptp_y_px_720p": 8.15,
+   "rel_dom_freq_y_hz": 0.57,
+   "vel_y_corr_with_book": 0.5,
+   "lag_frames_vs_book": 5,
+   "lum_min": 122.8,
+   "lum_max": 134.3
+  },
+  "back_tower": {
+   "role": "tallest: central tower top (flag)",
+   "dist_to_base_px_720p": 440.4,
+   "rel_ptp_x_px_720p": 12.66,
+   "rel_ptp_y_px_720p": 19.75,
+   "rel_ptp_pct_of_dist": 4.48,
+   "rel_detrended_ptp_y_px_720p": 11.3,
+   "rel_dom_freq_y_hz": 0.57,
+   "vel_y_corr_with_book": -0.72,
+   "lag_frames_vs_book": 4,
+   "lum_min": 157.8,
+   "lum_max": 170.3
+  },
+  "mid_wingL": {
+   "role": "middle: left wing roof corner",
+   "dist_to_base_px_720p": 483.7,
+   "rel_ptp_x_px_720p": 6.42,
+   "rel_ptp_y_px_720p": 14.31,
+   "rel_ptp_pct_of_dist": 2.96,
+   "rel_detrended_ptp_y_px_720p": 7.39,
+   "rel_dom_freq_y_hz": 0.57,
+   "vel_y_corr_with_book": -0.58,
+   "lag_frames_vs_book": 0,
+   "lum_min": 132.4,
+   "lum_max": 148.6
+  },
+  "mid_wingR": {
+   "role": "middle: right wing roof corner",
+   "dist_to_base_px_720p": 257.7,
+   "rel_ptp_x_px_720p": 3.78,
+   "rel_ptp_y_px_720p": 16.21,
+   "rel_ptp_pct_of_dist": 6.29,
+   "rel_detrended_ptp_y_px_720p": 10.37,
+   "rel_dom_freq_y_hz": 0.57,
+   "vel_y_corr_with_book": -0.74,
+   "lag_frames_vs_book": 0,
+   "lum_min": 155.0,
+   "lum_max": 164.0
+  },
+  "front_base": {
+   "role": "front: building base corner",
+   "dist_to_base_px_720p": 288.2,
+   "rel_ptp_x_px_720p": 2.59,
+   "rel_ptp_y_px_720p": 19.06,
+   "rel_ptp_pct_of_dist": 6.61,
+   "rel_detrended_ptp_y_px_720p": 12.32,
+   "rel_dom_freq_y_hz": 0.57,
+   "vel_y_corr_with_book": -0.83,
+   "lag_frames_vs_book": 0,
+   "lum_min": 109.5,
+   "lum_max": 117.8
+  }
+ },
+ "pairwise_rel_y_corr": {
+  "page_L|back_tower": -0.53,
+  "page_L|mid_wingL": -0.41,
+  "page_L|mid_wingR": -0.6,
+  "page_L|front_base": -0.62,
+  "back_tower|mid_wingL": 0.99,
+  "back_tower|mid_wingR": 0.99,
+  "back_tower|front_base": 0.99,
+  "mid_wingL|mid_wingR": 0.98,
+  "mid_wingL|front_base": 0.97,
+  "mid_wingR|front_base": 1.0
+ }
+}

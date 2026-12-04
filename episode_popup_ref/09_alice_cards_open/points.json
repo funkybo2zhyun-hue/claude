@@ -1,0 +1,86 @@
+{
+ "page_L": {
+  "role": "page edge: left page bottom-outer corner",
+  "anchors": [
+   [
+    15476,
+    158,
+    580
+   ]
+  ]
+ },
+ "page_R": {
+  "role": "page edge: right page bottom-outer corner",
+  "anchors": [
+   [
+    15476,
+    1066,
+    602
+   ]
+  ]
+ },
+ "spine": {
+  "role": "gutter bottom (teal headband)",
+  "anchors": [
+   [
+    15476,
+    590,
+    622
+   ]
+  ]
+ },
+ "cards_L_top": {
+  "role": "left card cascade, top card tip",
+  "anchors": [
+   [
+    15476,
+    372,
+    108
+   ]
+  ]
+ },
+ "cards_R_top": {
+  "role": "right card cascade, top card tip",
+  "anchors": [
+   [
+    15476,
+    862,
+    128
+   ]
+  ]
+ },
+ "cards_L_mid": {
+  "role": "left cascade middle card corner",
+  "anchors": [
+   [
+    15476,
+    405,
+    330
+   ]
+  ]
+ },
+ "card_jack": {
+  "role": "front single card (jack) standing on text box",
+  "anchors": [
+   [
+    15476,
+    803,
+    440
+   ]
+  ]
+ },
+ "_cfg": {
+  "base": "spine",
+  "page": [
+   "page_L",
+   "page_R"
+  ],
+  "final_angle": 170,
+  "pieces": [
+   "cards_L_top",
+   "cards_R_top",
+   "cards_L_mid",
+   "card_jack"
+  ]
+ }
+}

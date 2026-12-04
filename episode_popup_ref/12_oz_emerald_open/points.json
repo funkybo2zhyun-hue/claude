@@ -1,0 +1,8 @@
+{"page_L":{"role":"page edge: left page top-outer corner","anchors":[[4393,440,70]]},
+ "page_R":{"role":"page edge: right page bottom-outer corner","anchors":[[4393,1452,815]]},
+ "spine":{"role":"gutter bottom","anchors":[[4393,940,878]]},
+ "arch_tip":{"role":"back/tallest: central arch peak (thin transparent strip)","anchors":[[4393,893,55]]},
+ "left_orn":{"role":"left tower ornament top","anchors":[[4393,560,118]]},
+ "right_orn":{"role":"right tower ornament top","anchors":[[4393,1218,72]]},
+ "front_panel":{"role":"front: 'spectacles' panel top-left","anchors":[[4393,540,625]]},
+ "_cfg":{"base":"spine","page":["page_L","page_R"],"final_angle":165,"pieces":["arch_tip","left_orn","right_orn","front_panel"]}}

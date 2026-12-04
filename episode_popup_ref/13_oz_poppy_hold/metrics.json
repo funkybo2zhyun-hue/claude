@@ -1,0 +1,128 @@
+{
+ "segment": "13_oz_poppy_hold",
+ "video": "Gg48A0FmcIA",
+ "fps": 29.97,
+ "frame_range": [
+  4244,
+  4300
+ ],
+ "n_frames": 57,
+ "resolution": [
+  1920,
+  1080
+ ],
+ "px_to_720p": 0.6667,
+ "roles": {
+  "base_text": "base: text box lower-left corner",
+  "wing_L": "long thin piece: bird left wing tip",
+  "wing_R": "long thin piece: bird right wing tip",
+  "bird_head": "bird head/beak",
+  "flower_back": "back flower centre",
+  "flower_mid": "middle flower (purple) centre",
+  "flower_front": "front flower centre"
+ },
+ "book_motion": {
+  "point": "base_text",
+  "ptp_x_px_720p": 21.76,
+  "ptp_y_px_720p": 60.41,
+  "dom_freq_x_hz": 0.53,
+  "dom_freq_y_hz": 0.53
+ },
+ "pieces": {
+  "wing_L": {
+   "role": "long thin piece: bird left wing tip",
+   "dist_to_base_px_720p": 472.3,
+   "rel_ptp_x_px_720p": 40.64,
+   "rel_ptp_y_px_720p": 26.7,
+   "rel_ptp_pct_of_dist": 8.6,
+   "rel_detrended_ptp_y_px_720p": 9.1,
+   "rel_dom_freq_y_hz": 0.53,
+   "vel_y_corr_with_book": -0.66,
+   "lag_frames_vs_book": -1,
+   "lum_min": 164.9,
+   "lum_max": 173.6
+  },
+  "wing_R": {
+   "role": "long thin piece: bird right wing tip",
+   "dist_to_base_px_720p": 657.1,
+   "rel_ptp_x_px_720p": 41.52,
+   "rel_ptp_y_px_720p": 22.5,
+   "rel_ptp_pct_of_dist": 6.32,
+   "rel_detrended_ptp_y_px_720p": 10.87,
+   "rel_dom_freq_y_hz": 0.53,
+   "vel_y_corr_with_book": 0.52,
+   "lag_frames_vs_book": 5,
+   "lum_min": 143.2,
+   "lum_max": 157.8
+  },
+  "bird_head": {
+   "role": "bird head/beak",
+   "dist_to_base_px_720p": 617.2,
+   "rel_ptp_x_px_720p": 39.91,
+   "rel_ptp_y_px_720p": 29.32,
+   "rel_ptp_pct_of_dist": 6.47,
+   "rel_detrended_ptp_y_px_720p": 10.37,
+   "rel_dom_freq_y_hz": 1.05,
+   "vel_y_corr_with_book": -0.52,
+   "lag_frames_vs_book": 0,
+   "lum_min": 172.7,
+   "lum_max": 200.0
+  },
+  "flower_back": {
+   "role": "back flower centre",
+   "dist_to_base_px_720p": 440.2,
+   "rel_ptp_x_px_720p": 29.06,
+   "rel_ptp_y_px_720p": 43.28,
+   "rel_ptp_pct_of_dist": 9.83,
+   "rel_detrended_ptp_y_px_720p": 24.95,
+   "rel_dom_freq_y_hz": 0.53,
+   "vel_y_corr_with_book": -0.96,
+   "lag_frames_vs_book": 0,
+   "lum_min": 127.7,
+   "lum_max": 183.5
+  },
+  "flower_mid": {
+   "role": "middle flower (purple) centre",
+   "dist_to_base_px_720p": 507.6,
+   "rel_ptp_x_px_720p": 34.11,
+   "rel_ptp_y_px_720p": 32.89,
+   "rel_ptp_pct_of_dist": 6.72,
+   "rel_detrended_ptp_y_px_720p": 15.6,
+   "rel_dom_freq_y_hz": 0.53,
+   "vel_y_corr_with_book": -0.81,
+   "lag_frames_vs_book": 0,
+   "lum_min": 124.2,
+   "lum_max": 164.7
+  },
+  "flower_front": {
+   "role": "front flower centre",
+   "dist_to_base_px_720p": 371.7,
+   "rel_ptp_x_px_720p": 23.36,
+   "rel_ptp_y_px_720p": 46.95,
+   "rel_ptp_pct_of_dist": 12.63,
+   "rel_detrended_ptp_y_px_720p": 30.81,
+   "rel_dom_freq_y_hz": 0.53,
+   "vel_y_corr_with_book": -0.99,
+   "lag_frames_vs_book": 0,
+   "lum_min": 159.4,
+   "lum_max": 187.4
+  }
+ },
+ "pairwise_rel_y_corr": {
+  "wing_L|wing_R": 0.66,
+  "wing_L|bird_head": 0.94,
+  "wing_L|flower_back": 0.96,
+  "wing_L|flower_mid": 0.99,
+  "wing_L|flower_front": 0.93,
+  "wing_R|bird_head": 0.85,
+  "wing_R|flower_back": 0.49,
+  "wing_R|flower_mid": 0.62,
+  "wing_R|flower_front": 0.4,
+  "bird_head|flower_back": 0.88,
+  "bird_head|flower_mid": 0.94,
+  "bird_head|flower_front": 0.82,
+  "flower_back|flower_mid": 0.99,
+  "flower_back|flower_front": 0.99,
+  "flower_mid|flower_front": 0.96
+ }
+}

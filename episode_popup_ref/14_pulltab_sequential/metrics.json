@@ -1,0 +1,151 @@
+{
+ "segment": "14_pulltab_sequential",
+ "video": "VF9N0OYz9Xs",
+ "fps": 30.0,
+ "frame_range": [
+  85,
+  215
+ ],
+ "n_frames": 131,
+ "resolution": [
+  1920,
+  1080
+ ],
+ "px_to_720p": 0.6667,
+ "roles": {
+  "base_page": "base: card bottom-left corner",
+  "tab_tip": "pull tab: top outer corner",
+  "slider_fig": "slider strip with man figure: hat top",
+  "flap1_label": "flap 1: printed '1' (visible only after flip)",
+  "flap1_corner": "flap 1: outer top-left corner",
+  "flap2_label": "flap 2: printed '2' (visible only after flip)",
+  "flap2_corner": "flap 2: outer top-left corner"
+ },
+ "pieces": {
+  "tab_tip": {
+   "role": "pull tab: top outer corner",
+   "first_tracked_frame": 112,
+   "path_len_px_720p": 156.9,
+   "t10": 148,
+   "t50": 180,
+   "t90": 197,
+   "overshoot_px_720p": 0.35,
+   "overshoot_pct_of_path": 0.2,
+   "sign_changes_after_t90(>=1px)": 0,
+   "frames_from_t90_to_settle_within_1px": 9,
+   "lum_start": 95.9,
+   "lum_end": 135.6
+  },
+  "slider_fig": {
+   "role": "slider strip with man figure: hat top",
+   "first_tracked_frame": 186,
+   "path_len_px_720p": 2.3,
+   "t10": 196,
+   "t50": 203,
+   "t90": 209,
+   "overshoot_px_720p": 0.08,
+   "overshoot_pct_of_path": 3.3,
+   "sign_changes_after_t90(>=1px)": 0,
+   "frames_from_t90_to_settle_within_1px": 0,
+   "lum_start": 156.1,
+   "lum_end": 172.1
+  },
+  "flap1_label": {
+   "role": "flap 1: printed '1' (visible only after flip)",
+   "first_tracked_frame": 137,
+   "path_len_px_720p": 92.7,
+   "t10": 153,
+   "t50": 182,
+   "t90": 200,
+   "overshoot_px_720p": 0.09,
+   "overshoot_pct_of_path": 0.1,
+   "sign_changes_after_t90(>=1px)": 0,
+   "frames_from_t90_to_settle_within_1px": 7,
+   "lum_start": 83.6,
+   "lum_end": 129.2
+  },
+  "flap1_corner": {
+   "role": "flap 1: outer top-left corner",
+   "first_tracked_frame": 137,
+   "path_len_px_720p": 92.9,
+   "t10": 153,
+   "t50": 182,
+   "t90": 200,
+   "overshoot_px_720p": 0.02,
+   "overshoot_pct_of_path": 0.0,
+   "sign_changes_after_t90(>=1px)": 0,
+   "frames_from_t90_to_settle_within_1px": 7,
+   "lum_start": 191.0,
+   "lum_end": 201.2
+  },
+  "flap2_label": {
+   "role": "flap 2: printed '2' (visible only after flip)",
+   "first_tracked_frame": 187,
+   "path_len_px_720p": 25.6,
+   "t10": 190,
+   "t50": 197,
+   "t90": 204,
+   "overshoot_px_720p": 0.08,
+   "overshoot_pct_of_path": 0.3,
+   "sign_changes_after_t90(>=1px)": 0,
+   "frames_from_t90_to_settle_within_1px": 3,
+   "lum_start": 68.1,
+   "lum_end": 115.6
+  },
+  "flap2_corner": {
+   "role": "flap 2: outer top-left corner",
+   "first_tracked_frame": 184,
+   "path_len_px_720p": 70.5,
+   "t10": 185,
+   "t50": 186,
+   "t90": 187,
+   "overshoot_px_720p": 10.36,
+   "overshoot_pct_of_path": 14.7,
+   "sign_changes_after_t90(>=1px)": 0,
+   "frames_from_t90_to_settle_within_1px": 19,
+   "lum_start": 156.2,
+   "lum_end": 186.5
+  }
+ },
+ "roi_motion": {
+  "flap1_zone": {
+   "box": [
+    440,
+    380,
+    700,
+    620
+   ],
+   "peak_frame": 137,
+   "start_frame(>25%peak)": 135,
+   "end_frame(>25%peak)": 138,
+   "active_frames": 4,
+   "peak_mean_absdiff": 32.77
+  },
+  "flap2_zone": {
+   "box": [
+    700,
+    370,
+    980,
+    620
+   ],
+   "peak_frame": 186,
+   "start_frame(>25%peak)": 110,
+   "end_frame(>25%peak)": 203,
+   "active_frames": 94,
+   "peak_mean_absdiff": 23.15
+  },
+  "tab_zone": {
+   "box": [
+    1480,
+    200,
+    1800,
+    720
+   ],
+   "peak_frame": 115,
+   "start_frame(>25%peak)": 87,
+   "end_frame(>25%peak)": 214,
+   "active_frames": 128,
+   "peak_mean_absdiff": 8.56
+  }
+ }
+}

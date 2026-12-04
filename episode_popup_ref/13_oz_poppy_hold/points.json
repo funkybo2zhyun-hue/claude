@@ -1,0 +1,8 @@
+{"base_text":{"role":"base: text box lower-left corner","anchors":[[4244,488,535]]},
+ "wing_L":{"role":"long thin piece: bird left wing tip","anchors":[[4244,1075,153]]},
+ "wing_R":{"role":"long thin piece: bird right wing tip","anchors":[[4244,1368,86]]},
+ "bird_head":{"role":"bird head/beak","anchors":[[4244,1352,198]]},
+ "flower_back":{"role":"back flower centre","anchors":[[4244,1130,395]]},
+ "flower_mid":{"role":"middle flower (purple) centre","anchors":[[4244,1245,495]]},
+ "flower_front":{"role":"front flower centre","anchors":[[4244,1008,722]]},
+ "_cfg":{"base":"base_text","pieces":["wing_L","wing_R","bird_head","flower_back","flower_mid","flower_front"]}}

@@ -1,0 +1,8 @@
+{"page_L":{"role":"page edge: left page top-outer corner","anchors":[[1257,530,315]]},
+ "page_R":{"role":"page edge: right page top-outer corner","anchors":[[1257,1425,395]]},
+ "tower_TL":{"role":"tallest: tower top-left corner","anchors":[[1257,942,192]]},
+ "tower_TR":{"role":"tallest: tower top-right corner","anchors":[[1257,1068,200]]},
+ "mid_block":{"role":"middle: small block top corner (left)","anchors":[[1257,850,318]]},
+ "right_wing":{"role":"middle-right: wing step corner","anchors":[[1257,1150,410]]},
+ "front_base":{"role":"front: tower base bottom on gutter","anchors":[[1257,945,690]]},
+ "_cfg":{"base":"page_R","page":["page_L","page_R"],"final_angle":165,"pieces":["tower_TL","tower_TR","mid_block","right_wing","front_base"]}}

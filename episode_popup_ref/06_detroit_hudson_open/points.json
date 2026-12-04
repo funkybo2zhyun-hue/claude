@@ -1,0 +1,81 @@
+{
+ "page_L": {
+  "role": "page edge: moving left page, top-outer corner",
+  "anchors": [
+   [
+    378,
+    435,
+    425
+   ]
+  ]
+ },
+ "page_R": {
+  "role": "page edge: held right page, top-outer corner",
+  "anchors": [
+   [
+    378,
+    1307,
+    500
+   ]
+  ]
+ },
+ "back_tower": {
+  "role": "back/tallest: central tower top (flag)",
+  "anchors": [
+   [
+    378,
+    826,
+    48
+   ],
+   [
+    340,
+    925,
+    116
+   ]
+  ]
+ },
+ "mid_wingL": {
+  "role": "middle: left wing roof corner",
+  "anchors": [
+   [
+    378,
+    645,
+    205
+   ]
+  ]
+ },
+ "mid_wingR": {
+  "role": "middle: right wing roof corner",
+  "anchors": [
+   [
+    378,
+    1020,
+    240
+   ]
+  ]
+ },
+ "front_base": {
+  "role": "front: building base front corner (on page)",
+  "anchors": [
+   [
+    378,
+    880,
+    557
+   ]
+  ]
+ },
+ "_cfg": {
+  "base": "page_R",
+  "page": [
+   "page_L",
+   "page_R"
+  ],
+  "final_angle": 165,
+  "pieces": [
+   "back_tower",
+   "mid_wingL",
+   "mid_wingR",
+   "front_base"
+  ]
+ }
+}

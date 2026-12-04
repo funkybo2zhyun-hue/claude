@@ -1,0 +1,8 @@
+{"base_panel":{"role":"base: comic panel corner on lower page","anchors":[[1502,562,500]]},
+ "back_page":{"role":"back page (held by hand): sky panel top-left","anchors":[[1502,412,40]]},
+ "roof_ridge":{"role":"back layer: gate roof ridge corner","anchors":[[1502,503,102]]},
+ "eave_L":{"role":"middle: roof eave left tip (long thin overhang)","anchors":[[1502,404,215]]},
+ "eave_R":{"role":"middle: roof eave right tip","anchors":[[1502,911,226]]},
+ "front_row":{"role":"front layer: people row head","anchors":[[1502,470,412]]},
+ "fig_small":{"role":"small cut-out figure group, front right","anchors":[[1502,760,456]]},
+ "_cfg":{"base":"base_panel","pieces":["back_page","roof_ridge","eave_L","eave_R","front_row","fig_small"]}}
