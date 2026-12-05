@@ -1,0 +1,284 @@
+{
+ "A_FXPV": {
+  "fps": 30,
+  "seed": [
+   30,
+   488,
+   150
+  ],
+  "polarity": "bright",
+  "contrast": 35,
+  "min_val": 160,
+  "min_area": 4,
+  "max_area": 600,
+  "gate": 25,
+  "bg_sigma": 10
+ },
+ "B_5cqw": {
+  "fps": 29.97,
+  "bg_sigma": 25,
+  "close": 5,
+  "parts": [
+   {
+    "seed": [
+     60,
+     310,
+     70
+    ],
+    "start": 40,
+    "end": 125,
+    "polarity": "abs",
+    "contrast": 22,
+    "min_area": 20,
+    "max_area": 6000,
+    "gate": 45
+   },
+   {
+    "seed": [
+     190,
+     305,
+     368
+    ],
+    "start": 126,
+    "end": 229,
+    "polarity": "bright",
+    "white": [
+     90,
+     140
+    ],
+    "contrast": 15,
+    "min_area": 5,
+    "max_area": 3000,
+    "gate": 35,
+    "bg_sigma": 15,
+    "max_lost": 10,
+    "mask_rects": [
+     [
+      0,
+      0,
+      640,
+      250
+     ]
+    ]
+   }
+  ]
+ },
+ "C_h3cX": {
+  "fps": 30,
+  "bg_sigma": 12,
+  "pick": "score",
+  "parts": [
+   {
+    "seed": [
+     143,
+     340,
+     290
+    ],
+    "start": 35,
+    "end": 155,
+    "polarity": "bright",
+    "contrast": 50,
+    "min_val": 200,
+    "min_area": 15,
+    "max_area": 1500,
+    "gate": 70,
+    "max_lost": 15,
+    "area_ratio": 3
+   },
+   {
+    "seed": [
+     156,
+     280,
+     240
+    ],
+    "start": 156,
+    "end": 599,
+    "polarity": "bright",
+    "contrast": 60,
+    "min_val": 215,
+    "min_area": 30,
+    "max_area": 2500,
+    "gate": 160,
+    "max_lost": 40,
+    "close": 5,
+    "bg_sigma": 15
+   }
+  ]
+ },
+ "D_6PBU": {
+  "fps": 30,
+  "bg_sigma": 10,
+  "parts": [
+   {
+    "seed": [
+     64,
+     350,
+     64
+    ],
+    "start": 63,
+    "end": 67,
+    "polarity": "abs",
+    "contrast": 25,
+    "min_area": 15,
+    "max_area": 1500,
+    "gate": 45,
+    "max_lost": 3,
+    "vel_alpha": 0.7,
+    "use_motion": true,
+    "motion": 20,
+    "mask_rects": [
+     [
+      420,
+      0,
+      640,
+      360
+     ]
+    ]
+   },
+   {
+    "seed": [
+     90,
+     210,
+     300
+    ],
+    "start": 81,
+    "end": 239,
+    "polarity": "bright",
+    "min_val": 150,
+    "contrast": 30,
+    "min_area": 10,
+    "max_area": 1500,
+    "gate": 30,
+    "max_lost": 10
+   }
+  ],
+  "manual": [
+   [
+    68,
+    239,
+    88
+   ],
+   [
+    69,
+    218,
+    102
+   ],
+   [
+    70,
+    207,
+    119
+   ],
+   [
+    71,
+    197,
+    138
+   ],
+   [
+    72,
+    185,
+    160
+   ],
+   [
+    73,
+    176,
+    180
+   ],
+   [
+    74,
+    164,
+    203
+   ],
+   [
+    75,
+    157,
+    230
+   ],
+   [
+    76,
+    147,
+    262
+   ],
+   [
+    77,
+    138,
+    297
+   ],
+   [
+    78,
+    135,
+    315
+   ],
+   [
+    79,
+    138,
+    340
+   ],
+   [
+    80,
+    141,
+    338
+   ]
+  ]
+ },
+ "E_ZtIr": {
+  "fps": 24,
+  "mode": "template",
+  "seed": [
+   88,
+   225,
+   150,
+   525,
+   325
+  ],
+  "start": 86,
+  "end": 140,
+  "search": 50
+ },
+ "F_HK4R": {
+  "fps": 29.97,
+  "fixed_camera": true,
+  "median_bg": true,
+  "polarity": "abs",
+  "contrast": 18,
+  "min_area": 2,
+  "max_area": 400,
+  "gate": 45,
+  "bg_sigma": 6,
+  "max_lost": 4,
+  "mask_rects": [
+   [
+    0,
+    0,
+    640,
+    75
+   ],
+   [
+    0,
+    340,
+    640,
+    480
+   ]
+  ],
+  "note": "one flight shown twice: real time (frames 50-75) then 4x slow motion (frames 200-292)",
+  "parts": [
+   {
+    "seed": [
+     64,
+     358,
+     219
+    ],
+    "start": 48,
+    "end": 80
+   },
+   {
+    "seed": [
+     262,
+     409,
+     181
+    ],
+    "start": 196,
+    "end": 300
+   }
+  ]
+ }
+}
