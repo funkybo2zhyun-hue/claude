@@ -1,0 +1,13 @@
+12-08 21:56:22 start renderA2.py T=5400 parts=6 GL=/Users/mac/render_jobs/gugak/gl
+12-08 22:01:31 part 0 frames 0-900 exit=0 got=900 want=900
+12-08 22:01:31 part 1 frames 900-1800 exit=0 got=900 want=900
+12-08 22:01:31 part 2 frames 1800-2700 exit=0 got=900 want=900
+12-08 22:01:32 part 3 frames 2700-3600 exit=0 got=900 want=900
+12-08 22:01:32 part 4 frames 3600-4500 exit=0 got=900 want=900
+12-08 22:01:32 part 5 frames 4500-5400 exit=0 got=900 want=900
+12-08 22:01:32 render done in 5 min
+12-08 22:03:03 preview /Users/mac/render_jobs/gugak/gl/_out/A2/A2_prev.mp4 frames=5400 size=16MB
+12-08 22:03:04 vis: A2 lag1s mean8.2 >8:16% >20:11% lag3s mean16.0 >8:25% >20:20%
+12-08 22:03:08 qc: frames 5400 wrap 0.59 step mean 0.27 max 0.57 at 249
+dark-hole frames 0 [] 
+12-08 22:03:08 DONE
