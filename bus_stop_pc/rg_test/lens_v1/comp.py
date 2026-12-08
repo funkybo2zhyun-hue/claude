@@ -6,7 +6,7 @@ usage: comp.py FGDIR LENSDIR OUTDIR K0 N   (writes c_####.png 1320x480)"""
 import os, sys
 import numpy as np, cv2
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from view import disp
+from view import disp, disp_cp
 HERE = os.path.dirname(os.path.abspath(__file__))
 RW, RH = 1320, 480
 FGA = cv2.resize(np.load(os.path.join(HERE, "fg_alpha_plate.npy")), (RW, RH), interpolation=cv2.INTER_AREA)[..., None]
@@ -35,6 +35,6 @@ if __name__ == "__main__":
     FG, LE, OUT, K0, N = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5])
     os.makedirs(OUT, exist_ok=True)
     for k in range(K0, K0 + N):
-        o = disp(comp(os.path.join(FG, f"f_{k:04d}.hdr"), os.path.join(LE, f"r_{k + 1:04d}.hdr")))
+        o = disp_cp(comp(os.path.join(FG, f"f_{k:04d}.hdr"), os.path.join(LE, f"r_{k + 1:04d}.hdr")))
         cv2.imencode(".png", o)[1].tofile(os.path.join(OUT, f"c_{k:04d}.png"))
         if k % 40 == 0: print(k, flush=True)

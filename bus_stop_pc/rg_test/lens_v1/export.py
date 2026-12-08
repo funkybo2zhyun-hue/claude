@@ -15,6 +15,7 @@ os.environ["OPENCV_IO_ENABLE_OPENEXR"] = "1"
 import numpy as np, cv2, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT, F0, N = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]); STILL = len(sys.argv) > 4 and sys.argv[4] == "still"
+FGONLY = os.environ.get("FGONLY") == "1"   # re-write fg/ only (matte fix; bg and the lens render are unchanged)
 KOFF = int(sys.argv[4]) if len(sys.argv) > 4 and sys.argv[4] != "still" else 0   # file index of the first frame (chunks)
 TC = os.path.join(os.path.dirname(HERE), "h5tc")
 sys.argv = ["h5tc.py", "lib"]; sys.path.insert(0, TC)
@@ -52,7 +53,7 @@ EMF = np.zeros((S.H, S.W), np.float32)
 cv2.circle(EMF, (1640, 72), 18, 1, -1)
 for x in (442, 575, 660): cv2.circle(EMF, (x, 242), 8, 1, -1)
 EMF[250:460, 1660:] = np.load(os.path.join(HERE, "fg_sam.npz"))["cafe"][250:460, 1660:].astype(np.float32) > 0.5
-LIFT = np.clip((1 - FG) + EMF, 0, 1); LIFT = cv2.GaussianBlur(LIFT, (0, 0), 1.0) * LIFT
+LIFT = np.clip((1 - FG) + EMF, 0, 1); LIFT = cv2.GaussianBlur(LIFT, (0, 0), 1.0) * (1 - ADB)
 EXRH = []
 
 
@@ -77,10 +78,11 @@ if __name__ == "__main__":
         i = F0 + kk; t = i / S.FPS
         o, G, wv = S.frame(t)
         h = hdr(o, G, wv)
-        b = pushpull(h, HOLE)
-        wr(os.path.join(OUT, "bg", f"b_{kk:04d}.hdr"), b.astype(np.float32), EXRH)
+        if not FGONLY:
+          b = pushpull(h, HOLE)
+          wr(os.path.join(OUT, "bg", f"b_{kk:04d}.hdr"), b.astype(np.float32), EXRH)
         wr(os.path.join(OUT, "fg", f"f_{kk:04d}.hdr"), h, EXRH)
-        if not STILL:
+        if not STILL and not FGONLY:
             v = lens_bokeh_apply(M.out(M.frame(t)), M.BOK, t, int(round(t * 30)))
             wr(os.path.join(OUT, "v22", f"v_{kk:04d}.png"), (np.clip(v, 0, 1) * 255 + 0.5).astype(np.uint8))
         if kk % 20 == 0: print(kk, N, round(time.time() - t0), "s", flush=True)
