@@ -1,4 +1,4 @@
-# v03 01-1 운해 — 10 s test (v2c)
+﻿# v03 01-1 운해 — 10 s test (v2c)
 
 Plate: MJ 01-1 upscaled → 2640x960. Loop length T = 90 s (5400 frames); every motion has a whole number of cycles in T.
 Script: `C:\gl\code_pc\v03_01_render2.py` (K=1.6 WOP=1.8 WTH=-0.25 SHAMP=0.15 SHL=2).
@@ -25,5 +25,6 @@ Script: `C:\gl\code_pc\v03_01_render2.py` (K=1.6 WOP=1.8 WTH=-0.25 SHAMP=0.15 SH
 3. mist bands had a hard top/bottom edge, and stopped in a vertical line where a cliff straddled two depth layers → sin² band envelope + depth-based occlusion.
 4. cloud shadows also brightened cloud past white (255) → darken-only + hard ceiling 236.
 5. gate 14 % → cloud swell ×1.6, shadows 0.15.
+6. (re-render v2d) the cloud-shadow noise strip was blurred without wrap padding, so its period had a seam (jump 0.22σ vs 0.002σ normal) that would slide across the screen as a faint vertical line twice per loop. Fixed with wrap-padded blur (jump now ≈ normal step); mist-wisp lighting blur fixed the same way. QC unchanged: 600 frames, 0 holes, seam step 0.221 vs 0.224, gate 24 %, max 230; moving-line detector max 2.63 (pine sway, not a line).
 
 Note: a thick mist sheet can hide the pale right-hand cliff completely for a few seconds, then reveal it again (crops row 3). This is meant to read as the cloud sea rolling over it.
