@@ -1,16 +1,16 @@
 {
  "frames": 5040,
- "step_mean": 10.1192,
- "step_median": 10.087,
- "step_max": 11.7734,
+ "step_mean": 10.1576,
+ "step_median": 10.1262,
+ "step_max": 11.8126,
  "step_max_at": 0,
- "step_p99_over_median": 1.123,
- "loop_step": 11.8008,
+ "step_p99_over_median": 1.122,
+ "loop_step": 11.8318,
  "loop_neighbours": [
-  11.6558,
-  11.6293,
-  11.7734,
-  11.6348
+  11.6868,
+  11.6455,
+  11.8126,
+  11.6517
  ],
  "loop_ratio_local": 1.011,
  "max_pixel": 232,
