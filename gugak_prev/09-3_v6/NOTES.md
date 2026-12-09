@@ -6,3 +6,9 @@ Glints 0.25 s on crest lines + foam (6 per bar). Red pine: sideways sway only. M
 one paper-tone gain per side of each fold (bare paper only), fold stains divided out on paper pixels (grain kept), LaMa over a
 20 px strip on each line; foam re-cut from the clean plate; fold-shading map no longer applied. All 7 spots checked at 100 % in sky,
 mountains and sea (plate + rendered frame), strip in v6c_former_seams_strip.png. Mac loopqc 1.03.
+
+09-3 v6d (replaces v6c): the source plate's dark frame border (top 3, bottom 3, left 7, right 6 px) is gone. The renderer no longer
+pastes the original border back, and the plate carries the painting to every edge (C:\gl\code_pc\v03_09_prep6d.py). Each edge strip
+continues the band just inside it, slid along the painting's own stroke direction (found per 128 px), so there's no crop, stretch,
+mirror chevron or LaMa tone drift. Edge rows/cols now match the next rows in (preview: top 164-166, bottom 81-84, left 132-136, right 107-109).
+4 corners at 300 % in v6d_corners_300pct.png. Mac loopqc 1.03.
