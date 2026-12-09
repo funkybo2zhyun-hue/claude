@@ -1,0 +1,19 @@
+{
+ "frames": 5040,
+ "step_mean": 10.1192,
+ "step_median": 10.087,
+ "step_max": 11.7734,
+ "step_max_at": 0,
+ "step_p99_over_median": 1.123,
+ "loop_step": 11.8008,
+ "loop_neighbours": [
+  11.6558,
+  11.6293,
+  11.7734,
+  11.6348
+ ],
+ "loop_ratio_local": 1.011,
+ "max_pixel": 232,
+ "frames_over_236": 0,
+ "jumps_over_1.5x_median": []
+}
