@@ -35,7 +35,7 @@ sc.render.resolution_x=W;sc.render.resolution_y=H;sc.render.film_transparent=Fal
 sc.view_settings.view_transform='Standard'
 sc.cycles.max_bounces=4
 w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True
-w.node_tree.nodes['Background'].inputs[0].default_value=(0.012,0.016,0.035,1);w.node_tree.nodes['Background'].inputs[1].default_value=1.0
+w.node_tree.nodes['Background'].inputs[0].default_value=(0.005,0.007,0.018,1);w.node_tree.nodes['Background'].inputs[1].default_value=1.0
 def img(p):
     return bpy.data.images.load(p,check_existing=True)
 def mat_tex(name,path,rough=0.85,alpha=False,emis_path=None,back=None,emis=0.0):
@@ -98,7 +98,7 @@ bpy.ops.mesh.primitive_cylinder_add(vertices=96,radius=1.04,depth=0.02,location=
 mc=bpy.data.materials.new('cover');mc.use_nodes=True;mc.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=(0.02,0.015,0.012,1);mc.node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=0.6;cov.data.materials.append(mc)
 # table / backdrop
 bpy.ops.mesh.primitive_plane_add(size=30,location=(0,0,-STK-0.02));tb=bpy.context.object
-mt=bpy.data.materials.new('table');mt.use_nodes=True;mt.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=(0.018,0.024,0.05,1);mt.node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=0.9;tb.data.materials.append(mt)
+mt=bpy.data.materials.new('table');mt.use_nodes=True;mt.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=(0.007,0.009,0.02,1);mt.node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=0.9;tb.data.materials.append(mt)
 # ---------- cards ----------
 meta={d['name']:d for d in json.load(open(D+'cards/meta.json'))}
 PXU=1/780.  # source px -> world units (book radius ~780px)
@@ -120,8 +120,14 @@ for k,(th,r,SCALE,fa,ba,yaw) in enumerate(ring):
     ob.parent=piv;ob.rotation_euler=(0,0,math.pi)
     cards.append((piv,ob,th))
 # tree: two crossed cards on the axis
-tw_,th_=card_dims('tree');tH=float(os.environ.get('TREE_H','1.05'));tW=tH*tw_/th_
-mtree=mat_tex('tree',D+'cards/tree.png',0.8,alpha=True,back=D+'cards/tree.png')
+tw_,th_=card_dims('tree');tH=float(os.environ.get('TREE_H','0.85'));tW=tH*tw_/th_
+mtree=mat_tex('tree',D+'cards/tree.png',0.95,alpha=True,back=D+'cards/tree.png')
+_nt=mtree.node_tree;_b=_nt.nodes['Principled BSDF']
+_lk=[l for l in _nt.links if l.to_socket==_b.inputs['Base Color']][0];_src=_lk.from_socket;_nt.links.remove(_lk)
+_mm=_nt.nodes.new('ShaderNodeMix');_mm.data_type='RGBA';_mm.blend_type='MULTIPLY';_mm.inputs[0].default_value=1.0
+_nt.links.new(_src,_mm.inputs[6]);_mm.inputs[7].default_value=(0.5,0.52,0.6,1);_nt.links.new(_mm.outputs[2],_b.inputs['Base Color'])
+try: _b.inputs['Specular IOR Level'].default_value=0.1
+except Exception: pass
 tpiv=bpy.data.objects.new('tpiv',None);sc.collection.objects.link(tpiv);tpiv.parent=book
 t1=plane('tree1',tW,tH,mtree);t1.parent=tpiv
 t2=plane('tree2',tW,tH,mtree);t2.parent=tpiv;t2.rotation_euler=(0,0,math.pi/2)
@@ -141,10 +147,10 @@ bpy.ops.object.light_add(type='AREA',location=(-1.2,-3.0,2.6));key=bpy.context.o
 key.rotation_euler=(math.radians(50),0,math.radians(-22))
 bpy.ops.object.light_add(type='AREA',location=(2.5,1.5,2.0));rim=bpy.context.object;rim.data.size=2;rim.data.energy=70;rim.data.color=(0.6,0.7,1.0)
 rim.rotation_euler=(math.radians(-45),math.radians(35),0)
-bpy.ops.object.camera_add(location=(0,-5.48,2.27));cam=bpy.context.object;sc.camera=cam
-cam.data.lens=64;cam.data.sensor_width=36;cam.data.dof.use_dof=True;cam.data.dof.focus_distance=5.6;cam.data.dof.aperture_fstop=2.0
+bpy.ops.object.camera_add(location=(0,-5.6,2.2));cam=bpy.context.object;sc.camera=cam
+cam.data.lens=57;cam.data.sensor_width=36;cam.data.dof.use_dof=True;cam.data.dof.focus_distance=5.6;cam.data.dof.aperture_fstop=2.0
 import mathutils
-tgt=mathutils.Vector((0,0,0.3));d=tgt-cam.location;cam.rotation_euler=d.to_track_quat('-Z','Y').to_euler()
+tgt=mathutils.Vector((0,0,0.2));d=tgt-cam.location;cam.rotation_euler=d.to_track_quat('-Z','Y').to_euler()
 # ---------- motion ----------
 t=np.arange(N)/N*T
 step=2*BEAT; nsteps=int(NB/2)
@@ -164,14 +170,14 @@ rs2=np.random.RandomState(11)
 def flake_mat(name,bright):
     m=bpy.data.materials.new(name);m.use_nodes=True;nt=m.node_tree;b=nt.nodes['Principled BSDF']
     b.inputs['Base Color'].default_value=(0.93*bright,0.88*bright,0.78*bright,1);b.inputs['Roughness'].default_value=0.9
-    b.inputs['Emission Color'].default_value=(1,0.93,0.82,1);b.inputs['Emission Strength'].default_value=0.25*bright
+    b.inputs['Emission Color'].default_value=(1,0.93,0.82,1);b.inputs['Emission Strength'].default_value=0.1*bright
     return m
 fm=[flake_mat('fl%d'%i,0.75+0.12*i) for i in range(3)]
 flakes=[]
 HZ=2.6;Z0=-0.1
 for i in range(int(os.environ.get('NSNOW','420'))):
-    r=rs2.uniform(0.008,0.022) if rs2.rand()<0.85 else rs2.uniform(0.025,0.045)
-    bpy.ops.mesh.primitive_circle_add(vertices=7,radius=r,fill_type='NGON',location=(0,0,0))
+    r=rs2.uniform(0.005,0.014) if rs2.rand()<0.85 else rs2.uniform(0.016,0.028)
+    bpy.ops.mesh.primitive_circle_add(vertices=24,radius=r,fill_type='NGON',location=(0,0,0))
     ob=bpy.context.object;ob.data.materials.append(fm[i%3]);ob.cycles.use_motion_blur=False
     x0=rs2.uniform(-2.6,2.6);y0=rs2.uniform(-2.2,2.6);z0=rs2.uniform(0,HZ)
     k=rs2.randint(2,5)  # integer wraps per loop
