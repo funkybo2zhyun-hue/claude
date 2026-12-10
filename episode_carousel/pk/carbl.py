@@ -1,7 +1,16 @@
 # Blender carousel pop-up book. usage: python carbl.py out_dir W H f0 f1 [samples]
 import bpy,bmesh,math,sys,os,numpy as np,json
 sys.path.insert(0,os.path.dirname(__file__))
-from motion import spring
+def spring(drive,fps,f0,zeta,reps=4):
+    n=len(drive); w=2*np.pi*f0; dt=1/fps
+    x=drive[0]; v=0.0; out=np.zeros(n); sub=8; h=dt/sub
+    for r in range(reps):
+        for i in range(n):
+            d=drive[i]
+            for _ in range(sub):
+                a=w*w*(d-x)-2*zeta*w*v; v+=a*h; x+=v*h
+            out[i]=x
+    return out
 D=os.environ.get('CAR_DIR',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','car'))+'/'
 out,W,H,f0,f1=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]),int(sys.argv[4]),int(sys.argv[5])
 SPP=int(sys.argv[6]) if len(sys.argv)>6 else 24
@@ -92,8 +101,7 @@ mt=bpy.data.materials.new('table');mt.use_nodes=True;mt.node_tree.nodes['Princip
 meta={d['name']:d for d in json.load(open(D+'cards/meta.json'))}
 PXU=1/780.  # source px -> world units (book radius ~780px)
 def card_dims(n):
-    import cv2
-    a=cv2.imread(D+f'cards/{n}.png',-1);return a.shape[1],a.shape[0]
+    im_=img(D+f'cards/{n}.png');return im_.size[0],im_.size[1]
 faces=['h_fl','h_fr','h_r','h_br','h_fl_m','h_fr_m','h_r_m','h_br_m']
 rs=np.random.RandomState(4)
 cards=[]
