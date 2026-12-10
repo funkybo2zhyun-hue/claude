@@ -12,8 +12,10 @@ def spring(drive,fps,f0,zeta,reps=4):
             out[i]=x
     return out
 D=os.environ.get('CAR_DIR',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','car'))+'/'
-out,W,H,f0,f1=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]),int(sys.argv[4]),int(sys.argv[5])
-SPP=int(sys.argv[6]) if len(sys.argv)>6 else 24
+A=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else sys.argv[1:]
+out,W,H,f0,f1=A[0],int(A[1]),int(A[2]),int(A[3]),int(A[4])
+SPP=int(A[5]) if len(A)>5 else 24
+os.makedirs(out,exist_ok=True)
 FPS=int(os.environ.get('FPS','30'));BPM=118;BEAT=60/BPM;NB=32;T=NB*BEAT;N=round(T*FPS)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc=bpy.context.scene
