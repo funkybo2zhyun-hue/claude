@@ -1,0 +1,964 @@
+{
+ "loop": {
+  "frames": 2185,
+  "fps": 60,
+  "seconds": 36.417,
+  "bpm": 105.47,
+  "bars": 16,
+  "beat_frames": 34.141,
+  "direction": "forward only, every motion has integer cycles per loop"
+ },
+ "strings": {
+  "S1": {
+   "a1": 14.0,
+   "k1": 4,
+   "a1b": 3.0,
+   "k1b": 7,
+   "a2": 4.0,
+   "k2": 8,
+   "br": 2.0,
+   "kb": 2,
+   "ph1": 0.3,
+   "ph1b": 1.9,
+   "ph2": 4.1,
+   "phb": 0.7,
+   "hx": 0.1
+  },
+  "S2": {
+   "a1": 22.0,
+   "k1": 3,
+   "a1b": 4.5,
+   "k1b": 5,
+   "a2": 6.0,
+   "k2": 7,
+   "br": 4.0,
+   "kb": 2,
+   "ph1": 2.2,
+   "ph1b": 5.0,
+   "ph2": 0.9,
+   "phb": 3.3,
+   "hx": 0.12,
+   "span": [
+    56,
+    1905
+   ]
+  },
+  "S2b": {
+   "a1": 9.0,
+   "k1": 4,
+   "a1b": 2.0,
+   "k1b": 9,
+   "a2": 2.5,
+   "k2": 8,
+   "br": 2.0,
+   "kb": 2,
+   "ph1": 0.4,
+   "ph1b": 3.1,
+   "ph2": 5.2,
+   "phb": 1.2,
+   "hx": 0.1,
+   "span": [
+    1905,
+    2590
+   ]
+  },
+  "S3": {
+   "a1": 10.0,
+   "k1": 5,
+   "a1b": 2.0,
+   "k1b": 8,
+   "a2": 3.0,
+   "k2": 9,
+   "br": 3.0,
+   "kb": 3,
+   "ph1": 4.6,
+   "ph1b": 2.7,
+   "ph2": 2.5,
+   "phb": 5.4,
+   "hx": 0.1
+  }
+ },
+ "string_midspan_dy_px": {
+  "S1": {
+   "x": 1320,
+   "dy_min": -17.5,
+   "dy_max": 18.7
+  },
+  "S2": {
+   "x": 1000,
+   "dy_min": -26.1,
+   "dy_max": 28.7
+  },
+  "S3": {
+   "x": 1230,
+   "dy_min": -20.2,
+   "dy_max": 18.9
+  }
+ },
+ "strings_note": "dy = (m1+breath)*sin(pi*s) + m2*sin(2*pi*s), dx = hx*(...). m1 = a1*sin(k1) + a1b*sin(k1b) (gust partial), m2 = a2*sin(k2); S2 rests on the pole at x=1905 (two spans S2/S2b); S3 hangs from S2 on the left and follows it 60-100% plus its own sway",
+ "bulbs": [
+  {
+   "id": "B00",
+   "state": "lit_low",
+   "string": "S1",
+   "cord_len_px": 64.1,
+   "own_cycles_per_loop": 10,
+   "own_period_s": 3.64,
+   "own_amp_deg": 4.63,
+   "drive_gain": 2.9,
+   "lag_frames": 10,
+   "phase_rad": 0.861,
+   "pulse_gain": 0.5,
+   "angle_range_deg": [
+    -5.3,
+    4.97
+   ]
+  },
+  {
+   "id": "B01",
+   "state": "lit",
+   "string": "S1",
+   "cord_len_px": 102.0,
+   "own_cycles_per_loop": 9,
+   "own_period_s": 4.05,
+   "own_amp_deg": 5.6,
+   "drive_gain": 3.52,
+   "lag_frames": 13,
+   "phase_rad": 4.744,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -7.42,
+    6.91
+   ]
+  },
+  {
+   "id": "B02",
+   "state": "dark",
+   "string": "S1",
+   "cord_len_px": 63.2,
+   "own_cycles_per_loop": 12,
+   "own_period_s": 3.03,
+   "own_amp_deg": 4.59,
+   "drive_gain": 2.88,
+   "lag_frames": 10,
+   "phase_rad": 2.344,
+   "pulse_gain": 0.0,
+   "angle_range_deg": [
+    -7.68,
+    5.29
+   ]
+  },
+  {
+   "id": "B03",
+   "state": "lit",
+   "string": "S1",
+   "cord_len_px": 102.0,
+   "own_cycles_per_loop": 8,
+   "own_period_s": 4.55,
+   "own_amp_deg": 5.6,
+   "drive_gain": 3.52,
+   "lag_frames": 13,
+   "phase_rad": 6.227,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -9.22,
+    8.55
+   ]
+  },
+  {
+   "id": "B04",
+   "state": "lit",
+   "string": "S1",
+   "cord_len_px": 106.1,
+   "own_cycles_per_loop": 9,
+   "own_period_s": 4.05,
+   "own_amp_deg": 5.6,
+   "drive_gain": 3.52,
+   "lag_frames": 13,
+   "phase_rad": 3.827,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -8.35,
+    8.43
+   ]
+  },
+  {
+   "id": "B05",
+   "state": "lit",
+   "string": "S1",
+   "cord_len_px": 102.0,
+   "own_cycles_per_loop": 10,
+   "own_period_s": 3.64,
+   "own_amp_deg": 5.6,
+   "drive_gain": 3.52,
+   "lag_frames": 13,
+   "phase_rad": 1.427,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -8.03,
+    8.63
+   ]
+  },
+  {
+   "id": "B06",
+   "state": "lit",
+   "string": "S1",
+   "cord_len_px": 56.0,
+   "own_cycles_per_loop": 11,
+   "own_period_s": 3.31,
+   "own_amp_deg": 4.33,
+   "drive_gain": 2.7,
+   "lag_frames": 9,
+   "phase_rad": 5.311,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -6.34,
+    6.84
+   ]
+  },
+  {
+   "id": "B07",
+   "state": "lit",
+   "string": "S1",
+   "cord_len_px": 87.0,
+   "own_cycles_per_loop": 9,
+   "own_period_s": 4.05,
+   "own_amp_deg": 5.49,
+   "drive_gain": 3.45,
+   "lag_frames": 12,
+   "phase_rad": 2.911,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -7.46,
+    9.03
+   ]
+  },
+  {
+   "id": "B08",
+   "state": "lit",
+   "string": "S1",
+   "cord_len_px": 88.0,
+   "own_cycles_per_loop": 10,
+   "own_period_s": 3.64,
+   "own_amp_deg": 5.53,
+   "drive_gain": 3.47,
+   "lag_frames": 12,
+   "phase_rad": 0.511,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -7.54,
+    7.28
+   ]
+  },
+  {
+   "id": "B09",
+   "state": "lit",
+   "string": "S1",
+   "cord_len_px": 78.0,
+   "own_cycles_per_loop": 9,
+   "own_period_s": 4.05,
+   "own_amp_deg": 5.15,
+   "drive_gain": 3.23,
+   "lag_frames": 11,
+   "phase_rad": 4.394,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -5.75,
+    5.99
+   ]
+  },
+  {
+   "id": "B10",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 44.0,
+   "own_cycles_per_loop": 13,
+   "own_period_s": 2.8,
+   "own_amp_deg": 3.88,
+   "drive_gain": 2.42,
+   "lag_frames": 8,
+   "phase_rad": 1.994,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -4.74,
+    4.77
+   ]
+  },
+  {
+   "id": "B11",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 65.1,
+   "own_cycles_per_loop": 12,
+   "own_period_s": 3.03,
+   "own_amp_deg": 4.67,
+   "drive_gain": 2.92,
+   "lag_frames": 10,
+   "phase_rad": 5.877,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -6.1,
+    6.27
+   ]
+  },
+  {
+   "id": "B12",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 67.0,
+   "own_cycles_per_loop": 10,
+   "own_period_s": 3.64,
+   "own_amp_deg": 4.74,
+   "drive_gain": 2.97,
+   "lag_frames": 10,
+   "phase_rad": 3.477,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -5.98,
+    6.9
+   ]
+  },
+  {
+   "id": "B13",
+   "state": "dim",
+   "string": "S2",
+   "cord_len_px": 38.3,
+   "own_cycles_per_loop": 14,
+   "own_period_s": 2.6,
+   "own_amp_deg": 3.66,
+   "drive_gain": 2.28,
+   "lag_frames": 7,
+   "phase_rad": 1.077,
+   "pulse_gain": 0.0,
+   "angle_range_deg": [
+    -5.26,
+    5.18
+   ]
+  },
+  {
+   "id": "B14",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 87.0,
+   "own_cycles_per_loop": 10,
+   "own_period_s": 3.64,
+   "own_amp_deg": 5.49,
+   "drive_gain": 3.45,
+   "lag_frames": 12,
+   "phase_rad": 4.96,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -6.47,
+    8.45
+   ]
+  },
+  {
+   "id": "B15",
+   "state": "dark",
+   "string": "S2",
+   "cord_len_px": 36.1,
+   "own_cycles_per_loop": 14,
+   "own_period_s": 2.6,
+   "own_amp_deg": 3.58,
+   "drive_gain": 2.23,
+   "lag_frames": 7,
+   "phase_rad": 2.56,
+   "pulse_gain": 0.0,
+   "angle_range_deg": [
+    -4.99,
+    5.55
+   ]
+  },
+  {
+   "id": "B16",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 43.0,
+   "own_cycles_per_loop": 13,
+   "own_period_s": 2.8,
+   "own_amp_deg": 3.84,
+   "drive_gain": 2.39,
+   "lag_frames": 8,
+   "phase_rad": 0.16,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -5.77,
+    6.01
+   ]
+  },
+  {
+   "id": "B17",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 36.3,
+   "own_cycles_per_loop": 16,
+   "own_period_s": 2.28,
+   "own_amp_deg": 3.59,
+   "drive_gain": 2.23,
+   "lag_frames": 7,
+   "phase_rad": 4.044,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -5.47,
+    5.69
+   ]
+  },
+  {
+   "id": "B18",
+   "state": "lit",
+   "string": "S3",
+   "cord_len_px": 23.1,
+   "own_cycles_per_loop": 17,
+   "own_period_s": 2.14,
+   "own_amp_deg": 3.09,
+   "drive_gain": 1.91,
+   "lag_frames": 6,
+   "phase_rad": 1.644,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -4.52,
+    4.79
+   ]
+  },
+  {
+   "id": "B19",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 17.0,
+   "own_cycles_per_loop": 20,
+   "own_period_s": 1.82,
+   "own_amp_deg": 2.86,
+   "drive_gain": 1.77,
+   "lag_frames": 5,
+   "phase_rad": 5.527,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -4.46,
+    4.42
+   ]
+  },
+  {
+   "id": "B20",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 36.1,
+   "own_cycles_per_loop": 16,
+   "own_period_s": 2.28,
+   "own_amp_deg": 3.58,
+   "drive_gain": 2.23,
+   "lag_frames": 7,
+   "phase_rad": 3.127,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -5.24,
+    5.56
+   ]
+  },
+  {
+   "id": "B21",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 7.1,
+   "own_cycles_per_loop": 19,
+   "own_period_s": 1.92,
+   "own_amp_deg": 2.6,
+   "drive_gain": 1.6,
+   "lag_frames": 5,
+   "phase_rad": 0.727,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -3.91,
+    3.96
+   ]
+  },
+  {
+   "id": "B22",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 36.3,
+   "own_cycles_per_loop": 15,
+   "own_period_s": 2.43,
+   "own_amp_deg": 3.59,
+   "drive_gain": 2.23,
+   "lag_frames": 7,
+   "phase_rad": 4.61,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -5.27,
+    5.61
+   ]
+  },
+  {
+   "id": "B23",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 36.1,
+   "own_cycles_per_loop": 16,
+   "own_period_s": 2.28,
+   "own_amp_deg": 3.58,
+   "drive_gain": 2.23,
+   "lag_frames": 7,
+   "phase_rad": 2.21,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -5.08,
+    5.54
+   ]
+  },
+  {
+   "id": "B24",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 32.1,
+   "own_cycles_per_loop": 15,
+   "own_period_s": 2.43,
+   "own_amp_deg": 3.43,
+   "drive_gain": 2.13,
+   "lag_frames": 7,
+   "phase_rad": 6.094,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -4.99,
+    5.31
+   ]
+  },
+  {
+   "id": "B25",
+   "state": "lit",
+   "string": "S3",
+   "cord_len_px": 9.1,
+   "own_cycles_per_loop": 20,
+   "own_period_s": 1.82,
+   "own_amp_deg": 2.6,
+   "drive_gain": 1.6,
+   "lag_frames": 5,
+   "phase_rad": 3.694,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -4.36,
+    4.16
+   ]
+  },
+  {
+   "id": "B26",
+   "state": "lit",
+   "string": "S3",
+   "cord_len_px": 9.1,
+   "own_cycles_per_loop": 21,
+   "own_period_s": 1.73,
+   "own_amp_deg": 2.6,
+   "drive_gain": 1.6,
+   "lag_frames": 5,
+   "phase_rad": 1.294,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -4.32,
+    4.21
+   ]
+  },
+  {
+   "id": "B27",
+   "state": "dark",
+   "string": "S3",
+   "cord_len_px": 6.1,
+   "own_cycles_per_loop": 19,
+   "own_period_s": 1.92,
+   "own_amp_deg": 2.6,
+   "drive_gain": 1.6,
+   "lag_frames": 5,
+   "phase_rad": 5.177,
+   "pulse_gain": 0.0,
+   "angle_range_deg": [
+    -4.25,
+    4.0
+   ]
+  },
+  {
+   "id": "B28",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 64.2,
+   "own_cycles_per_loop": 11,
+   "own_period_s": 3.31,
+   "own_amp_deg": 4.63,
+   "drive_gain": 2.9,
+   "lag_frames": 10,
+   "phase_rad": 2.777,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -6.97,
+    6.84
+   ]
+  },
+  {
+   "id": "B29",
+   "state": "lit",
+   "string": "S3",
+   "cord_len_px": 36.1,
+   "own_cycles_per_loop": 16,
+   "own_period_s": 2.28,
+   "own_amp_deg": 3.58,
+   "drive_gain": 2.23,
+   "lag_frames": 7,
+   "phase_rad": 0.377,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -5.45,
+    5.39
+   ]
+  },
+  {
+   "id": "B30",
+   "state": "lit",
+   "string": "S3",
+   "cord_len_px": 9.1,
+   "own_cycles_per_loop": 19,
+   "own_period_s": 1.92,
+   "own_amp_deg": 2.6,
+   "drive_gain": 1.6,
+   "lag_frames": 5,
+   "phase_rad": 4.26,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -4.11,
+    4.11
+   ]
+  },
+  {
+   "id": "B31",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 36.1,
+   "own_cycles_per_loop": 15,
+   "own_period_s": 2.43,
+   "own_amp_deg": 3.58,
+   "drive_gain": 2.23,
+   "lag_frames": 7,
+   "phase_rad": 1.86,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -5.32,
+    5.53
+   ]
+  },
+  {
+   "id": "B32",
+   "state": "dark",
+   "string": "S3",
+   "cord_len_px": 6.0,
+   "own_cycles_per_loop": 21,
+   "own_period_s": 1.73,
+   "own_amp_deg": 2.6,
+   "drive_gain": 1.6,
+   "lag_frames": 5,
+   "phase_rad": 5.743,
+   "pulse_gain": 0.0,
+   "angle_range_deg": [
+    -3.79,
+    3.8
+   ]
+  },
+  {
+   "id": "B33",
+   "state": "lit",
+   "string": "S3",
+   "cord_len_px": 7.0,
+   "own_cycles_per_loop": 19,
+   "own_period_s": 1.92,
+   "own_amp_deg": 2.6,
+   "drive_gain": 1.6,
+   "lag_frames": 5,
+   "phase_rad": 3.343,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -3.91,
+    4.19
+   ]
+  },
+  {
+   "id": "B34",
+   "state": "dark",
+   "string": "S3",
+   "cord_len_px": 6.0,
+   "own_cycles_per_loop": 20,
+   "own_period_s": 1.82,
+   "own_amp_deg": 2.6,
+   "drive_gain": 1.6,
+   "lag_frames": 5,
+   "phase_rad": 0.943,
+   "pulse_gain": 0.0,
+   "angle_range_deg": [
+    -3.85,
+    4.04
+   ]
+  },
+  {
+   "id": "B35",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 30.0,
+   "own_cycles_per_loop": 17,
+   "own_period_s": 2.14,
+   "own_amp_deg": 3.35,
+   "drive_gain": 2.08,
+   "lag_frames": 7,
+   "phase_rad": 4.827,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -4.57,
+    4.71
+   ]
+  },
+  {
+   "id": "B36",
+   "state": "lit",
+   "string": "S3",
+   "cord_len_px": 12.0,
+   "own_cycles_per_loop": 19,
+   "own_period_s": 1.92,
+   "own_amp_deg": 2.68,
+   "drive_gain": 1.65,
+   "lag_frames": 5,
+   "phase_rad": 2.427,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -3.92,
+    4.04
+   ]
+  },
+  {
+   "id": "B37",
+   "state": "lit",
+   "string": "S3",
+   "cord_len_px": 32.6,
+   "own_cycles_per_loop": 16,
+   "own_period_s": 2.28,
+   "own_amp_deg": 3.45,
+   "drive_gain": 2.14,
+   "lag_frames": 7,
+   "phase_rad": 0.027,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -4.23,
+    4.38
+   ]
+  },
+  {
+   "id": "B38",
+   "state": "lit",
+   "string": "S3",
+   "cord_len_px": 23.3,
+   "own_cycles_per_loop": 19,
+   "own_period_s": 1.92,
+   "own_amp_deg": 3.1,
+   "drive_gain": 1.92,
+   "lag_frames": 6,
+   "phase_rad": 3.91,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -3.82,
+    3.96
+   ]
+  },
+  {
+   "id": "B39",
+   "state": "lit",
+   "string": "S3",
+   "cord_len_px": 34.0,
+   "own_cycles_per_loop": 14,
+   "own_period_s": 2.6,
+   "own_amp_deg": 3.5,
+   "drive_gain": 2.18,
+   "lag_frames": 7,
+   "phase_rad": 1.51,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -4.2,
+    3.94
+   ]
+  },
+  {
+   "id": "B40",
+   "state": "lit",
+   "string": "S3",
+   "cord_len_px": 36.1,
+   "own_cycles_per_loop": 15,
+   "own_period_s": 2.43,
+   "own_amp_deg": 3.58,
+   "drive_gain": 2.23,
+   "lag_frames": 7,
+   "phase_rad": 5.393,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -3.58,
+    3.58
+   ]
+  },
+  {
+   "id": "B41",
+   "state": "lit",
+   "string": "S2",
+   "cord_len_px": 33.5,
+   "own_cycles_per_loop": 16,
+   "own_period_s": 2.28,
+   "own_amp_deg": 3.48,
+   "drive_gain": 2.16,
+   "lag_frames": 7,
+   "phase_rad": 2.993,
+   "pulse_gain": 1.0,
+   "angle_range_deg": [
+    -3.76,
+    3.61
+   ]
+  },
+  {
+   "id": "B42",
+   "state": "empty_socket",
+   "string": "S2",
+   "cord_len_px": 17.0,
+   "own_cycles_per_loop": 19,
+   "own_period_s": 1.92,
+   "own_amp_deg": 2.86,
+   "drive_gain": 1.77,
+   "lag_frames": 5,
+   "phase_rad": 0.593,
+   "pulse_gain": 0.0,
+   "angle_range_deg": [
+    -3.26,
+    3.26
+   ]
+  },
+  {
+   "id": "B43",
+   "state": "lit_low",
+   "string": "S2",
+   "cord_len_px": 33.0,
+   "own_cycles_per_loop": 15,
+   "own_period_s": 2.43,
+   "own_amp_deg": 3.46,
+   "drive_gain": 2.15,
+   "lag_frames": 7,
+   "phase_rad": 4.477,
+   "pulse_gain": 0.5,
+   "angle_range_deg": [
+    -4.26,
+    4.15
+   ]
+  },
+  {
+   "id": "B44",
+   "state": "lit_low",
+   "string": "S2",
+   "cord_len_px": 33.1,
+   "own_cycles_per_loop": 16,
+   "own_period_s": 2.28,
+   "own_amp_deg": 3.46,
+   "drive_gain": 2.15,
+   "lag_frames": 7,
+   "phase_rad": 2.077,
+   "pulse_gain": 0.5,
+   "angle_range_deg": [
+    -4.64,
+    4.43
+   ]
+  },
+  {
+   "id": "B45",
+   "state": "lit_low",
+   "string": "S2",
+   "cord_len_px": 46.2,
+   "own_cycles_per_loop": 12,
+   "own_period_s": 3.03,
+   "own_amp_deg": 3.96,
+   "drive_gain": 2.47,
+   "lag_frames": 8,
+   "phase_rad": 5.96,
+   "pulse_gain": 0.5,
+   "angle_range_deg": [
+    -5.09,
+    4.92
+   ]
+  }
+ ],
+ "bulbs_note": "pendulum about the cord attach point: angle = own sine (integer cycles) + drive_gain * attach vertical velocity (lag) / max; rotation with Lanczos clamped to local min/max (no ringing)",
+ "beat": {
+  "downbeat_bars1_12": 0.18,
+  "downbeat_bars13_16": [
+   0.19,
+   0.21,
+   0.23,
+   0.25
+  ],
+  "beat3": 0.18,
+  "beats2_4": 0.08,
+  "attack_frames": 2,
+  "decay_tau_frames": 8,
+  "travel": "pulse runs along each string left to right: delay = u*beat",
+  "lit_low_gain": 0.5,
+  "unlit": [
+   "B02",
+   "B15",
+   "B27",
+   "B32",
+   "B34",
+   "B13 dim",
+   "B42 empty"
+  ]
+ },
+ "glow": "measured plate halo split per bulb (3-gaussian responsibilities, NNLS fit) plus fine detail to the nearest bulb; moves and rotates with its bulb, scaled with the bulb brightness; tone: identity to 0.92 linear, tanh shoulder above",
+ "floor": {
+  "amount": "+-6%",
+  "lag_frames": 4,
+  "sigma_px": 320
+ },
+ "windows": [
+  {
+   "id": "W086",
+   "off_at_s": 2.9,
+   "off_for_s": 3.0,
+   "fade_s": 0.5
+  },
+  {
+   "id": "W104",
+   "off_at_s": 7.02,
+   "off_for_s": 6.0,
+   "fade_s": 0.5
+  },
+  {
+   "id": "W054",
+   "off_at_s": 11.13,
+   "off_for_s": 5.4,
+   "fade_s": 0.5
+  },
+  {
+   "id": "W061",
+   "off_at_s": 15.25,
+   "off_for_s": 4.8,
+   "fade_s": 0.5
+  },
+  {
+   "id": "W070",
+   "off_at_s": 19.37,
+   "off_for_s": 4.2,
+   "fade_s": 0.5
+  },
+  {
+   "id": "W029",
+   "off_at_s": 23.48,
+   "off_for_s": 3.6,
+   "fade_s": 0.5
+  },
+  {
+   "id": "W102",
+   "off_at_s": 27.6,
+   "off_for_s": 3.0,
+   "fade_s": 0.5
+  },
+  {
+   "id": "W088",
+   "off_at_s": 31.72,
+   "off_for_s": 6.0,
+   "fade_s": 0.5
+  }
+ ]
+}
