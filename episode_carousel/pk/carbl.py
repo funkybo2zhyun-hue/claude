@@ -120,7 +120,7 @@ for k,(th,r,SCALE,fa,ba,yaw) in enumerate(ring):
     ob.parent=piv;ob.rotation_euler=(0,0,math.pi)
     cards.append((piv,ob,th))
 # tree: two crossed cards on the axis
-tw_,th_=card_dims('tree');tH=1.05;tW=tH*tw_/th_
+tw_,th_=card_dims('tree');tH=float(os.environ.get('TREE_H','1.05'));tW=tH*tw_/th_
 mtree=mat_tex('tree',D+'cards/tree.png',0.8,alpha=True,back=D+'cards/tree.png')
 tpiv=bpy.data.objects.new('tpiv',None);sc.collection.objects.link(tpiv);tpiv.parent=book
 t1=plane('tree1',tW,tH,mtree);t1.parent=tpiv
