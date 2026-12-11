@@ -3,7 +3,7 @@
 import bpy, numpy as np, math, os, sys
 from mathutils import Matrix
 W, H = int(os.environ.get('W', 2640)), int(os.environ.get('H', 960))
-FPS = 30; L = 16*60/34.0; NF = int(round(L*FPS))
+FPS = int(os.environ.get('FPS', 30)); L = 16*60/34.0; NF = int(round(L*FPS))
 F = 1500*W/2640.0; N = int(os.environ.get('N', 110)); NV = 10
 rng = np.random.default_rng(21)
 
@@ -35,7 +35,7 @@ sun('Rim', (math.radians(160), math.radians(35), 0), float(os.environ.get('RIM',
 
 if os.environ.get('DOORL'):
     _pl = bpy.data.lights.new('Door', 'POINT'); _pl.energy = float(os.environ['DOORL']); _pl.color = (1.0, 0.9, 0.76); _pl.shadow_soft_size = 1.5
-    _po = bpy.data.objects.new('Door', _pl); sc.collection.objects.link(_po); _po.location = (0, -(300-H/2)/F*58, -58)
+    _po = bpy.data.objects.new('Door', _pl); sc.collection.objects.link(_po); _po.location = (0, -(300*H/480-H/2)/F*58, -58)
 # broad glossy-only softbox above/in front: its reflection is the satin sheen sliding over each cupped vane as it rocks
 _ld = bpy.data.lights.new('Sheen', 'AREA'); _ld.shape = 'RECTANGLE'; _ld.size = float(os.environ.get('SHS', 14)); _ld.size_y = float(os.environ.get('SHSY', 6)); _ld.energy = float(os.environ.get('SHE', 6000)); _ld.color = (0.85, 0.92, 1.0)
 _so = bpy.data.objects.new('Sheen', _ld); sc.collection.objects.link(_so); _so.location = (0, float(os.environ.get('SHY', 3)), float(os.environ.get('SHZ', 6)))
@@ -192,7 +192,7 @@ def image_feather(path, seed):
 
 if os.environ.get('MODE', 'A') == 'B':
     import glob as _g
-    TP = sorted(_g.glob('/mnt/project-files/baram_stage_ref/feather_test/tex/*.png'))
+    TP = sorted(_g.glob(os.path.join(os.environ.get('TEX', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tex')), '*.png'))) or sorted(_g.glob('/mnt/project-files/baram_stage_ref/feather_test/tex/*.png'))
     VAR = [image_feather(TP[v % len(TP)], 200+v) for v in range(NV)]
 else:
     VAR = [make_curves(f'feather{v}', *feather_curves(100+v)) for v in range(NV)]
@@ -225,7 +225,7 @@ def state(p, t):   # MOTION 2 = falling-leaf glide: wide side swings, descent st
         q = p['q2']; w = 2*np.pi*q*t/L+p['ph']; sw = np.sin(w)
         hwn = (W/2)/F*zn; hhn = (H/2)/F*zn
         xs, ys = p['sx']*hwn, p['sy']*hhn
-        dx, dy = 0.0, (300-H/2)/F*zf                     # door centre in world at depth zf
+        dx, dy = 0.0, (300*H/480-H/2)/F*zf                     # door centre in world at depth zf
         e = u**p['ee']                                         # stays out in the open longer, then is drawn into the light
         x = xs+(dx-xs)*e+p['amp2']*p['len']*sw*(1-u)**.7
         y = ys+(dy-ys)*e+.25*p['len']*np.sin(2*w)*(1-u)
