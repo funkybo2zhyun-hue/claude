@@ -1,0 +1,197 @@
+{
+ "video": "https://youtu.be/UDOSQelY_YY",
+ "offset_note": "broadcast time = original track time - 4.18 s",
+ "scenes": {
+  "S1": "골목 파노라마(멀리 본 거리·작은 가게·나무·구름)",
+  "S2": "가로등·박공지붕 골목(노란 가로등, 파란 지붕, 초록 나무)",
+  "S3": "등나무·파란 자전거 골목(보라 꽃, 바구니 자전거)",
+  "S4": "가게 정면 클로즈(Ordinary Confession 간판·유리창)",
+  "S5": "파란 꽃 클로즈(수채 파랑 위 굵은 남색 선)"
+ },
+ "sections": [
+  {
+   "section": "intro",
+   "start": 0,
+   "end": 19.86,
+   "start_original": 4.18,
+   "end_original": 24.04,
+   "frame_file": "sec01_intro_0007.png",
+   "frame_time": 7.0,
+   "led_scene": "S1",
+   "led_scenes_in_section": [
+    "S1",
+    "S2"
+   ],
+   "desc_ko": "멀리서 본 골목 파노라마. 왼쪽에 작은 Ordinary Confession 가게, 파란 하늘·흰 구름, 연두 나무",
+   "same_scene_as": [
+    "verse2"
+   ]
+  },
+  {
+   "section": "verse1",
+   "start": 19.86,
+   "end": 37.98,
+   "start_original": 24.04,
+   "end_original": 42.16,
+   "frame_file": "sec02_verse1_0022.png",
+   "frame_time": 22.0,
+   "led_scene": "S2",
+   "led_scenes_in_section": [
+    "S2",
+    "S3"
+   ],
+   "desc_ko": "노란 가로등과 분홍빛 3~4층 건물 골목(로우앵글), 후반 28초부터 등나무·자전거 골목으로 바뀜",
+   "same_scene_as": [
+    "chorus1",
+    "last_chorus"
+   ]
+  },
+  {
+   "section": "pre1",
+   "start": 37.98,
+   "end": 60.62,
+   "start_original": 42.16,
+   "end_original": 64.8,
+   "frame_file": "sec03_pre1_0040.jpg",
+   "frame_time": 40.0,
+   "led_scene": "S3",
+   "led_scenes_in_section": [
+    "S3",
+    "S2"
+   ],
+   "desc_ko": "등나무 보라 꽃과 바구니 달린 파란 자전거가 있는 골목, 가운데 둥근 탑 건물",
+   "same_scene_as": [
+    "outro"
+   ]
+  },
+  {
+   "section": "chorus1",
+   "start": 60.62,
+   "end": 78.74,
+   "start_original": 64.8,
+   "end_original": 82.92,
+   "frame_file": "sec04_chorus1_0103.png",
+   "frame_time": 63.0,
+   "led_scene": "S2",
+   "led_scenes_in_section": [
+    "S2",
+    "S4"
+   ],
+   "desc_ko": "파란 지붕 박공집과 노란 가로등 두 개가 있는 골목, 하늘 구름",
+   "same_scene_as": [
+    "verse1",
+    "last_chorus"
+   ]
+  },
+  {
+   "section": "verse2",
+   "start": 78.74,
+   "end": 110.42,
+   "start_original": 82.92,
+   "end_original": 114.6,
+   "frame_file": "sec05_verse2_0125.png",
+   "frame_time": 85.0,
+   "led_scene": "S1",
+   "led_scenes_in_section": [
+    "S4",
+    "S1"
+   ],
+   "desc_ko": "다시 멀리 본 파노라마(파란 지붕 줄, 가로등), 이 구간 대부분은 밴드 클로즈업이라 창문·나무 부분만 보임",
+   "same_scene_as": [
+    "intro"
+   ]
+  },
+  {
+   "section": "pre2",
+   "start": 110.42,
+   "end": 128.55,
+   "start_original": 114.6,
+   "end_original": 132.73,
+   "frame_file": "sec06_pre2_0153.jpg",
+   "frame_time": 113.0,
+   "led_scene": "S4",
+   "led_scenes_in_section": [
+    "S4"
+   ],
+   "desc_ko": "가게 정면 클로즈: 하늘색 Ordinary Confession 간판과 유리창, 창에 LEE MU JIN 손글씨",
+   "same_scene_as": [
+    "chorus2"
+   ]
+  },
+  {
+   "section": "chorus2",
+   "start": 128.55,
+   "end": 166.48,
+   "start_original": 132.73,
+   "end_original": 170.66,
+   "frame_file": "sec07_chorus2_0212.jpg",
+   "frame_time": 132.5,
+   "led_scene": "S4",
+   "led_scenes_in_section": [
+    "S4",
+    "S1",
+    "S2"
+   ],
+   "desc_ko": "가게 정면(프리2와 같은 장면) 유지, 끝 159초부터 가로등·박공지붕 골목",
+   "same_scene_as": [
+    "pre2"
+   ]
+  },
+  {
+   "section": "bridge",
+   "start": 166.48,
+   "end": 179.95,
+   "start_original": 170.66,
+   "end_original": 184.13,
+   "frame_file": "sec08_bridge_0258.png",
+   "frame_time": 178.0,
+   "led_scene": "S5",
+   "led_scenes_in_section": [
+    "S2",
+    "S4",
+    "S5"
+   ],
+   "desc_ko": "파란 꽃 클로즈업 한 장(수채 파랑 위 굵은 남색 선), 이 장면은 클로즈업으로만 잡힘",
+   "same_scene_as": []
+  },
+  {
+   "section": "last_chorus",
+   "start": 179.95,
+   "end": 216.3,
+   "start_original": 184.13,
+   "end_original": 220.48,
+   "frame_file": "sec09_last_chorus_0314.jpg",
+   "frame_time": 194.9,
+   "led_scene": "S2",
+   "led_scenes_in_section": [
+    "S5",
+    "S4",
+    "S1",
+    "S2"
+   ],
+   "desc_ko": "가로등·박공지붕 골목의 큰 나무 부분, 가게 정면·파노라마와 컷마다 번갈아 보임, 진짜 종이 꽃가루",
+   "same_scene_as": [
+    "verse1",
+    "chorus1"
+   ]
+  },
+  {
+   "section": "outro",
+   "start": 216.3,
+   "end": 228.6,
+   "start_original": 220.48,
+   "end_original": 232.78,
+   "frame_file": "sec10_outro_0341.jpg",
+   "frame_time": 221.0,
+   "led_scene": "S3",
+   "led_scenes_in_section": [
+    "S2",
+    "S3"
+   ],
+   "desc_ko": "등나무·파란 자전거 골목으로 디졸브(217.6초), 엔딩 와이드",
+   "same_scene_as": [
+    "pre1"
+   ]
+  }
+ ]
+}
