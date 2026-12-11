@@ -1,0 +1,54 @@
+ref_v01 — 이무진 "에피소드" 싸비 회전목마 레퍼런스 (12/11)
+기준: 무대 전체가 아니라 뒤 LED 전광판에 나오는 내용. 파일명 끝 숫자 = 영상 속 초.
+캡처는 1920px 폭 JPG(원본이 1920 미만이면 원본 크기). E02는 세로 직캠이라 1080x1920.
+
+[A. 이무진 에피소드 실제 무대]
+E01 별책부록 서울 콘서트 Live Clip — https://www.youtube.com/watch?v=fbO4BysqcJ0
+    076 / 112 / 152 / 184 / 204
+    LED: 가운데 세로 LED + 양옆 IMAG. 수채·페인팅 풍 도시/하늘(분홍 노을, 밤 빌딩, 파스텔 들판) 위에 흰 선 구름·도형 낙서가 얹힘. 곡 구간마다 배경 그림이 통째로 바뀜.
+E02 별책부록 2nd 고양 직캠(세로) — https://www.youtube.com/watch?v=qnDthu2O-s4
+    020 / 064 / 144 / 184
+    LED: E01과 같은 콘텐츠를 정면 가까이서. 유화 붓터치 도시+흰 선 구름, 종이비행기와 점선 궤적, 분홍 노을 빌딩, 밤 지붕 마을. 싸비에서 원색 페인팅으로 화면이 가장 밝아짐.
+E03 KBS 열린음악회 231231 — https://www.youtube.com/watch?v=2AwJ3RJmlXQ
+    000 / 140 / 192
+    LED: 거의 없음. 실물 세트(벽난로·책장·소파) 위주, 뒤 LED는 초록 숲·눈꽃 조명 정도.
+E04 2025 MBC 대학가요제 251026 — https://www.youtube.com/watch?v=lt8j9pQJQJ4
+    012 / 044 / 132 / 204
+    LED: 폴라로이드·사진 콜라주가 비스듬히 겹친 화면(모래 위 하트, 바닷가 사람들). 실물 흰 천막과 같이 씀.
+E05 Live Clip — https://www.youtube.com/watch?v=EJgfAhnoCdE
+    LED 내용 없음(빨간 커튼 스튜디오). 캡처 안 함.
+
+[B. TV 음악 프로그램 — 겨울·눈 전광판이 큰 무대]
+T1 KBS 열린음악회 — 유리상자 "눈 오는 밤" 20200202 — https://www.youtube.com/watch?v=BR78SFaBcZc
+    015 / 021 / 135
+    LED: 남색 바탕에 큰 흰 눈 결정이 천천히 떠다님. 화면 전체를 쓰는 단순한 구성이라 원거리에서도 또렷함.
+T2 KBS 열린음악회 — 소향 "All I Want For Christmas Is You" 221225 — https://www.youtube.com/watch?v=tayauWmARCc
+    064 / 112 / 152
+    LED: 가운데 세로 LED에 빨강·초록 크리스마스 오너먼트 패턴. 장식이 많고 원색이라 동화책 느낌과는 거리 있음(대비용).
+T3 KBS 불후의 명곡 — 소향×안신애 "O Holy Night + All I Want For Christmas" 241228 — https://www.youtube.com/watch?v=ejiuS65ZZUM
+    012 / 042 / 264 / 318
+    LED: 전반부(O Holy Night)는 눈 내리는 스노우볼 속 작은 마을, 후반 빠른 곡(싸비)에서 금빛 트리 보케 → 화면 전체 폭설로 크게 바뀜. 곡 템포에 맞춰 LED 에너지가 올라가는 구조.
+T5 JTBC 싱어게인3 스페셜 — "얼음요새" 240111 — https://www.youtube.com/watch?v=iiJmAy5jiAU
+    009 / 075 / 162
+    LED: 파란 얼음 결정·눈 덮인 숲. 밴드 곡, 무대 폭 전체를 파란 톤 하나로 묶음.
+  (본 것 중 뺀 것: 불후 캐럴 토크 5eudlo4B3KI — 무대 아님 / 복면가왕 vITEpyHrRSI — 보라 기본 세트 / 열린음악회 겨울왕국 HwtheK0377M — 분홍 하트, 겨울 아님)
+
+[C. LED 배경 콘텐츠 후보]
+L1 Papervale "The Night Is Always Warm" 종이 크리스마스 마을 루프 — https://www.youtube.com/watch?v=zOTaBxysFis
+    020 / 100
+    가로로 긴 종이 일러스트 마을(색색 집, 회전목마, 트리, 썰매, 눈사람). 전체가 아주 천천히 옆으로 흐르고 사람·썰매만 움직임. 10:3 와이드 LED에 바로 대 볼 만한 구도.
+  (검색어 4개로 찾은 나머지는 붉은 중국풍 종이 루프·워터마크 스톡·네온 VJ라 맞지 않아 뺌: JbwiiwFScak, xDbPEEEoRss, CI52V_7aijA, 7aBB1tLkdrc)
+
+[D. 종이 팝업·겨울 분위기(화면 전체가 콘텐츠)]
+P1 The Icebook (Davy & Kristin McGuire) — https://www.youtube.com/watch?v=T8o_b3pkrGs
+    038 / 088 / 138
+    흰 종이 팝업 무대에 영상 투사. 창문 불빛 켜진 집, 달빛 숲, 별밤 위 종이배. (원래 받은 vimeo 19348564는 로그인 필요라 공식 유튜브본으로 대신)
+P3 Montblanc "A Parisian Winter Tale" 2015 Part 1 — https://www.youtube.com/watch?v=an5ysQhT_kc
+    004 : 흰 종이 눈산·전나무
+P4 Montblanc "A Parisian Winter Tale" Case Film — https://www.youtube.com/watch?v=RQ31o_H7tcg
+    037 / 063 : 흰 종이 공원 벤치, 눈 오는 파리 거리. 전부 흰 종이 한 색 + 빛으로만 깊이.
+P6 360 Pop Up Mini Album (Larissa Fyodorovna) — https://www.youtube.com/watch?v=jS4hSNZUKOU
+    196 / 273 / 322
+    별 모양으로 펼친 회전 팝업 앨범을 턴테이블에 올려 돌림. 칸마다 벽이 방사형으로 나뉘는 구조 참고용(겨울 테마 아님).
+  (Price Chopper Galaxy 61 vimeo 115183469: 로그인 필요, 유튜브에 없음 → 못 받음)
+  (회전목마 팝업북 후보 GqWA2IFA-MQ, kbfSpKM4uLs, DNnTl3KERq8: 화질 낮거나 손으로 가리는 장면뿐이라 뺌)
