@@ -1,0 +1,20 @@
+# 에피소드 구간별 시안 v01 — 레퍼런스 1번(별책부록 콘서트 LED) 문법. 모두 --ar 11:4, Relax 모드.
+# 공통 꼬리 (각 프롬프트 끝에 붙임):
+#   , painted wide stage LED backdrop, the main shapes sit on the far left and far right, calm open space in the middle for the singer, a strip of an open storybook page with torn paper edge and faint printed text lines runs along the bottom edge --ar 11:4 --no text, letters, words, watermark, signature, frame, border
+01A 인트로 | closed deep red velvet theatre curtain filling the whole frame, soft warm stage light from below, heavy folds, painterly illustration, rich red and dark crimson
+01B 인트로 | a small bedroom at night before sleep, a desk lamp glowing over an open diary on the left, a dark window with falling snow on the right, deep navy room, watercolor with sprayed airbrush texture, cozy and quiet
+02A 벌스1 | deep blue starry winter night over a snowy Korean residential alley, small houses with warm amber windows on the left and right, a streetlamp, sky full of stars, watercolor with sprayed airbrush speckle texture, cobalt and cyan blues
+02B 벌스1 | a girl's house gate under a single streetlamp on a snowy night, low stone wall and gate on the left, bare winter tree on the right, falling snow, watercolor with sprayed airbrush speckle texture, deep blue with warm lamp glow
+03A 프리1 | silhouettes of rooftops and a small church cut from dark paper against a blue starry sky, a dotted string of tiny glowing bulbs swinging across the sky, a large soft profile of a young woman's face at the far left edge looking up, watercolor and cut paper collage
+04A 싸비1 | a city skyline painted in thick primary-colour acrylic brushstrokes, buildings in red, pink, teal, orange and violet, one huge bold red diagonal brush sweep across the sky, snowy winter night in Seoul, vivid and joyful, visible impasto paint strokes
+04B 싸비1 | a winter amusement park at night painted in thick primary-colour acrylic brushstrokes, a big ferris wheel on the left and a carousel on the right, red, pink, teal and yellow, bold diagonal brush sweeps, falling snow, vivid and joyful, visible impasto paint strokes
+05A 벌스2 | a pastel anime watercolor Korean alley at dusk in winter, string lights over small shops, telephone poles and wires, pink and sky-blue sky, soft snow on rooftops, gentle and warm
+05B 벌스2 | pastel anime watercolor scene through a large cafe window on a snowy evening, two steaming mugs on the sill on the left, string lights and snowy street outside on the right, pink and sky-blue, gentle and warm
+06A 프리2 | a bright clear blue watercolor sky with soft drifting white clouds, almost empty, airy, a few tiny yellow stars, pale paper texture
+07A 싸비2 | a city skyline painted in thick acrylic brushstrokes in a warm orange, gold and coral sunset palette, buildings melting into orange paint sweeps, one huge diagonal brush stroke, vivid and joyful, visible impasto paint strokes
+07B 싸비2 | an oasis in a winter night painted in thick primary-colour acrylic brushstrokes, a glowing turquoise pool with palm trees on the left and right, snow falling into it, pink and orange sky, vivid and dreamlike, visible impasto paint strokes
+08A 브릿지 | dusky pink and purple sunset clouds above black silhouettes of Korean apartment blocks with small yellow lit windows on the left and right, quiet and melancholic, painterly
+08B 브릿지 | an empty snowy Korean alley at blue hour, a single streetlamp, a line of footprints walking away into the distance, quiet and lonely, watercolor with sprayed airbrush texture, deep blue and grey
+09A 마지막싸비 | a luminous white-gold sunset over a sea of clouds, pastel orange and pink, glowing bright sky, scraps of white paper fluttering toward the viewer, uplifting and bright, painterly
+09B 마지막싸비 | the pages of a giant open book flying up into a bright pastel sunset sky like a flock of birds, warm white and peach light, uplifting, painterly
+10A 아웃트로 | a frosty bedroom window at blue dawn, an empty bed with rumpled white sheets on the left, snow falling outside the window on the right, cold blue light, watercolor with sprayed airbrush texture, tender and lonely
