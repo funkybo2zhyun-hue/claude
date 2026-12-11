@@ -10,6 +10,16 @@ rng = np.random.default_rng(21)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'
+if os.environ.get('GPU'):
+    _cp = bpy.context.preferences.addons['cycles'].preferences
+    for _t in ('OPTIX', 'CUDA'):
+        try:
+            _cp.compute_device_type = _t; _cp.get_devices()
+            if any(d.type == _t for d in _cp.devices):
+                for d in _cp.devices: d.use = d.type == _t
+                sc.cycles.device = 'GPU'; break
+        except Exception: pass
+    print('render device', sc.cycles.device, _cp.compute_device_type)
 sc.cycles.samples = int(os.environ.get('SPP', 48)); sc.cycles.use_denoising = True
 sc.render.resolution_x, sc.render.resolution_y = W, H; sc.render.resolution_percentage = 100
 sc.render.film_transparent = True; sc.render.fps = FPS
