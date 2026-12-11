@@ -1,0 +1,11 @@
+{
+ "frames": 360,
+ "adj_median": 1.2547864317893982,
+ "adj_max_ratio": 1.184529909832512,
+ "adj_max_at": 178,
+ "seam_ratio": 1.0638908563880667,
+ "crop_max_ratio": 1.3071229791442698,
+ "crop_seam_ratio": 1.0380326442886831,
+ "clip_pct_max": 82.68572443181819,
+ "over2x": []
+}

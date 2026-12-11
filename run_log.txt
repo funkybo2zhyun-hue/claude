@@ -1,0 +1,36 @@
+﻿11:27:35 start blender=C:\Program Files\Blender Foundation\Blender 5.0\blender.exe
+13:55:11 blender done 02:27:35.9312616
+13:55:12 AE started pid 21376
+13:57:43 AE window ok=True title='Adobe After Effects 2025 - 제목 없는 프로젝트.aep' after 00:02:31.5150528
+13:58:03 PS COM error 80040154 클래스가 등록되지 않았습니다. (예외가 발생한 HRESULT: 0x80040154 (REGDB_E_CLASSNOTREG)) 오류로 인해 CLSID가 {00000000-0000-0000-0000-000000000000}인 구성 요소의 COM 클래스 팩터리를 검색하지 못했습니다.
+14:08:04 ae build done=False exited=False 00:12:52.9417545
+14:08:39 AE still open -> kill tree
+14:08:41 NO AEP
+14:08:41 ALL DONE
+14:57:06 start blender=C:\Program Files\Blender Foundation\Blender 5.0\blender.exe
+14:57:08 AE started pid 21116
+15:02:10 AE window ok=False title='' after 00:05:02.3951166
+15:02:34 bridgetalk sent true
+15:12:36 ae build done=False exited=False 00:15:29.2093243
+15:13:06 AE still open -> kill tree
+15:13:08 NO AEP
+15:13:08 ALL DONE
+15:26:20 AE restart pid 12924
+15:26:24 crash-recovery prompt -> Continue
+15:26:35 AE main window ok=True
+15:27:03 bridgetalk sent true
+15:27:28 ae build log done; AE exited=True
+15:31:14 aerender done 00:03:45.8662598
+15:31:14 ALL DONE 2
+15:32:53 AE restart pid 22256
+15:33:08 AE main window ok=True
+15:33:36 bridgetalk sent true
+15:34:01 ae build log done; AE exited=True
+15:38:02 aerender done 00:04:01.3871992
+15:38:02 ALL DONE 2
+15:38:32 AE restart pid 23804
+15:39:30 AE main window ok=True
+15:40:02 bridgetalk sent true
+15:40:27 ae build log done; AE exited=True
+15:56:53 aerender done 00:16:25.9827138
+15:56:53 ALL DONE 2
