@@ -210,7 +210,8 @@ for i in range(N):
         amp=rng.uniform(.35, .8), roll=np.radians(rng.uniform(26, 44)), pitch=np.radians(rng.uniform(-12, 12)),
         yaw0=rng.uniform(0, 6.283), yawn=int(rng.choice([-1, 0, 0, 1])), tumble=int(rng.choice([0, 0, 0, 1, -1])),
         mirror=bool(rng.random() < .5)))
-    _r2 = np.random.default_rng(500+i); P[-1].update(q2=int(_r2.integers(4, 8)), amp2=_r2.uniform(1.3, 2.3), roll2=np.radians(_r2.uniform(30, 48)), zs=_r2.uniform(3.5, 8.0), ez=_r2.uniform(1.3, 2.0), k3=int(_r2.choice([1, 1, 1, 2])), sx=_r2.choice([-1, 1])*_r2.uniform(.45, 1.05), sy=_r2.uniform(-.85, .55), _sc=1.0, y3=(i*0.618034+_r2.uniform(-.04, .04)) % 1.0)
+    _r2 = np.random.default_rng(500+i); P[-1].update(q2=int(_r2.integers(4, 8)), amp2=_r2.uniform(1.3, 2.3), roll2=np.radians(_r2.uniform(30, 48)), zs=_r2.uniform(3.5, 8.0), ez=_r2.uniform(1.3, 2.0), k3=int(_r2.choice([1, 1, 1, 2])), sx=_r2.choice([-1, 1])*_r2.uniform(.45, 1.05), sy=_r2.uniform(-.85, .55), _sc=1.0, y3=(i*0.618034+_r2.uniform(-.04, .04)) % 1.0, ee=1.9)
+    if os.environ.get('HERO') and i % 3 != 2: P[-1].update(zs=_r2.uniform(2.4, 3.8), ee=2.6, ez=3.2, len=_r2.uniform(.7, .85), k3=1)
 
 def state(p, t):   # MOTION 2 = falling-leaf glide: wide side swings, descent stalls at the turns and is fastest mid-swing,
     # tilt follows the swing (max at the turns), shared slow gust; MOTION 1 = old v49 physics
@@ -222,11 +223,11 @@ def state(p, t):   # MOTION 2 = falling-leaf glide: wide side swings, descent st
         hwn = (W/2)/F*zn; hhn = (H/2)/F*zn
         xs, ys = p['sx']*hwn, p['sy']*hhn
         dx, dy = 0.0, (300-H/2)/F*zf                     # door centre in world at depth zf
-        e = u**1.9                                         # stays out in the open longer, then is drawn into the light
+        e = u**p['ee']                                         # stays out in the open longer, then is drawn into the light
         x = xs+(dx-xs)*e+p['amp2']*p['len']*sw*(1-u)**.7
         y = ys+(dy-ys)*e+.25*p['len']*np.sin(2*w)*(1-u)
         R = rotm(p['pitch']+.15*np.sin(w+.7), p['roll2']*np.sin(w-.35), p['yaw0']+.25*np.sin(w+1.3))
-        p['_sc'] = min(1, u/.06)*np.clip((1-u)/.2, 0, 1)**.6
+        p['_sc'] = min(1, u/.06)*np.clip((1-u)/float(os.environ.get('FADE', .2)), 0, 1)**.6
         c = np.array([x, y, z]); vd = c/np.linalg.norm(c)
         ax = np.cross([0, 0, 1.0], vd); sn = np.linalg.norm(ax); cs = vd[2]
         if sn > 1e-9:
