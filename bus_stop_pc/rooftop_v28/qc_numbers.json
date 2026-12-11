@@ -1,0 +1,150 @@
+{
+ "A": {
+  "frames": 720,
+  "mad_mean": 0.069,
+  "mad_max": 0.108,
+  "mad_min": 0.055,
+  "mad_max_over_median": 1.76,
+  "jumps": [],
+  "n_jumps": 0,
+  "dark_px_fullres": {
+   "min": 79322,
+   "max": 81898
+  },
+  "vis_3s": {
+   "ge2": {
+    "mean": 0.295,
+    "min": 0.273
+   },
+   "ge4": {
+    "mean": 0.13,
+    "min": 0.114
+   },
+   "ge8": {
+    "mean": 0.023,
+    "min": 0.012
+   }
+  },
+  "edge_minus_inner_luma": [
+   0.0,
+   0.18,
+   -0.47,
+   0.14
+  ],
+  "fold_step_ratio": {
+   "1120": 1.651,
+   "1520": 1.229
+  }
+ },
+ "B": {
+  "frames": 720,
+  "mad_mean": 0.094,
+  "mad_max": 0.174,
+  "mad_min": 0.06,
+  "mad_max_over_median": 2.14,
+  "jumps": [],
+  "n_jumps": 0,
+  "dark_px_fullres": {
+   "min": 134028,
+   "max": 135380
+  },
+  "vis_3s": {
+   "ge2": {
+    "mean": 0.304,
+    "min": 0.292
+   },
+   "ge4": {
+    "mean": 0.16,
+    "min": 0.145
+   },
+   "ge8": {
+    "mean": 0.033,
+    "min": 0.02
+   }
+  },
+  "edge_minus_inner_luma": [
+   -0.33,
+   -0.49,
+   0.05,
+   0.13
+  ],
+  "fold_step_ratio": {
+   "1120": 1.449,
+   "1520": 1.232
+  }
+ },
+ "C": {
+  "frames": 720,
+  "mad_mean": 0.092,
+  "mad_max": 0.16,
+  "mad_min": 0.056,
+  "mad_max_over_median": 1.83,
+  "jumps": [],
+  "n_jumps": 0,
+  "dark_px_fullres": {
+   "min": 8221,
+   "max": 81674
+  },
+  "vis_3s": {
+   "ge2": {
+    "mean": 0.52,
+    "min": 0.414
+   },
+   "ge4": {
+    "mean": 0.325,
+    "min": 0.218
+   },
+   "ge8": {
+    "mean": 0.143,
+    "min": 0.086
+   }
+  },
+  "edge_minus_inner_luma": [
+   0.57,
+   0.4,
+   -0.14,
+   -0.13
+  ],
+  "fold_step_ratio": {
+   "1120": 1.745,
+   "1520": 1.25
+  }
+ },
+ "D": {
+  "frames": 720,
+  "mad_mean": 0.181,
+  "mad_max": 0.453,
+  "mad_min": 0.066,
+  "mad_max_over_median": 3.04,
+  "jumps": [],
+  "n_jumps": 0,
+  "dark_px_fullres": {
+   "min": 7688,
+   "max": 9381
+  },
+  "vis_3s": {
+   "ge2": {
+    "mean": 0.338,
+    "min": 0.293
+   },
+   "ge4": {
+    "mean": 0.172,
+    "min": 0.129
+   },
+   "ge8": {
+    "mean": 0.076,
+    "min": 0.046
+   }
+  },
+  "edge_minus_inner_luma": [
+   0.87,
+   1.06,
+   0.12,
+   -0.43
+  ],
+  "fold_step_ratio": {
+   "1120": 1.815,
+   "1520": 1.234
+  }
+ }
+}
