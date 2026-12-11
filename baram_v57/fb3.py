@@ -21,7 +21,7 @@ w = bpy.data.worlds.new('W'); sc.world = w; w.use_nodes = True
 w.node_tree.nodes['Background'].inputs[0].default_value = (0.02, 0.035, 0.07, 1); w.node_tree.nodes['Background'].inputs[1].default_value = 0.6
 
 cd = bpy.data.cameras.new('C'); cd.sensor_fit = 'HORIZONTAL'; cd.sensor_width = 36; cd.lens = F/W*36
-cd.dof.use_dof = True; cd.dof.focus_distance = 13.0; cd.dof.aperture_fstop = float(os.environ.get('FSTOP', 2.0))
+cd.dof.use_dof = True; cd.dof.focus_distance = float(os.environ.get('FOCUS', 13.0)); cd.dof.aperture_fstop = float(os.environ.get('FSTOP', 2.0))
 cam = bpy.data.objects.new('C', cd); sc.collection.objects.link(cam); sc.camera = cam
 cam.location = (0, 0, 0); cam.rotation_euler = (0, 0, 0)          # looks down -Z, Y up
 
@@ -211,7 +211,10 @@ for i in range(N):
         yaw0=rng.uniform(0, 6.283), yawn=int(rng.choice([-1, 0, 0, 1])), tumble=int(rng.choice([0, 0, 0, 1, -1])),
         mirror=bool(rng.random() < .5)))
     _r2 = np.random.default_rng(500+i); P[-1].update(q2=int(_r2.integers(4, 8)), amp2=_r2.uniform(1.3, 2.3), roll2=np.radians(_r2.uniform(30, 48)), zs=_r2.uniform(3.5, 8.0), ez=_r2.uniform(1.3, 2.0), k3=int(_r2.choice([1, 1, 1, 2])), sx=_r2.choice([-1, 1])*_r2.uniform(.45, 1.05), sy=_r2.uniform(-.85, .55), _sc=1.0, y3=(i*0.618034+_r2.uniform(-.04, .04)) % 1.0, ee=1.9)
-    if os.environ.get('HERO') and i % 3 != 2: P[-1].update(zs=_r2.uniform(2.4, 3.8), ee=2.6, ez=3.2, len=_r2.uniform(.7, .85), k3=1)
+    if os.environ.get('HERO') and i % 3 != 2:
+        hj = i-i//3                                   # hero index 0..7, phases evenly spaced
+        P[-1].update(zs=_r2.uniform(float(os.environ.get('HZ0', 4.5)), float(os.environ.get('HZ1', 6.0))), ee=2.6, len=_r2.uniform(.6, .8), k3=1,
+                     y3=(hj/float(os.environ.get('NH', 8))+_r2.uniform(-.02, .02)) % 1.0, sy=_r2.uniform(-.9, .2), sx=_r2.choice([-1, 1])*_r2.uniform(.6, 1.0), amp2=_r2.uniform(.5, .9), ez=float(os.environ.get('HEZ', 4.0)))
 
 def state(p, t):   # MOTION 2 = falling-leaf glide: wide side swings, descent stalls at the turns and is fastest mid-swing,
     # tilt follows the swing (max at the turns), shared slow gust; MOTION 1 = old v49 physics
