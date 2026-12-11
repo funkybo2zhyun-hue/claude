@@ -14,7 +14,7 @@ sc.cycles.samples = int(os.environ.get('SPP', 48)); sc.cycles.use_denoising = Tr
 sc.render.resolution_x, sc.render.resolution_y = W, H; sc.render.resolution_percentage = 100
 sc.render.film_transparent = True; sc.render.fps = FPS
 sc.render.image_settings.file_format = 'PNG'; sc.render.image_settings.color_mode = 'RGBA'
-sc.view_settings.view_transform = 'Standard'
+sc.view_settings.view_transform = os.environ.get('VIEW', 'Standard')
 sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = 0.5
 sc.cycles.max_bounces = 4; sc.cycles.transmission_bounces = 4
 w = bpy.data.worlds.new('W'); sc.world = w; w.use_nodes = True
@@ -33,6 +33,9 @@ sun('Moon', (math.radians(180-float(os.environ.get('MA', 25))), 0, 0), float(os.
 sun('Key', (math.radians(float(os.environ.get('KX', 35))), math.radians(float(os.environ.get('KY', -30))), 0), float(os.environ.get('KEY', 3.2)), (0.80, 0.88, 1.0), 8)   # upper-left front
 sun('Rim', (math.radians(160), math.radians(35), 0), float(os.environ.get('RIM', 2.0)), (0.7, 0.85, 1.0), 6)
 
+if os.environ.get('DOORL'):
+    _pl = bpy.data.lights.new('Door', 'POINT'); _pl.energy = float(os.environ['DOORL']); _pl.color = (1.0, 0.9, 0.76); _pl.shadow_soft_size = 1.5
+    _po = bpy.data.objects.new('Door', _pl); sc.collection.objects.link(_po); _po.location = (0, -(300-H/2)/F*58, -58)
 # broad glossy-only softbox above/in front: its reflection is the satin sheen sliding over each cupped vane as it rocks
 _ld = bpy.data.lights.new('Sheen', 'AREA'); _ld.shape = 'RECTANGLE'; _ld.size = float(os.environ.get('SHS', 14)); _ld.size_y = float(os.environ.get('SHSY', 6)); _ld.energy = float(os.environ.get('SHE', 6000)); _ld.color = (0.85, 0.92, 1.0)
 _so = bpy.data.objects.new('Sheen', _ld); sc.collection.objects.link(_so); _so.location = (0, float(os.environ.get('SHY', 3)), float(os.environ.get('SHZ', 6)))
@@ -207,10 +210,28 @@ for i in range(N):
         amp=rng.uniform(.35, .8), roll=np.radians(rng.uniform(26, 44)), pitch=np.radians(rng.uniform(-12, 12)),
         yaw0=rng.uniform(0, 6.283), yawn=int(rng.choice([-1, 0, 0, 1])), tumble=int(rng.choice([0, 0, 0, 1, -1])),
         mirror=bool(rng.random() < .5)))
-    _r2 = np.random.default_rng(500+i); P[-1].update(q2=int(_r2.integers(4, 8)), amp2=_r2.uniform(1.3, 2.3), roll2=np.radians(_r2.uniform(30, 48)))
+    _r2 = np.random.default_rng(500+i); P[-1].update(q2=int(_r2.integers(4, 8)), amp2=_r2.uniform(1.3, 2.3), roll2=np.radians(_r2.uniform(30, 48)), zs=_r2.uniform(3.5, 8.0), ez=_r2.uniform(1.3, 2.0), k3=int(_r2.choice([1, 1, 1, 2])), sx=_r2.choice([-1, 1])*_r2.uniform(.45, 1.05), sy=_r2.uniform(-.85, .55), _sc=1.0, y3=(i*0.618034+_r2.uniform(-.04, .04)) % 1.0)
 
 def state(p, t):   # MOTION 2 = falling-leaf glide: wide side swings, descent stalls at the turns and is fastest mid-swing,
     # tilt follows the swing (max at the turns), shared slow gust; MOTION 1 = old v49 physics
+    if os.environ.get('MOTION', '1') == '3':   # carried by the air toward the door light: near camera -> far door, glide sway shrinking with distance
+        u = (p['y3']+p['k3']*t/L) % 1.0
+        zn, zf = p['zs'], 55.0
+        z = zn+(zf-zn)*u**p['ez']
+        q = p['q2']; w = 2*np.pi*q*t/L+p['ph']; sw = np.sin(w)
+        hwn = (W/2)/F*zn; hhn = (H/2)/F*zn
+        xs, ys = p['sx']*hwn, p['sy']*hhn
+        dx, dy = 0.0, (300-H/2)/F*zf                     # door centre in world at depth zf
+        e = u**1.9                                         # stays out in the open longer, then is drawn into the light
+        x = xs+(dx-xs)*e+p['amp2']*p['len']*sw*(1-u)**.7
+        y = ys+(dy-ys)*e+.25*p['len']*np.sin(2*w)*(1-u)
+        R = rotm(p['pitch']+.15*np.sin(w+.7), p['roll2']*np.sin(w-.35), p['yaw0']+.25*np.sin(w+1.3))
+        p['_sc'] = min(1, u/.06)*np.clip((1-u)/.2, 0, 1)**.6
+        c = np.array([x, y, z]); vd = c/np.linalg.norm(c)
+        ax = np.cross([0, 0, 1.0], vd); sn = np.linalg.norm(ax); cs = vd[2]
+        if sn > 1e-9:
+            k = ax/sn; K = np.array([[0, -k[2], k[1]], [k[2], 0, -k[0]], [-k[1], k[0], 0]]); R = (np.eye(3)+sn*K+(1-cs)*K@K)@R
+        return c, R
     if os.environ.get('MOTION', '1') == '2':
         q = p['q2']; w = 2*np.pi*q*t/L+p['ph']; sw = np.sin(w)
         hw = (W/2)/F*p['z']; hh = (H/2)/F*p['z']; span = 2*hh+2.2*p['len']
@@ -241,7 +262,7 @@ def place(fr):
     t = (fr % NF)/FPS
     for o, p in zip(objs, P):
         c, R = state(p, t)
-        s = p['len']*(np.diag([-1, 1, 1]) if p['mirror'] else np.eye(3))
+        s = p['len']*p.get('_sc', 1.0)*(np.diag([-1, 1, 1]) if p['mirror'] else np.eye(3))
         M3 = C@R@s
         M = Matrix([[*M3[0], (C@c)[0]], [*M3[1], (C@c)[1]], [*M3[2], (C@c)[2]], [0, 0, 0, 1]])
         o.matrix_world = M
