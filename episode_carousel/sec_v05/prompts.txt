@@ -1,0 +1,15 @@
+# 에피소드 v05 — 재현 12/12 "싸비1 에 준 시안으로 화풍 통일해": 모든 구간을 싸비1(04A_1, 04B_1) 화풍으로.
+# 공통 앞머리: Painted in thick acrylic impasto brushstrokes with bold diagonal brush sweeps and visible paint ridges, vivid saturated colour, joyful hand-painted poster feel, not a photograph:
+# 공통 꼬리: , wide stage LED backdrop, main shapes on the far left and far right, calm open space in the middle --ar 11:4 --sref https://cdn.midjourney.com/62899b84-b629-4902-9e36-45f5fb56db95/0_1.png https://cdn.midjourney.com/1b03dc05-0cc2-4849-8354-0ba329350bc9/0_1.png --sw 300 --no text, letters, words, watermark, signature, frame, border, photo, photorealistic, fire, flames, palm trees
+# 각 줄 2잡씩.
+P01 인트로 | a cozy Korean bedroom at night before sleep, a desk lamp throwing a big warm orange pool over an open diary and photo strips on the left, a large window on the right with a snowy alley and glowing windows, deep cobalt and violet night with warm orange light
+P02 벌스1 | a snowy Korean residential alley on a starry night, small houses with glowing amber windows on the left and right, a streetlamp, deep cobalt blue and violet sky streaked with teal brush sweeps, snow
+P03 벌스1 | a girl's house gate under a single warm streetlamp on a snowy night, stone wall and gate on the left, bare winter tree on the right, cobalt and magenta night sky in bold brush sweeps, falling snow
+P04 프리1 | a big soft profile of a young woman's face looking up at the far left edge, a string of glowing bulbs swinging across a deep blue starry sky, small church and rooftops silhouetted on the right, teal and pink brush sweeps
+P05 벌스2 | a Korean alley at dusk in winter with string lights over small shops, telephone poles and wires on the left and right, pink, coral and sky-blue sky in big diagonal brush sweeps, snow on rooftops
+P06 프리2 | a snowy Korean hillside stair alley under a bright blue sky, small colourful houses climbing the slope on the left and right, white clouds in big brush sweeps, bright and hopeful
+P07 싸비2 | Seoul skyline with Namsan tower at golden sunset, Korean apartment blocks and hanok rooftops on the left and right, orange, gold, coral and magenta sky in huge diagonal brush sweeps
+P08 브릿지 | black silhouettes of Korean apartment blocks with small yellow windows on the left and right under a dusky pink and purple sunset sky in heavy dark brush sweeps, quiet and melancholic, darker palette
+P09 브릿지 | an empty snowy Korean alley at blue hour, one warm streetlamp, footprints walking away into the distance, low walls on both sides, deep blue and violet brush sweeps, quiet and lonely
+P10 마지막싸비 | a luminous white-gold sunset over a sea of clouds, pastel orange, peach and pink in huge bright brush sweeps, scraps of white paper fluttering toward the viewer, uplifting and the brightest scene
+P11 아웃트로 | dawn in a small Korean bedroom, a big window on the right glowing with pale gold sunrise over snowy rooftops, an empty bed with rumpled white sheets on the left in deep blue shadow, a warm light beam crossing the room
