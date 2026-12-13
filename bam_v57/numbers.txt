@@ -1,0 +1,41 @@
+BAM 05 NOGARI LOOP v57 - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.3107 max 0.3664 | seam 0.2797 ratio to median 0.90, to neighbours 1.00
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.97 | seam tile ratio max 1.58
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 12.7% min 9.9% (frame 817) max 15.0%
+all 3808 frames, steam mask alpha>1%: right plume left edge min x=1561 (fold 1520) | left plume right edge max x=1069 (fold 1120) | small far-alley steam max x=1433
+
+PREVIEW MP4 (1320x480, 60 fps, one long GOP, high quality at both ends), every decoded frame
+frames 3808 | step median 0.3121 max 1.4064 | seam 0.4184 ratio to median 1.34, to neighbours 1.67
+pops whole-frame 3 | pops in any tile 27 [ 353  502  547  836  931 1305 1354 1678 1831 1892 2223 2244 2399 2411
+ 2626 2639 2701 2761 3284 3304] | worst tile ratio 15.84 | seam tile ratio max 3.57
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 12.6% min 9.9% (frame 817) max 14.9%
+average PSNR against the HAP: 47.0 dB. The "pops" listed here are compression steps (largest whole-frame step 1.4 of 255); the HAP has none.
+
+SWING (px at 2640, full extent over the loop)
+l1 len 66 swing 16.1 px deg -7.17..6.86
+l2 len 106 swing 21.1 px deg -5.56..5.87
+l3 len 80 swing 18.1 px deg -6.65..6.36
+l4 len 114 swing 23.1 px deg -5.65..5.99
+l5 len 116 swing 20.1 px deg -5.23..4.70
+big swing 17.3 px
+w1 span 99 mid swing 8.0 px
+w2 span 230 mid swing 9.8 px
+w3 span 138 mid swing 8.5 px
+w4 span 136 mid swing 8.5 px
+w5 span 384 mid swing 11.9 px
+w6 span 252 mid swing 10.1 px
+w7 span 219 mid swing 9.6 px
+w8 span 193 mid swing 9.3 px
+w9 span 222 mid swing 9.7 px
+w10 span 102 mid swing 8.0 px
+w11 span 169 mid swing 9.0 px
+w12 span 108 mid swing 8.1 px
+w13 span 158 mid swing 8.8 px
+
+NOTES
+- Visibility = share of 440x160 pixels whose luma changes by more than 8/255 between frames 180 apart. The threshold is our own choice.
+  Target was mean >= 12 % and min >= 10 %. Min is 9.9 %: just under.
+- Preview is not intra-only: intra-only at 25 MB measured 25 dB Y-PSNR and broke up visibly.
+- Re-render order: prep.py, gcfg.py, gsim.py A/B/C, main.py video, qc57.py
