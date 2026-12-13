@@ -1,0 +1,55 @@
+BAM 04 CHEOLMUL LOOP v60b - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+HAP (PC only): E:/밤무대_버스정류장_PC/loop_v60b_4/BAM_04_CHEOLMUL_LOOP_v60b_HAPQ.mov
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.1743 max 0.2165 | seam 0.1651 ratio to median 0.95, to neighbours 1.00
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.25 | seam tile ratio max 1.08
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 17.6% min 12.0% (frame 626) max 25.6%
+shape change (3 s, movement only): left 12.3 / middle 30.5 / right 23.5 %   (v60 right 5.8 %)
+
+PREVIEW 1320x480, every decoded frame
+preview starts at loop frame 1321 step there 0.0920, loop median 0.0734
+frames 3808 | step median 0.1213 max 0.2677 | seam 0.2665 ratio to median 2.20, to neighbours 1.34
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 2.37 | seam tile ratio max 2.37
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 17.4% min 12.3% (frame 3127) max 25.2%
+
+PAPER PATH (drawn outline, every 3rd frame, against lettering +8 px and x 1120-1520)
+sheet 1 on screen 22.3 s
+sheet 2 on screen 30.8 s
+sheet 3 on screen 26.3 s
+panel edge (2, 'panel', 'jeju') frames 915 - 927 max px 8
+letters/mid hits: 0 | no sheet on screen: 0.0 s
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only)
+face    baegwan        mean  25/255  peak-to-peak   6.7%
+face    biwa           mean 170/255  peak-to-peak   8.3%
+wall    biwa           mean  90/255  peak-to-peak  13.1%
+face    bolt           mean 119/255  peak-to-peak   6.8%
+face    cheolmul       mean 149/255  peak-to-peak   7.4%
+wall    cheolmul       mean  70/255  peak-to-peak   5.7%
+face    daeseong       mean  28/255  peak-to-peak   0.0%
+face    gonggu         mean 119/255  peak-to-peak   6.0%
+letters h24            mean 124/255  peak-to-peak   7.8%
+board   h24            mean  99/255  peak-to-peak   8.4%
+face    hanyang        mean  24/255  peak-to-peak   4.0%
+face    jeju           mean 167/255  peak-to-peak   8.2%
+wall    jeju           mean  76/255  peak-to-peak  17.0%
+letters yongjeop       mean 121/255  peak-to-peak   5.7%
+board   yongjeop       mean  67/255  peak-to-peak   4.9%
+result  brick right of globe2 mean 159/255  peak-to-peak  10.0%
+result  brick by globe1 mean 108/255  peak-to-peak  11.9%
+result  awning top     mean  97/255  peak-to-peak  15.1%
+result  wall by biwa   mean 113/255  peak-to-peak  11.6%
+result  wall by globe4 mean  76/255  peak-to-peak  17.5%
+result  rust wall      mean  99/255  peak-to-peak   1.8%
+result  road           mean  72/255  peak-to-peak  15.1%
+result  shutter        mean  51/255  peak-to-peak  20.1%
+
+CHANGED SINCE v60
+- new on the right face: two sheets of clear wind-break vinyl under the green awning (scripts/vinyl.py), fixed at the top, hem swings about 60 px, 8 s (+16 s)
+- bolt 11.0 -> 6.8 %, unlit panels baegwan 16.9 -> 6.7 %, hanyang 11.0 -> 4.0 %
+- paper sheets keep to shutters, walls and gaps between signs
+
+WEAK POINTS
+- the left face is now the calmest one
+- lowest 3 s change 12.0 % (frame 626): exactly at the target, no margin
