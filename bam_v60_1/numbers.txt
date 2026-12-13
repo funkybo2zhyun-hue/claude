@@ -1,0 +1,76 @@
+BAM 01 INSAE LOOP v60 - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+HAP (PC only): E:/밤무대_버스정류장_PC/loop_v60_1/BAM_01_INSAE_LOOP_v60_HAPQ.mov
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.2045 max 0.2458 | seam 0.1986 ratio to median 0.97, to neighbours 0.98
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.42 | seam tile ratio max 1.06
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 21.4% min 15.1% (frame 3146) max 28.3%
+
+PREVIEW (1320x480; starts at loop frame 1361), every decoded frame
+frames 3808 | step median 0.1584 max 0.3486 | seam 0.3213 ratio to median 2.03, to neighbours 1.37
+pops whole-frame 0 | pops in any tile 1 [2141] | worst tile ratio 2.34 | seam tile ratio max 1.90
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 21.0% min 15.0% (frame 1794) max 27.9%
+
+MOVERS  (px at 2640 wide, full travel end to end; main period; 1 bar = 1.98 s at 121 BPM)
+구름 3겹                앞 47 / 중간 35 / 뒤 19 px per 3 s, 한 방향, 63.5초에 한 바퀴
+전선 E                  28 px  8초(+16초 67%)
+전선 N                  27 px  8초(+16초 53%)
+전선 B                  26 px  8초(+16초 67%)
+전선 C                  24 px  8초(+16초 67%)
+전선 L                  24 px  8초(+16초 53%)
+전선 M                  24 px  8초(+16초 53%)
+전선 J                  22 px  8초(+16초 53%)
+전선 A                  20 px  8초(+16초 62%)
+전선 G                  18 px  8초(+16초 62%)
+전선 K                  18 px  8초(+16초 53%)
+전선 I                  17 px  8초(+16초 70%)
+전선 R1                 17 px  8초(+16초 33%)
+전선 나머지 16가닥        8~17 px
+동일인쇄 매달린 간판         3.1도  8초(+16초 45%)
+제본 매달린 간판           4.2도  8초(+16초 30%)
+빨간 차양 천 자락          가로 13 px  8초 + 주름이 자락을 따라 지나감
+왼쪽 차양 물결 자락         세로 13 px  8초 + 물결이 지나감
+화분 나무 3그루            끝에서 19/14/9 px  8초
+김 2줄기                계속 올라감, 높이 425 / 325 px
+신문지 (왼→오 가로질러)         3038 px 이동, 39초 동안
+종이 (골목 끝에서 앞으로)        525 px 이동, 23초 동안
+창문 불 사건              4번: 11~24초, 30~43초, 46~58초, 2~9초
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only)
+letters bug            mean 126/255  peak-to-peak   6.4%
+board   bug            mean  34/255  peak-to-peak  27.6%
+face    bunsik         mean 155/255  peak-to-peak   5.4%
+face    card           mean 143/255  peak-to-peak   6.6%
+face    chamgo         mean  37/255  peak-to-peak  19.1%
+face    daeheung       mean  22/255  peak-to-peak  25.3%
+face    dong           mean 169/255  peak-to-peak   7.0%
+face    hanil          mean  35/255  peak-to-peak  20.7%
+face    inswae         mean  33/255  peak-to-peak  24.3%
+letters jamkkan        mean 136/255  peak-to-peak   5.5%
+board   jamkkan        mean  31/255  peak-to-peak  21.1%
+face    jebon          mean 102/255  peak-to-peak   9.7%
+face    jeju           mean  39/255  peak-to-peak   8.1%
+face    jieopsa        mean  29/255  peak-to-peak  28.3%
+face    no8            mean 166/255  peak-to-peak   9.5%
+wall    no8            mean  47/255  peak-to-peak  29.1%
+face    nogari         mean  20/255  peak-to-peak  19.0%
+face    oraedoen       mean  50/255  peak-to-peak   9.8%
+face    print          mean 126/255  peak-to-peak   6.5%
+face    star           mean 162/255  peak-to-peak   9.7%
+wall    star           mean  61/255  peak-to-peak  29.6%
+face    whistle        mean 130/255  peak-to-peak  10.3%
+wall    whistle        mean  65/255  peak-to-peak  24.6%
+result  awning under no8 mean  79/255  peak-to-peak  22.8%
+result  brick left of no8 mean  29/255  peak-to-peak  26.1%
+result  panel under jamkkan mean  93/255  peak-to-peak  20.3%
+result  wall right of whistle mean  49/255  peak-to-peak  30.1%
+result  stone wall by shop mean 146/255  peak-to-peak  11.8%
+result  road near      mean  56/255  peak-to-peak  14.7%
+result  road far       mean  64/255  peak-to-peak  10.4%
+result  shutter under dong mean  94/255  peak-to-peak  19.1%
+
+WEAK POINTS
+- Preview only: one 1/x tile at frame 2141 steps 2.34x its neighbours (video compression); the HAP has none (worst 1.42x).
+- Right third moves least (5.4 % of its area against 33 % in the middle): mostly wall, shutter and fixed signs.
+- Short wires swing 8-17 px, under the 20-40 px target: more would look like rubber.
+- Far left wall and the glass shop front under sign 8 hold still apart from light, paper and steam.
