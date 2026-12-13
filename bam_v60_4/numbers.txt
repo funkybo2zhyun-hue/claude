@@ -1,0 +1,57 @@
+BAM 04 CHEOLMUL LOOP v60 - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+HAP (PC only): E:/밤무대_버스정류장_PC/loop_v60_4/BAM_04_CHEOLMUL_LOOP_v60_HAPQ.mov
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.1448 max 0.1947 | seam 0.1392 ratio to median 0.96, to neighbours 1.01
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.25 | seam tile ratio max 1.08
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 13.3% min 7.7% (frame 626) max 21.2%
+shape change (3 s, movement only): whole 12.3 %, left 12.4 / middle 30.5 / right 5.8 %
+
+preview starts at loop frame 3171 step there 0.0836, loop median 0.0607
+PREVIEW (1320x480), every decoded frame
+frames 3808 | step median 0.0981 max 0.2404 | seam 0.2493 ratio to median 2.54, to neighbours 1.37
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 2.32 | seam tile ratio max 1.97
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 13.1% min 7.9% (frame 1279) max 20.7%
+
+MOVERS (px at 2640 wide; 8 s period, some +16 s)
+구름 3겹             앞 61 / 가운데 50 / 뒤 31 px per 3 s, 한 방향
+왼쪽 천막 밑단         큰 물결 (약 20 px)
+오른쪽 초록 천막 밑단    약 20 px
+가운데 늘어진 전선 / 비닐 / 화분 / 철물·볼트·24시 간판 흔들림
+실외기 팬 2개, 김 2줄기, 나방 3마리
+신문지 4장            왼쪽 2장 x 1120 안쪽, 오른쪽 2장 x 1520 바깥만. 112~126 px
+창문 불 사건           5번
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only)
+face    baegwan        mean  26/255  peak-to-peak  16.9%
+face    biwa           mean 170/255  peak-to-peak   8.3%
+wall    biwa           mean  90/255  peak-to-peak  13.1%
+face    bolt           mean 119/255  peak-to-peak  11.0%
+face    cheolmul       mean 149/255  peak-to-peak   7.4%
+wall    cheolmul       mean  70/255  peak-to-peak   5.7%
+face    daeseong       mean  28/255  peak-to-peak   0.0%
+face    gonggu         mean 119/255  peak-to-peak   6.0%
+letters h24            mean 124/255  peak-to-peak   7.8%
+board   h24            mean  99/255  peak-to-peak   8.4%
+face    hanyang        mean  24/255  peak-to-peak  11.0%
+face    jeju           mean 167/255  peak-to-peak   8.2%
+wall    jeju           mean  76/255  peak-to-peak  17.0%
+letters yongjeop       mean 121/255  peak-to-peak   5.7%
+board   yongjeop       mean  67/255  peak-to-peak   4.9%
+result  brick right of globe2 mean 159/255  peak-to-peak  10.0%
+result  brick by globe1 mean 108/255  peak-to-peak  11.9%
+result  awning top     mean  97/255  peak-to-peak  15.1%
+result  wall by biwa   mean 113/255  peak-to-peak  11.6%
+result  wall by globe4 mean  76/255  peak-to-peak  17.5%
+result  rust wall      mean  99/255  peak-to-peak   1.8%
+result  road           mean  72/255  peak-to-peak  15.1%
+result  shutter        mean  51/255  peak-to-peak  20.1%
+
+FIXED BEFORE DELIVERY
+- A moth vanished for a moment at the right edge of the frame (5 tile pops in the first render). Path moved inside the frame: 0 pops.
+- The top ~10 rows of the painted plate were stretched pixels. Repainted from the picture below (scripts/edgefix.py).
+
+WEAK POINTS
+- The right face moves least: 5.8 % of its area (awning hem, papers, moth, window light). Middle 30.5 %.
+- Lowest 3 s change is 7.7 % (frame 626), mean 13.3 %.
+- bolt sign face 11.0 %; two unlit panels (baegwan 16.9, hanyang 11.0) are near black, luma ~25.
