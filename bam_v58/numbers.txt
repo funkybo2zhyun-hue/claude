@@ -1,0 +1,42 @@
+BAM 05 NOGARI LOOP v58 - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.1616 max 0.2124 | seam 0.1558 ratio to median 0.96, to neighbours 1.04
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 2.10 | seam tile ratio max 1.55
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 11.9% min 8.3% (frame 2551) max 15.1%
+all 3808 frames, steam alpha>1%: right plume left edge min x=1569 (fold 1520) | left steam right edge max x=741, top y=673 (fold 1120) | far-alley steam max x=1433
+strongest steam opacity over lettering: 을지로3가 22% 밤무대 6% 먹태 0% 을지노가리 0% 노래방 0% 골뱅이 0% 경북식당 25%
+
+PREVIEW MP4 (1320x480, 60 fps, one long GOP), every decoded frame
+frames 3808 | step median 0.1828 max 0.3816 | seam 0.2310 ratio to median 1.26, to neighbours 1.89
+pops whole-frame 2 | pops in any tile 1 [3783] | worst tile ratio 2.24 | seam tile ratio max 2.24
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 11.7% min 8.2% (frame 2550) max 14.9%
+average PSNR against the HAP: 49.8 dB. The preview "pops" are small compression steps in the last second (largest whole-frame step 0.38 of 255); the HAP has none.
+
+SWING (px at 2640, full extent over the loop)
+l1 len 66 swing 17.1 px deg -6.60..8.30
+l2 len 106 swing 22.1 px deg -5.83..6.15
+l3 len 80 swing 19.1 px deg -6.36..7.37
+l4 len 114 swing 24.1 px deg -5.81..6.34
+l5 len 116 swing 21.1 px deg -4.92..5.51
+big swing 27.0 px
+w1 span 99 mid swing 8.0 px
+w2 span 230 mid swing 9.8 px
+w3 span 138 mid swing 8.5 px
+w4 span 136 mid swing 8.5 px
+w5 span 384 mid swing 11.9 px
+w6 span 252 mid swing 10.1 px
+w7 span 219 mid swing 9.6 px
+w8 span 193 mid swing 9.3 px
+w9 span 222 mid swing 9.7 px
+w10 span 102 mid swing 8.0 px
+w11 span 169 mid swing 9.0 px
+w12 span 108 mid swing 8.1 px
+w13 span 158 mid swing 8.8 px
+
+NOTES
+- Target 3 s change was mean >= 12 %, min >= 10 %. Measured in the HAP: mean 11.9 %, min 8.3 % - both under target. Thicker steam would raise it but hid the curl-free painted look, so the picture was kept.
+- Visibility = share of 440x160 pixels whose luma changes by more than 8/255 between frames 180 apart (same definition as v57).
+- Steam: solver drives motion only (scripts/g58.py + gsim.py P,R,S); drawing is scripts/paint.py (wide blur, 3 soft tone steps, light-keyed opacity, cap over lettering).
+- Lanterns: damped pendulums pushed by 6 shared gusts per loop (scripts/render.py GUST).
+- Re-render order: prep.py, g58.py, gsim.py P/R/S, main.py video, qc57.py, fold58.py, preview.sh (C_p.npy comes from v57)
