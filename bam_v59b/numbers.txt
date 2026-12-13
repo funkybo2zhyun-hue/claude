@@ -1,0 +1,62 @@
+BAM 05 NOGARI LOOP v59b - plate bam_v61/final_5.png - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+HAP (PC only): E:/밤무대_버스정류장_PC/loop_v59b/BAM_05_NOGARI_LOOP_v59b_HAPQ.mov
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.2054 max 0.2493 | seam 0.2204 ratio to median 1.07, to neighbours 1.00
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.56 | seam tile ratio max 1.13
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 28.0% min 13.8% (frame 2893) max 39.4%
+
+PREVIEW MP4 (1320x480, 60 fps, one long GOP), every decoded frame
+frames 3808 | step median 0.1538 max 0.3866 | seam 0.3476 ratio to median 2.26, to neighbours 1.34
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 2.28 | seam tile ratio max 2.28
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 27.8% min 13.7% (frame 2897) max 39.1%
+
+SIGN PANEL vs THE LIGHT IT THROWS (full loop, light only, steam off; peak-to-peak = (max-min)/mean of the area's mean luma)
+v59 for comparison, as measured by the reviewer: 밤무대 31 %, 잠깐 28 %.
+face    anju           mean  41/255  peak-to-peak   8.2%
+face    bammudae       mean 154/255  peak-to-peak   9.9%
+wall    bammudae       mean  58/255  peak-to-peak  30.3%
+face    euljiro3ga     mean  50/255  peak-to-peak  13.0%
+face    golbaengi      mean 130/255  peak-to-peak   6.4%
+face    gyeongbuk      mean  40/255  peak-to-peak   4.2%
+letters hof            mean 190/255  peak-to-peak   7.7%
+board   hof            mean  71/255  peak-to-peak  31.3%
+face    hopeu          mean 121/255  peak-to-peak   8.1%
+face    jamkkan        mean 149/255  peak-to-peak  10.1%
+wall    jamkkan        mean  58/255  peak-to-peak  33.3%
+face    meoktae        mean  37/255  peak-to-peak   9.2%
+face    nogari         mean 164/255  peak-to-peak   9.9%
+wall    nogari         mean  70/255  peak-to-peak  27.4%
+letters noraebang      mean 167/255  peak-to-peak   8.9%
+board   noraebang      mean  88/255  peak-to-peak  21.4%
+face    nuguEopso      mean  35/255  peak-to-peak   4.8%
+letters uridulieseo    mean 151/255  peak-to-peak   6.9%
+board   uridulieseo    mean  37/255  peak-to-peak  28.9%
+result  panel under nogari mean 131/255  peak-to-peak  16.0%
+result  panel under jamkkan mean 105/255  peak-to-peak  12.6%
+result  awning right of bammudae mean  65/255  peak-to-peak  24.1%
+result  soffit under marquee mean  80/255  peak-to-peak  13.7%
+result  floor alley    mean 107/255  peak-to-peak  10.7%
+result  wall right of noraebang mean  52/255  peak-to-peak  23.4%
+result  eave ball lamp mean  65/255  peak-to-peak  26.6%
+
+3 s CHANGE PER ELEMENT (440x160, share of screen whose luma changes > 8/255; panel + wall light + pools + halo of that group)
+큰 간판 (을지노가리·잠깐·밤무대)        화면 13.2% (최소 0.0%) | 닿는 넓이 29.2% | 그 안 평균 변화 7/255, 최대 25
+작은 간판 (호프·골뱅이·세로등)         화면 2.6% (최소 0.4%) | 닿는 넓이 5.8% | 그 안 평균 변화 8/255, 최대 26
+네온 (노래방·청춘호프·우리둘이서)        화면 3.4% (최소 0.3%) | 닿는 넓이 8.0% | 그 안 평균 변화 7/255, 최대 27
+마퀴 전구 21개 + 둥근등            화면 1.8% (최소 1.2%) | 닿는 넓이 4.7% | 그 안 평균 변화 11/255, 최대 92
+알전구 줄 (빛)                  화면 0.5% (최소 0.2%) | 닿는 넓이 1.0% | 그 안 평균 변화 14/255, 최대 120
+갓등·가로등·방등                  화면 0.3% (최소 0.0%) | 닿는 넓이 1.5% | 그 안 평균 변화 6/255, 최대 28
+가운데 면 간판·불빛                화면 2.5% (최소 0.1%) | 닿는 넓이 7.7% | 그 안 평균 변화 6/255, 최대 21
+창문                         화면 0.4% (최소 0.0%) | 닿는 넓이 1.2% | 그 안 평균 변화 6/255, 최대 19
+알전구 줄 (흔들림)                화면 0.4% (최소 0.0%) | 닿는 넓이 0.7% | 그 안 평균 변화 16/255, 최대 127
+전선 13경간 (흔들림)              화면 0.4% (최소 0.2%) | 닿는 넓이 1.3% | 그 안 평균 변화 9/255, 최대 171
+김                          화면 3.8% (최소 3.1%) | 닿는 넓이 8.5% | 그 안 평균 변화 12/255, 최대 179
+전체                         화면 28.0% (최소 13.8%) | 닿는 넓이 65.5% | 그 안 평균 변화 8/255, 최대 186
+
+NOTES
+- Each lamp has one phase and two amplitudes: small on its panel, large on what it lights. Pools of light on walls, eaves, awnings and floor also grow and shrink (radius x0.74 to x1.26), soft edges.
+- Periods: signs, neon, lamps and windows 9.1-15.9 s (4-7 whole cycles per loop). Marquee bulbs, bulb string, steam, wires: identical to v59. The old tube still sags once per 15.9 s.
+- 'board' = dark backing around neon lettering (the halo), so it counts as result, not as panel. The wall rings also receive neighbouring lamps; 잠깐 wall is 33 %, slightly over the 20-30 % band.
+- 을지로3가 is an unlit plate lit by its neighbours (13 % of a mean of 50/255).
+- Re-render: scripts/main5b.py video; values in cfg5.py; light model in light2.py; preview: lossless half-size, then preview3.sh ll.mp4 out.mp4 16 60 240 10 0.4.
