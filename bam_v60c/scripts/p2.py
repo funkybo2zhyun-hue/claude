@@ -1,0 +1,8 @@
+m=open('scripts/move5.py',encoding='utf8').read()
+m=m.replace("{'w4':13,'w2':18,'w11':17,'w10':14,'w12':16,'w1':17}","{'w4':11,'w2':15,'w11':10,'w10':10,'w12':14,'w1':18,'w6':21,'w7':19,'w8':17,'w9':21,'w5':38,'w13':26,'w3':20}")
+m=m.replace("/75,0,1)[:,None]);","/75,0,1)[:,None]*(1-np.clip((np.arange(skx0,skx1,dtype=np.float32)-1488)/44,0,1))[None]);")
+m=m.replace("per=CK*(4.5*g+5.5*e*w); al=CK*(7*g+2.5*w)","per=CK*(6*g+7*e*w); al=CK*(9*g+3*w)")
+open('scripts/move5.py','w',encoding='utf8').write(m)
+p=open('scripts/prep60.py',encoding='utf8').read()
+p=p.replace("    if g[0]=='gol': pass\n","").replace("2) for n in g],0); base=","2) for n in g],0)\n    if g[0]=='lamp0': m=np.maximum(m,pm(poly((1738,598),(1762,572),(1776,600),(1800,600),(1800,646),(1752,650),(1738,630))))\n    base=")
+open('scripts/prep60.py','w',encoding='utf8').write(p)
