@@ -1,0 +1,57 @@
+BAM 01 INSAE LOOP v60d - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.2110 max 0.2696 | seam 0.2048 ratio to median 0.97, to neighbours 0.98
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.45 | seam tile ratio max 1.06
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 19.3% min 14.7% (frame 2273) max 25.5%
+
+PREVIEW (1320x480), every decoded frame
+frames 3808 | step median 0.1481 max 0.3544 | seam 0.3379 ratio to median 2.28, to neighbours 1.36
+pops whole-frame 0 | pops in any tile 1 [3687] | worst tile ratio 2.00 | seam tile ratio max 1.90
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 19.0% min 14.2% (frame 923) max 26.4%
+
+NEWSPAPER PATH (real outline, every 3rd frame)
+letters/mid hits: 0 | no sheet on screen: 2.6 s
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only)
+letters bug            mean 126/255  peak-to-peak   3.9%
+board   bug            mean  31/255  peak-to-peak   3.1%
+face    bunsik         mean 155/255  peak-to-peak   5.4%
+face    card           mean 143/255  peak-to-peak   6.6%
+face    chamgo         mean  36/255  peak-to-peak   8.3%
+face    daeheung       mean  21/255  peak-to-peak  15.1%
+face    dong           mean 169/255  peak-to-peak   7.0%
+face    hanil          mean  33/255  peak-to-peak   8.3%
+face    inswae         mean  32/255  peak-to-peak  10.7%
+letters jamkkan        mean 136/255  peak-to-peak   3.3%
+board   jamkkan        mean  30/255  peak-to-peak   7.2%
+face    jebon          mean 102/255  peak-to-peak   9.7%
+face    jeju           mean  39/255  peak-to-peak   7.8%
+face    jieopsa        mean  26/255  peak-to-peak  11.7%
+face    no8            mean 167/255  peak-to-peak   9.4%
+wall    no8            mean  47/255  peak-to-peak  24.5%
+face    nogari         mean  20/255  peak-to-peak   8.8%
+face    oraedoen       mean  50/255  peak-to-peak   9.0%
+face    print          mean 126/255  peak-to-peak   6.5%
+face    star           mean 162/255  peak-to-peak   9.5%
+wall    star           mean  60/255  peak-to-peak  23.5%
+face    whistle        mean 130/255  peak-to-peak   9.5%
+wall    whistle        mean  64/255  peak-to-peak  21.7%
+result  awning under no8 mean  78/255  peak-to-peak  19.8%
+result  brick left of no8 mean  29/255  peak-to-peak  23.1%
+result  panel under jamkkan mean  93/255  peak-to-peak  18.8%
+result  wall right of whistle mean  48/255  peak-to-peak  23.0%
+result  stone wall by shop mean 146/255  peak-to-peak  11.8%
+result  road near      mean  56/255  peak-to-peak  14.5%
+result  road far       mean  64/255  peak-to-peak  10.3%
+result  shutter under dong mean  94/255  peak-to-peak  19.0%
+
+CHANGED SINCE v60c
+- Dark boards held still with the method of scene 3: bug 26.2 -> 3.1, daeheung 27.8 -> 15.1, jieopsa 24.7 -> 11.7, inswae 22.5 -> 10.7, jamkkan 19.3 -> 7.2, nogari 17.1 -> 8.8, hanil 17.0 -> 8.3, chamgo 15.5 -> 8.3 %.
+- Wall by star 25.5 -> 23.5, wall right of whistle 25.1 -> 23.0 %.
+- Far right pole: the painted loop of cable sways about 30 px, and a new bundle of three slack cables swings on the brick wall behind it (scripts/kit2.py Cable).
+- Top sheet of five paper stacks by the road lifts in the wind, 30-40 px at the free corner (TopSheet).
+WEAK POINTS
+- The paper stacks are small in the picture: the sheets read from near, not from 40 m.
+- daeheung is the only unlit board above 12 % (it hangs right beside the lit whistle sign).
+- The preview mp4 has one small codec step in one tile (see PREVIEW above). It is not in the HAP.
