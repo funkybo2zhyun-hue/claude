@@ -1,0 +1,59 @@
+BAM 01 INSAE LOOP v60c - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+HAP (PC only): E:/밤무대_버스정류장_PC/loop_v60c_1/BAM_01_INSAE_LOOP_v60c_HAPQ.mov
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.2065 max 0.2619 | seam 0.1992 ratio to median 0.96, to neighbours 0.99
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.48 | seam tile ratio max 1.08
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 19.5% min 14.8% (frame 3147) max 26.1%
+shape change (3 s, movement only): left 9.5 / middle 32.2 / right 8.6 %
+
+PREVIEW 1320x480, every decoded frame
+preview starts at loop frame 2226 step there 0.1075, loop median 0.0843
+frames 3808 | step median 0.1559 max 0.3404 | seam 0.3302 ratio to median 2.12, to neighbours 1.36
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 2.38 | seam tile ratio max 2.38
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 19.2% min 13.8% (frame 53) max 25.6%
+
+PAPER PATH (drawn outline, every 3rd frame, against lettering +8 px and x 1120-1520)
+sheet 0 on screen 22.2 s
+sheet 1 on screen 20.1 s
+sheet 2 on screen 28.0 s
+sheet 3 on screen 17.8 s
+letters/mid hits: 0 | no sheet on screen: 2.6 s
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only, unchanged from v60b)
+letters bug            mean 126/255  peak-to-peak   6.1%
+board   bug            mean  33/255  peak-to-peak  26.2%
+face    bunsik         mean 155/255  peak-to-peak   5.4%
+face    card           mean 143/255  peak-to-peak   6.6%
+face    chamgo         mean  36/255  peak-to-peak  15.5%
+face    daeheung       mean  22/255  peak-to-peak  27.8%
+face    dong           mean 169/255  peak-to-peak   7.0%
+face    hanil          mean  34/255  peak-to-peak  17.0%
+face    inswae         mean  32/255  peak-to-peak  22.5%
+letters jamkkan        mean 136/255  peak-to-peak   5.0%
+board   jamkkan        mean  31/255  peak-to-peak  19.3%
+face    jebon          mean 102/255  peak-to-peak   9.7%
+face    jeju           mean  39/255  peak-to-peak   7.9%
+face    jieopsa        mean  28/255  peak-to-peak  24.7%
+face    no8            mean 167/255  peak-to-peak   9.4%
+wall    no8            mean  47/255  peak-to-peak  25.0%
+face    nogari         mean  20/255  peak-to-peak  17.1%
+face    oraedoen       mean  49/255  peak-to-peak   9.5%
+face    print          mean 126/255  peak-to-peak   6.5%
+face    star           mean 162/255  peak-to-peak   9.5%
+wall    star           mean  61/255  peak-to-peak  25.5%
+face    whistle        mean 130/255  peak-to-peak   9.7%
+wall    whistle        mean  65/255  peak-to-peak  22.2%
+result  awning under no8 mean  78/255  peak-to-peak  19.8%
+result  brick left of no8 mean  29/255  peak-to-peak  23.1%
+result  panel under jamkkan mean  93/255  peak-to-peak  18.8%
+result  wall right of whistle mean  48/255  peak-to-peak  25.1%
+result  stone wall by shop mean 146/255  peak-to-peak  11.8%
+result  road near      mean  56/255  peak-to-peak  14.5%
+result  road far       mean  64/255  peak-to-peak  10.1%
+result  shutter under dong mean  94/255  peak-to-peak  19.1%
+
+CHANGED SINCE v60b: only the four newspaper paths (scripts/move1.py FLY)
+
+WEAK POINTS
+- carried over from v60b: wall by star 25.5 %, right of whistle 25.1 %; dark boards bug 26.2, daeheung 27.8, jieopsa 24.7, inswae 22.5, jamkkan 19.3, nogari 17.1, hanil 17.0, chamgo 15.5 %
