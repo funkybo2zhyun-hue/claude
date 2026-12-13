@@ -1,0 +1,59 @@
+BAM 01 INSAE LOOP v60b - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+HAP (PC only): E:/밤무대_버스정류장_PC/loop_v60b_1/BAM_01_INSAE_LOOP_v60b_HAPQ.mov
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.2159 max 0.2862 | seam 0.2086 ratio to median 0.97, to neighbours 0.99
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.48 | seam tile ratio max 1.08
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 19.5% min 14.6% (frame 3147) max 26.2%
+shape change (3 s, movement only): whole 12.1 %, left 8.4 / middle 32.2 / right 8.6 %   (v60: 10.8 %, 9.1 / 32.2 / 5.0 %)
+
+preview starts at loop frame 1274 step there 0.1214, loop median 0.0886
+PREVIEW (1320x480), every decoded frame
+frames 3808 | step median 0.1437 max 0.3554 | seam 0.3511 ratio to median 2.44, to neighbours 1.33
+pops whole-frame 0 | pops in any tile 1 [919] | worst tile ratio 2.39 | seam tile ratio max 2.39
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 19.2% min 14.1% (frame 1012) max 27.0%
+
+CHANGED SINCE v60
+- Newspaper: 4 sheets, 128~152 px. Left two stay left of x 1120, right two stay right of x 1520. The sheet rolling down the road is gone.
+- 휘파람 sign turns on its two wall brackets as a flat board (left edge about 12 px, 8 s). Notice on the right pole flaps at its lower edge.
+- Steam: no contour rings, one unbroken plume.
+- Wall light lowered: 8번 wall 29.1 -> 25.0, 별자리 wall 29.6 -> 25.5, right of 휘파람 30.1 -> 25.1, brick 26.1 -> 23.1 %.
+- The top ~10 rows of the painted plate were stretched pixels; repainted (edgefix.py, prep1n.py, prep61.py, skytop.py on sky.npz).
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only)
+letters bug            mean 126/255  peak-to-peak   6.1%
+board   bug            mean  33/255  peak-to-peak  26.2%
+face    bunsik         mean 155/255  peak-to-peak   5.4%
+face    card           mean 143/255  peak-to-peak   6.6%
+face    chamgo         mean  36/255  peak-to-peak  15.5%
+face    daeheung       mean  22/255  peak-to-peak  27.8%
+face    dong           mean 169/255  peak-to-peak   7.0%
+face    hanil          mean  34/255  peak-to-peak  17.0%
+face    inswae         mean  32/255  peak-to-peak  22.5%
+letters jamkkan        mean 136/255  peak-to-peak   5.0%
+board   jamkkan        mean  31/255  peak-to-peak  19.3%
+face    jebon          mean 102/255  peak-to-peak   9.7%
+face    jeju           mean  39/255  peak-to-peak   7.9%
+face    jieopsa        mean  28/255  peak-to-peak  24.7%
+face    no8            mean 167/255  peak-to-peak   9.4%
+wall    no8            mean  47/255  peak-to-peak  25.0%
+face    nogari         mean  20/255  peak-to-peak  17.1%
+face    oraedoen       mean  49/255  peak-to-peak   9.5%
+face    print          mean 126/255  peak-to-peak   6.5%
+face    star           mean 162/255  peak-to-peak   9.5%
+wall    star           mean  61/255  peak-to-peak  25.5%
+face    whistle        mean 130/255  peak-to-peak   9.7%
+wall    whistle        mean  65/255  peak-to-peak  22.2%
+result  awning under no8 mean  78/255  peak-to-peak  19.8%
+result  brick left of no8 mean  29/255  peak-to-peak  23.1%
+result  panel under jamkkan mean  93/255  peak-to-peak  18.8%
+result  wall right of whistle mean  48/255  peak-to-peak  25.1%
+result  stone wall by shop mean 146/255  peak-to-peak  11.8%
+result  road near      mean  56/255  peak-to-peak  14.5%
+result  road far       mean  64/255  peak-to-peak  10.1%
+result  shutter under dong mean  94/255  peak-to-peak  19.1%
+
+WEAK POINTS
+- 별자리 wall 25.5 % and right of 휘파람 25.1 %: just over 25.
+- Left face moves a little less than v60 (8.4 vs 9.1 %).
+- Unlit dark panels (inswae, jieopsa, daeheung 22~25 %) follow the window light, luma 22~32.
