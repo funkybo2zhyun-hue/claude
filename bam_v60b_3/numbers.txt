@@ -1,0 +1,54 @@
+BAM 03 SEROGAN LOOP v60b - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+HAP (PC only): E:/밤무대_버스정류장_PC/loop_v60b_3/BAM_03_SEROGAN_LOOP_v60b_HAPQ.mov
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.1770 max 0.2130 | seam 0.1710 ratio to median 0.97, to neighbours 1.00
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.22 | seam tile ratio max 1.07
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 16.0% min 11.0% (frame 628) max 20.7%
+
+PREVIEW 1320x480, every decoded frame
+preview starts at loop frame 2997 step there 0.0868, loop median 0.0715
+frames 3808 | step median 0.1130 max 0.2766 | seam 0.2869 ratio to median 2.54, to neighbours 1.42
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 2.25 | seam tile ratio max 1.99
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 15.7% min 10.8% (frame 1449) max 19.8%
+
+PAPER PATH (drawn outline, every 3rd frame, against lettering +8 px and x 1120-1520)
+joints {('f', 1): ('MC', np.float64(0.54)), ('t', 0): ('s', np.float64(0.36)), ('t', 1): ('p', np.float64(0.94))}
+sheet 0 on screen 26.0 s
+sheet 1 on screen 22.3 s
+sheet 2 on screen 31.0 s
+sheet 3 on screen 16.4 s
+letters/mid hits: 0 | no sheet on screen: 2.3 s
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only)
+letters aesang         mean 193/255  peak-to-peak   4.5%
+board   aesang         mean  29/255  peak-to-peak   8.9%
+face    dabang         mean 196/255  peak-to-peak   7.8%
+wall    dabang         mean  41/255  peak-to-peak  24.6%
+face    daegwang       mean 120/255  peak-to-peak   5.9%
+face    golmok         mean 196/255  peak-to-peak   5.0%
+letters h24            mean 137/255  peak-to-peak   5.8%
+board   h24            mean  83/255  peak-to-peak   7.3%
+face    hopeu          mean 187/255  peak-to-peak   6.2%
+face    inswae         mean 199/255  peak-to-peak   7.1%
+face    nugu           mean 168/255  peak-to-peak   5.4%
+face    record         mean 167/255  peak-to-peak   5.0%
+face    samhwa         mean 179/255  peak-to-peak   7.9%
+wall    samhwa         mean  88/255  peak-to-peak  19.9%
+face    samjin         mean 176/255  peak-to-peak   8.3%
+wall    samjin         mean  37/255  peak-to-peak  24.5%
+face    sinho          mean 156/255  peak-to-peak   4.0%
+result  wall left of samjin mean  78/255  peak-to-peak   5.8%
+result  wall by aesang mean  45/255  peak-to-peak  21.2%
+result  wall under round mean  99/255  peak-to-peak  19.2%
+result  corner wall    mean  60/255  peak-to-peak  10.3%
+result  road           mean  65/255  peak-to-peak  21.1%
+result  panel under samhwa mean  74/255  peak-to-peak   9.9%
+
+CHANGED SINCE v60
+- top rows: stretched pixels repainted, speckle over the transformer painted out, cloud shading no longer wraps at row 7
+- dark neon boards: the halo stays still on the board itself (board aesang 22.5 -> 8.9 %, h24 11.5 -> 7.3 %), inswae 10.1 -> 7.1 %
+- paper sheets stay on walls, shutters and gaps between signs
+
+WEAK POINTS
+- lowest 3 s change 11.0 % (frame 628); left 8.7 / middle 15.5 / right 8.7 % of area changes shape
