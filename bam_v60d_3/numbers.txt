@@ -1,0 +1,46 @@
+BAM 03 SEROGAN LOOP v60d - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.1816 max 0.2178 | seam 0.1787 ratio to median 0.98, to neighbours 1.00
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.22 | seam tile ratio max 1.07
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 16.6% min 13.1% (frame 355) max 21.3%
+
+PREVIEW (1320x480), every decoded frame
+frames 3808 | step median 0.1172 max 0.3252 | seam 0.2904 ratio to median 2.48, to neighbours 1.41
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 2.57 | seam tile ratio max 2.57
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 16.4% min 12.9% (frame 3054) max 21.0%
+
+NEWSPAPER PATH (real outline, every 3rd frame)
+letters/mid hits: 0 | no sheet on screen: 2.3 s
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only)
+letters aesang         mean 193/255  peak-to-peak   4.5%
+board   aesang         mean  29/255  peak-to-peak   8.9%
+face    dabang         mean 196/255  peak-to-peak   7.8%
+wall    dabang         mean  41/255  peak-to-peak  24.6%
+face    daegwang       mean 120/255  peak-to-peak   5.9%
+face    golmok         mean 196/255  peak-to-peak   5.5%
+letters h24            mean 137/255  peak-to-peak   5.8%
+board   h24            mean  83/255  peak-to-peak   7.3%
+face    hopeu          mean 187/255  peak-to-peak   6.2%
+face    inswae         mean 199/255  peak-to-peak   7.0%
+face    nugu           mean 168/255  peak-to-peak   5.4%
+face    record         mean 167/255  peak-to-peak   5.0%
+face    samhwa         mean 179/255  peak-to-peak   7.9%
+wall    samhwa         mean  88/255  peak-to-peak  19.9%
+face    samjin         mean 176/255  peak-to-peak   8.3%
+wall    samjin         mean  38/255  peak-to-peak  25.0%
+face    sinho          mean 156/255  peak-to-peak   4.0%
+result  wall left of samjin mean  78/255  peak-to-peak   5.8%
+result  wall by aesang mean  45/255  peak-to-peak  21.2%
+result  wall under round mean  99/255  peak-to-peak  19.2%
+result  corner wall    mean  60/255  peak-to-peak  10.3%
+result  road           mean  65/255  peak-to-peak  21.1%
+result  panel under samhwa mean  74/255  peak-to-peak   9.9%
+
+CHANGED SINCE v60c
+- The three sheets on the right shutters are blank old paper now: only yellowed edges, water stains soaking in from a side and tape. No strokes, boxes or lines (scripts/flyer.py). Torn outline, place, size and flutter as v60c.
+- Everything else as v60c.
+WEAK POINTS
+- The sheets sit on a dark shutter, so from far away they read as a small movement.
+- 2.3 s of the loop has no newspaper on screen.
