@@ -1,0 +1,47 @@
+BAM 03 SEROGAN alley loop v60e - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.2594 max 0.3303 | seam 0.2646 ratio to median 1.02, to neighbours 1.00
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.22 | seam tile ratio max 1.07
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 21.5% min 18.3% (frame 1860) max 26.4%
+
+PREVIEW (1320x480), every decoded frame
+frames 3808 | step median 0.1377 max 0.3969 | seam 0.3802 ratio to median 2.76, to neighbours 1.25
+pops whole-frame 0 | pops in any tile 9 [  62  411  880 2063 2474 2974 3673 3693 3705] | worst tile ratio 2.91 | seam tile ratio max 2.30
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 21.1% min 17.7% (frame 460) max 26.0%
+
+NEWSPAPER PATH (real outline, every 3rd frame)
+letters/mid hits: 0 | no sheet on screen: 2.0 s
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only)
+letters aesang         mean 193/255  peak-to-peak   4.5%
+board   aesang         mean  29/255  peak-to-peak   8.9%
+face    dabang         mean 196/255  peak-to-peak   7.8%
+wall    dabang         mean  41/255  peak-to-peak  24.6%
+face    daegwang       mean 120/255  peak-to-peak   5.9%
+face    golmok         mean 196/255  peak-to-peak   5.5%
+letters h24            mean 137/255  peak-to-peak   5.8%
+board   h24            mean  83/255  peak-to-peak   7.3%
+face    hopeu          mean 187/255  peak-to-peak   6.2%
+face    inswae         mean 199/255  peak-to-peak   7.0%
+face    nugu           mean 168/255  peak-to-peak   5.4%
+face    record         mean 167/255  peak-to-peak   5.0%
+face    samhwa         mean 179/255  peak-to-peak   7.9%
+wall    samhwa         mean  88/255  peak-to-peak  19.9%
+face    samjin         mean 176/255  peak-to-peak   8.3%
+wall    samjin         mean  38/255  peak-to-peak  25.7%
+face    sinho          mean 156/255  peak-to-peak   4.0%
+result  wall left of samjin mean  78/255  peak-to-peak   5.8%
+result  wall by aesang mean  45/255  peak-to-peak  21.2%
+result  wall under round mean  99/255  peak-to-peak  19.2%
+result  corner wall    mean  60/255  peak-to-peak  10.3%
+result  road           mean  65/255  peak-to-peak  21.1%
+result  panel under samhwa mean  74/255  peak-to-peak   9.9%
+
+CHANGED SINCE v60d
+- Hanging willow twigs behind the viewer throw their shadow on every large still wall (left wall, corner building, right wall and boards, shutters, cabinet) and leaves on the road (scripts/leafshade.py): roots fixed, twigs swing like pendulums, no warping.
+- Two door cloths (lit door, dark doorway); the left awning skirt, the cable bundle and the newspapers move further / are larger.
+- The white steam that came out of the lamp shade near the top centre is gone; the two other plumes are about 40 % thinner.
+WEAK POINTS
+- The lit sign boxes stay still on purpose.
+- Wall numbers above are the lamp light only; the leaf shadow on top is darker and lighter than that in single spots.
