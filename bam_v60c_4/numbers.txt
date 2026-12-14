@@ -1,0 +1,47 @@
+BAM 04 CHEOLMUL LOOP v60c - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.1903 max 0.2328 | seam 0.1893 ratio to median 0.99, to neighbours 1.00
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.25 | seam tile ratio max 1.08
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 18.9% min 13.4% (frame 626) max 26.7%
+
+PREVIEW (1320x480), every decoded frame
+frames 3808 | step median 0.1306 max 0.2883 | seam 0.2868 ratio to median 2.20, to neighbours 1.33
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 2.33 | seam tile ratio max 1.82
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 18.7% min 13.6% (frame 958) max 26.2%
+
+NEWSPAPER PATH (real outline, every 3rd frame)
+letters/mid hits: 0 | no sheet on screen: 0.0 s
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only)
+face    baegwan        mean  25/255  peak-to-peak   6.7%
+face    biwa           mean 170/255  peak-to-peak   8.3%
+wall    biwa           mean  90/255  peak-to-peak  13.1%
+face    bolt           mean 119/255  peak-to-peak   6.8%
+face    cheolmul       mean 149/255  peak-to-peak   7.4%
+wall    cheolmul       mean  70/255  peak-to-peak   5.7%
+face    daeseong       mean  28/255  peak-to-peak   0.0%
+face    gonggu         mean 119/255  peak-to-peak   6.0%
+letters h24            mean 124/255  peak-to-peak   7.8%
+board   h24            mean  99/255  peak-to-peak   8.4%
+face    hanyang        mean  24/255  peak-to-peak   4.0%
+face    jeju           mean 167/255  peak-to-peak   8.2%
+wall    jeju           mean  76/255  peak-to-peak  17.0%
+letters yongjeop       mean 121/255  peak-to-peak   5.7%
+board   yongjeop       mean  67/255  peak-to-peak   4.9%
+result  brick right of globe2 mean 159/255  peak-to-peak  10.0%
+result  brick by globe1 mean 108/255  peak-to-peak  11.9%
+result  awning top     mean  97/255  peak-to-peak  15.1%
+result  wall by biwa   mean 113/255  peak-to-peak  11.6%
+result  wall by globe4 mean  76/255  peak-to-peak  17.5%
+result  rust wall      mean  72/255  peak-to-peak   3.2%
+result  road           mean  72/255  peak-to-peak  15.1%
+result  shutter        mean  51/255  peak-to-peak  20.1%
+
+CHANGED SINCE v60b
+- Big wall at the upper left: two bundles of slack cable hang from the eave and the gutter clamp and swing slowly with their shadow (scripts/kit2.py Cable).
+- Old weather cloth tied along the edge of the pink wall, and the side flap of the green awning at the far left (scripts/tarp.py, values in extra4.py): pinned at the top, the hem sways and one slow fold runs along it, 8 s.
+- The four round wall lamps are bolted to their brackets: lamps, brackets and their light on the wall are pixel-identical to v60b (scripts/samecheck.py: every 8th frame, max difference 0 over the whole right and middle part).
+WEAK POINTS
+- The left panel still moves least of the three.
+- The big sign under the gutter stays still on purpose.
