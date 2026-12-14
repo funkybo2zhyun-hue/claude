@@ -1,0 +1,57 @@
+BAM 02 GALIM alley loop v60e - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.2769 max 0.3629 | seam 0.2841 ratio to median 1.03, to neighbours 1.02
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.48 | seam tile ratio max 1.28
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 27.6% min 21.7% (frame 3549) max 34.9%
+
+PREVIEW (1320x480), every decoded frame
+frames 3808 | step median 0.1470 max 0.4048 | seam 0.4126 ratio to median 2.81, to neighbours 1.22
+pops whole-frame 6 | pops in any tile 22 [  42   45   47   58   78 1988 2339 2382 2506 2553 3411 3456 3534 3590
+ 3669 3673 3677 3681 3685 3689] | worst tile ratio 3.32 | seam tile ratio max 2.03
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 27.2% min 21.2% (frame 2592) max 34.4%
+
+NEWSPAPER PATH (real outline, every 3rd frame)
+letters/mid hits: 0 | no sheet on screen: 3.6 s
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only)
+face    bantu          mean 114/255  peak-to-peak  11.7%
+face    cheol          mean 136/255  peak-to-peak   5.6%
+face    cheong         mean 154/255  peak-to-peak   8.5%
+wall    cheong         mean  50/255  peak-to-peak  23.8%
+letters episode        mean 172/255  peak-to-peak  10.0%
+board   episode        mean  50/255  peak-to-peak  30.1%
+face    euljiro3ga     mean  31/255  peak-to-peak  14.5%
+face    gwa            mean 171/255  peak-to-peak   7.5%
+wall    gwa            mean  87/255  peak-to-peak  21.9%
+letters h24            mean 162/255  peak-to-peak  11.8%
+board   h24            mean 109/255  peak-to-peak  17.9%
+face    inswae         mean 130/255  peak-to-peak   6.4%
+wall    inswae         mean  74/255  peak-to-peak  20.8%
+face    jebon          mean 150/255  peak-to-peak   7.5%
+result  mid house wall mean  43/255  peak-to-peak  23.0%
+result  wall left of cheong mean  22/255  peak-to-peak  31.6%
+result  concrete under cheong mean  62/255  peak-to-peak  25.3%
+result  pink panel under cheong mean 124/255  peak-to-peak  15.7%
+result  cone wall by gwa mean 101/255  peak-to-peak  23.1%
+result  dark wall by gwa mean  43/255  peak-to-peak  10.0%
+result  pink board     mean  76/255  peak-to-peak  25.4%
+result  shutter by jebon mean  68/255  peak-to-peak  30.8%
+result  door panel left mean  80/255  peak-to-peak  22.7%
+result  panel under window mean  63/255  peak-to-peak  30.2%
+result  panel right of window mean  43/255  peak-to-peak  26.7%
+result  eave strip     mean  62/255  peak-to-peak  23.6%
+result  far road       mean  82/255  peak-to-peak   9.1%
+result  near road      mean  68/255  peak-to-peak  14.9%
+result  ochre wall left mean 100/255  peak-to-peak  19.4%
+result  shed inside    mean  61/255  peak-to-peak  18.5%
+result  curtain right  mean  31/255  peak-to-peak  69.8%
+
+CHANGED SINCE v59
+- Street tree behind the viewer throws its leaf shadow on the pink wall, the shop front, the left shutter and the road (scripts/leafshade.py): branch roots fixed, twigs turn on their own joints, no warping.
+- Three weather cloths: two at the shed mouth, one over the left shutter. Curtains and awning hems swing further, the canvas under the big awning fills and empties.
+- White plastic bag on the pole (read as a white blob floating near the centre) removed; the manhole steam is thinner.
+- Clouds in three speeds, four newspapers that stay off the middle panel and off the lettering, bush and hanging signs move.
+WEAK POINTS
+- The neon boards and the lit shop window are kept still on purpose.
+- Wall numbers above are the lamp light only; the leaf shadow on top is darker and lighter than that in single spots.
