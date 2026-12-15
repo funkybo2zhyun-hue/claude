@@ -6,7 +6,7 @@
 """
 import os, sys, subprocess, glob, time
 HERE=os.path.dirname(os.path.abspath(__file__))
-LOOPS=['1A_크레파스막대_v05','1C_음표_v04','2_타일_v06','4_조각_v03','6_테이프_v02','7_기호_v03','8_세로획_v02']
+LOOPS=['1A_크레파스막대_v05','1C_음표_v04','2_타일_v07','4_조각_v03','6_테이프_v02','7_기호_v03','8_세로획_v02']
 out_root=sys.argv[1] if len(sys.argv)>1 else r'F:\연말\파스텔'
 todo=sys.argv[2:] or LOOPS
 enc=subprocess.run(['ffmpeg','-hide_banner','-encoders'],capture_output=True,text=True).stdout

@@ -205,17 +205,25 @@ def frame(f):
             if th<np.pi/2: face=compose_face(C[frm],k,f,0.0,None)
             else: face=compose_face(C[to],k,f,0.0,np.zeros((h,w),np.float32))
             sc=0.55+0.45*abs(np.cos(th)); lift=1+0.04*np.sin(th)
-            cw=max(1,int(round(w*sc*lift))); chh=int(round(h*lift))
-            fs=cv2.resize(face,(cw,chh),interpolation=cv2.INTER_AREA)
-            fs*=(0.72+0.28*sc)
-            # side shading gradient
-            grad=np.linspace(1,0.85,cw,dtype=np.float32) if th<np.pi/2 else np.linspace(0.85,1,cw,dtype=np.float32)
-            fs*=grad[None,:,None]
-            out[y0:y1,x0:x1]=C["A"][1].astype(np.float32)*0.62+ink*0.12
+            # sub-pixel card: float scale + float centre (integer resize made the whole face jump by 1 px)
+            cwf=w*sc*lift; chf=h*lift
+            sx=cwf/w; sy=chf/h
+            sh=0.15*np.sin(th)
+            grad=np.linspace(1,1-sh,w,dtype=np.float32) if th<np.pi/2 else np.linspace(1-sh,1,w,dtype=np.float32)
+            face=face*(0.72+0.28*sc)*grad[None,:,None]
             cx=(x0+x1)/2; cy=(y0+y1)/2
-            X0=int(round(cx-cw/2)); Y0=int(round(cy-chh/2))
-            a0=max(X0,0); b0=max(Y0,0); a1=min(X0+cw,W); b1=min(Y0+chh,H)
-            out[b0:b1,a0:a1]=fs[b0-Y0:b1-Y0,a0-X0:a1-X0]
+            M=np.float32([[sx,0,cx-cwf/2-x0+0.5*sx-0.5],[0,sy,cy-chf/2-y0+0.5*sy-0.5]])
+            # canvas = cell plus margin for the lift
+            mg=int(np.ceil(h*0.03))+2
+            M2=M.copy(); M2[0,2]+=mg; M2[1,2]+=mg
+            sig=0.5*max(0.0,1/sx-1)
+            if sig>0.05: face=cv2.GaussianBlur(face.astype(np.float32),(0,0),sigmaX=sig,sigmaY=0.01)
+            fw=cv2.warpAffine(face.astype(np.float32),M2,(w+2*mg,h+2*mg),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+            fm=cv2.warpAffine(np.ones((h,w),np.float32),M2,(w+2*mg,h+2*mg),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT,borderValue=0)
+            out[y0:y1,x0:x1]=C["A"][1].astype(np.float32)*0.62+ink*0.12
+            a0=max(x0-mg,0); b0=max(y0-mg,0); a1=min(x1+mg,W); b1=min(y1+mg,H)
+            sub=out[b0:b1,a0:a1]; fwc=fw[b0-(y0-mg):b1-(y0-mg),a0-(x0-mg):a1-(x0-mg)]; fmc=fm[b0-(y0-mg):b1-(y0-mg),a0-(x0-mg):a1-(x0-mg)][...,None]
+            out[b0:b1,a0:a1]=sub*(1-fmc)+fwc*fmc
         elif revs:
             e=revs[0]; t=(f-e-FLIP)/REV
             p=1-(1-min(1,t))**1.6
