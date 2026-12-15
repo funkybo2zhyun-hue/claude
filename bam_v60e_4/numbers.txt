@@ -1,0 +1,46 @@
+BAM 04 CHEOLMUL alley loop v60e - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.2629 max 0.3347 | seam 0.2716 ratio to median 1.03, to neighbours 1.00
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.25 | seam tile ratio max 1.08
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 26.0% min 20.6% (frame 2248) max 32.3%
+
+PREVIEW (1320x480), every decoded frame
+frames 3808 | step median 0.1588 max 0.3690 | seam 0.3728 ratio to median 2.35, to neighbours 1.23
+pops whole-frame 0 | pops in any tile 11 [ 942 1984 1990 2332 2650 3068 3078 3195 3685 3689 3693] | worst tile ratio 3.20 | seam tile ratio max 2.10
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 25.5% min 20.5% (frame 948) max 31.5%
+
+NEWSPAPER PATH (real outline, every 3rd frame)
+letters/mid hits: 0 | no sheet on screen: 0.0 s
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only)
+face    baegwan        mean  25/255  peak-to-peak   6.7%
+face    biwa           mean 170/255  peak-to-peak   8.3%
+wall    biwa           mean  90/255  peak-to-peak  13.1%
+face    bolt           mean 119/255  peak-to-peak   6.8%
+face    cheolmul       mean 149/255  peak-to-peak   7.4%
+wall    cheolmul       mean  70/255  peak-to-peak   5.7%
+face    daeseong       mean  28/255  peak-to-peak   0.0%
+face    gonggu         mean 119/255  peak-to-peak   6.0%
+letters h24            mean 124/255  peak-to-peak   7.8%
+board   h24            mean  99/255  peak-to-peak   8.4%
+face    hanyang        mean  24/255  peak-to-peak   4.0%
+face    jeju           mean 167/255  peak-to-peak   8.2%
+wall    jeju           mean  76/255  peak-to-peak  17.0%
+letters yongjeop       mean 121/255  peak-to-peak   5.7%
+board   yongjeop       mean  67/255  peak-to-peak   4.9%
+result  brick right of globe2 mean 159/255  peak-to-peak  10.0%
+result  brick by globe1 mean 108/255  peak-to-peak  11.9%
+result  awning top     mean  97/255  peak-to-peak  15.1%
+result  wall by biwa   mean 113/255  peak-to-peak  11.6%
+result  wall by globe4 mean  76/255  peak-to-peak  17.5%
+result  rust wall      mean  72/255  peak-to-peak   3.2%
+result  road           mean  72/255  peak-to-peak  15.1%
+result  shutter        mean  51/255  peak-to-peak  20.1%
+
+CHANGED SINCE v60c
+- A street tree behind the viewer throws its leaf shadow on the large still faces (scripts/leafshade.py, values in scripts/leaf4.py): the lit brick wall between the round lamps, the lower brick wall, the concrete pillar with the two plates, the brick strip at the top right, the pink upper facade on the left and the long shutters at the bottom left. Branch roots fixed, twigs turn on their own joints, nothing warped.
+- The round wall lamps themselves get no shadow and stay bolted.
+WEAK POINTS
+- The big sign under the gutter stays still on purpose.
+- Wall numbers above are the lamp light only; the leaf shadow on top is darker and lighter than that in single spots.
