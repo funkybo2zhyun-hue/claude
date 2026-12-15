@@ -1,0 +1,55 @@
+BAM 01 INSAE alley loop v60e - 2640x960, 60 fps, 3808 frames (63.47 s), HAP Q, 8 chunks
+
+FINAL HAP, every decoded frame
+frames 3808 | step median 0.2525 max 0.3304 | seam 0.2501 ratio to median 0.99, to neighbours 0.99
+pops whole-frame 0 | pops in any tile 0 [] | worst tile ratio 1.45 | seam tile ratio max 1.05
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 23.1% min 18.5% (frame 2273) max 28.7%
+
+PREVIEW (1320x480), every decoded frame
+frames 3808 | step median 0.1369 max 0.4076 | seam 0.3758 ratio to median 2.75, to neighbours 1.26
+pops whole-frame 3 | pops in any tile 17 [ 279  374  895 1264 1372 1380 1723 2111 2147 2392 3395 3673 3681 3685
+ 3689 3693 3701] | worst tile ratio 3.31 | seam tile ratio max 2.14
+3 s change (440x160, luma>8/255), all 3808 offsets: mean 22.8% min 17.9% (frame 1204) max 27.8%
+
+NEWSPAPER PATH (real outline, every 3rd frame)
+letters/mid hits: 0 | no sheet on screen: 2.6 s
+
+SIGN PANEL vs THE LIGHT IT THROWS (light only)
+letters bug            mean 126/255  peak-to-peak   3.9%
+board   bug            mean  31/255  peak-to-peak   3.1%
+face    bunsik         mean 155/255  peak-to-peak   5.4%
+face    card           mean 143/255  peak-to-peak   6.6%
+face    chamgo         mean  36/255  peak-to-peak   8.3%
+face    daeheung       mean  21/255  peak-to-peak  15.1%
+face    dong           mean 169/255  peak-to-peak   7.0%
+face    hanil          mean  33/255  peak-to-peak   8.3%
+face    inswae         mean  32/255  peak-to-peak  10.7%
+letters jamkkan        mean 136/255  peak-to-peak   3.3%
+board   jamkkan        mean  30/255  peak-to-peak   7.2%
+face    jebon          mean 102/255  peak-to-peak   9.7%
+face    jeju           mean  39/255  peak-to-peak   7.8%
+face    jieopsa        mean  26/255  peak-to-peak  11.7%
+face    no8            mean 167/255  peak-to-peak   9.4%
+wall    no8            mean  47/255  peak-to-peak  24.5%
+face    nogari         mean  20/255  peak-to-peak   8.8%
+face    oraedoen       mean  50/255  peak-to-peak   9.0%
+face    print          mean 126/255  peak-to-peak   6.5%
+face    star           mean 162/255  peak-to-peak   9.5%
+wall    star           mean  60/255  peak-to-peak  23.5%
+face    whistle        mean 130/255  peak-to-peak   9.5%
+wall    whistle        mean  64/255  peak-to-peak  21.7%
+result  awning under no8 mean  78/255  peak-to-peak  19.8%
+result  brick left of no8 mean  29/255  peak-to-peak  23.1%
+result  panel under jamkkan mean  93/255  peak-to-peak  18.8%
+result  wall right of whistle mean  48/255  peak-to-peak  23.0%
+result  stone wall by shop mean 146/255  peak-to-peak  11.8%
+result  road near      mean  56/255  peak-to-peak  14.5%
+result  road far       mean  64/255  peak-to-peak  10.3%
+result  shutter under dong mean  94/255  peak-to-peak  19.0%
+
+CHANGED SINCE v60d
+- A street tree behind the viewer throws its leaf shadow on the large still faces (scripts/leafshade.py, values in scripts/leaf1.py): brick wall and pink board under the signs, green awning, both shutters, the lit shop wall and stone wall on the right, the grey panels and brick on the far right, the left wall strip, and the sidewalk/road. Branch roots fixed, twigs turn on their own joints, nothing warped.
+- The white steam over the snack bar and by the shop on the right is about 30 % more transparent.
+WEAK POINTS
+- The big lit signs and shop windows stay still on purpose (no shadow on light sources).
+- Wall numbers above are the lamp light only; the leaf shadow on top is darker and lighter than that in single spots.
